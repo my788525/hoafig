@@ -423,6 +423,15 @@ export default function ToolPaywallDossier({
               {dynamicAmount ? `Export ${dynamicAmount} HOA Hearing Defense Kit` : title}
             </h3>
             <p className="text-slate-300 text-sm leading-relaxed mt-1">{desc}</p>
+
+            {/* Trust Anchor Pill/Bar */}
+            <div className="mt-3 inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl bg-[#059669]/15 border border-[#059669]/40 px-3 py-1.5 text-[11px] font-semibold text-emerald-200">
+              <span>🔒 100% Private</span>
+              <span className="text-emerald-500/60">·</span>
+              <span>Zero Subscription Trap (vs. LawDepot/DoNotPay)</span>
+              <span className="text-emerald-500/60">·</span>
+              <span>One-Time Purchase vs. $350/hr Attorney</span>
+            </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-medium text-slate-200">
