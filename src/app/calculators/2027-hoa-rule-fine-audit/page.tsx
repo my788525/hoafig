@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Hoa2027RuleAuditCalc from '@/components/calculators/Hoa2027RuleAuditCalc';
 import StatutoryAuditStamp from '@/components/StatutoryAuditStamp';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
+import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
 import { JsonLd, breadcrumbJsonLd, faqJsonLd, webApplicationJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
@@ -54,6 +55,14 @@ export default function Hoa2027RuleAuditPage() {
 
       <StatutoryAuditStamp />
 
+      <section className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 space-y-1.5 text-xs sm:text-sm text-slate-800">
+        <div className="font-extrabold uppercase tracking-wider text-emerald-900 text-xs">Key Takeaways · Effective Jan 1, 2027</div>
+        <ul className="list-disc pl-5 space-y-1">
+          <li><strong>Minnesota HF 1268:</strong> Single HOA violations are capped at <strong>$100</strong>, late fees capped at <strong>$20 or 5%</strong>, delinquent interest capped at <strong>8%</strong>, and rule changes require <strong>21 days</strong> advance owner notice.</li>
+          <li><strong>Procedural Voiding:</strong> Fines issued without statutory notice/hearing windows or exceeding state caps are legally unenforceable.</li>
+        </ul>
+      </section>
+
       <Hoa2027RuleAuditCalc />
 
       <section className="brief-card p-6 sm:p-8 space-y-4">
@@ -66,6 +75,10 @@ export default function Hoa2027RuleAuditPage() {
             </details>
           ))}
         </div>
+        <TableExitCaptureStrip
+          calculationType="2027 HOA Reform FAQ & Fine-Cap Checklist"
+          summaryData="MN HF 1268 ($100 fine cap, 21-day notice) / CA Civ Code 5850 / FL 720.305"
+        />
       </section>
 
       <ToolPaywallDossier
