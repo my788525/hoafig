@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
+import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
 
 const TOP_10_HOA_ABBRS = ['CA', 'FL', 'TX', 'AZ', 'CO', 'NC', 'GA', 'VA', 'IL', 'WA'];
 
@@ -94,6 +95,7 @@ export default function HoaStatutoryMatrix() {
           </table>
         </div>
       </div>
+      <TableExitCaptureStrip />
     </section>
   );
 }

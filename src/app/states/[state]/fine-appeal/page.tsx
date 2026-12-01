@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { STATUTES_BY_SLUG } from '@/data/hoa_statutes_2026';
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
+import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
 
 const TOP_10_HOA_SLUGS = [
   'california',
@@ -44,6 +45,44 @@ export default async function StateFineAppealPage({
   const { state } = await params;
   const s = STATUTES_BY_SLUG[state];
   if (!s || !TOP_10_HOA_SLUGS.includes(s.slug)) notFound();
+
+  const ex1Proposed = s.perViolationCapUsd ?? 250;
+  const ex2Uncapped = 1500; // 30 days * $50/day
+  const ex2Cap =
+    s.continuingFineCapUsd ??
+    (s.dailyAccrualCapUsd ? s.dailyAccrualCapUsd * 30 : null) ??
+    s.perViolationCapUsd;
+  const ex2Savings = ex2Cap !== null ? Math.max(0, ex2Uncapped - ex2Cap) : null;
+
+  const lateFeeAddon = s.lateFeesOnFinesAllowed === true ? 75 : 0;
+  const interestAddon = s.interestOnFinesAllowed ? 30 : 0;
+  const ex3Lawful = 300 + lateFeeAddon + interestAddon;
+  const ex3Savings = 405 - ex3Lawful;
+
+  const workedExamples = [
+    {
+      title: `Example 1: $${ex1Proposed.toLocaleString()} Fine Without ${s.mandatoryNoticeDays}-Day Notice`,
+      scenario: `HOA levies a $${ex1Proposed.toLocaleString()} fine without providing the mandatory ${s.mandatoryNoticeDays}-day written notice and ${s.mandatoryCureDays}-day cure window.`,
+      math: `$${ex1Proposed.toLocaleString()} billed → $0 lawful fine`,
+      outcome: `100% voidable ($${ex1Proposed.toLocaleString()} saved) for violating ${s.primaryStatute} due-process notice rules.`
+    },
+    {
+      title: 'Example 2: 30-Day Continuing Fine ($50/day = $1,500 Billed)',
+      scenario: `Board bills $50/day for 30 days ($1,500 total) on an alleged continuing violation in ${s.name}.`,
+      math: ex2Cap !== null
+        ? `$1,500 billed vs. $${ex2Cap.toLocaleString()} statutory cap`
+        : `$1,500 billed vs. governing-document & reasonableness limit`,
+      outcome: ex2Savings !== null
+        ? `Statutory cap reduces liability by $${ex2Savings.toLocaleString()} (max $${ex2Cap?.toLocaleString()}).`
+        : `Challenge unratified daily accrual; demand hearing under ${s.primaryStatute}.`
+    },
+    {
+      title: 'Example 3: $300 Base Fine + $75 Late Fee + $30 Interest ($405)',
+      scenario: `Management adds $75 in late fees and $30 in interest onto a $300 fine ledger.`,
+      math: `$405 billed vs. $${ex3Lawful.toLocaleString()} statutory maximum`,
+      outcome: `$${ex3Savings.toLocaleString()} in unlawful add-ons removed (Late fees: ${s.lateFeesOnFinesAllowed === false ? 'Prohibited' : s.lateFeesOnFinesAllowed === 'restricted' ? 'Restricted' : 'Allowed'}; Interest: ${s.interestOnFinesAllowed ? 'Allowed' : 'Prohibited'}).`
+    }
+  ];
 
   const faqs = [
     {
@@ -106,11 +145,27 @@ export default async function StateFineAppealPage({
         </div>
       </div>
 
-      {/* Native Statutory Table */}
+      {/* 1. Key Takeaways */}
+      <div className="brief-card p-6 space-y-3">
+        <div className="text-xs font-mono uppercase tracking-widest text-[#c8a24a] font-bold">
+          1. KEY TAKEAWAYS · {s.name} ({s.abbr})
+        </div>
+        <h2 className="text-xl font-extrabold text-[#0c2921]">
+          {s.name} HOA Fine Appeal Key Takeaways
+        </h2>
+        <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-700 list-disc pl-5">
+          <li><strong>Notice &amp; Cure:</strong> {s.mandatoryNoticeDays} days advance written notice and {s.mandatoryCureDays}-day cure window under <span className="font-mono">{s.primaryStatute}</span>.</li>
+          <li><strong>Statutory Cap:</strong> {s.capSummary}</li>
+          <li><strong>Hearing Mandate:</strong> {s.hearingRight}</li>
+          <li><strong>Fee &amp; Interest Shield:</strong> Late fees {s.lateFeesOnFinesAllowed === false ? 'prohibited' : s.lateFeesOnFinesAllowed === 'restricted' ? 'restricted' : 'allowed'}; interest {s.interestOnFinesAllowed ? 'allowed' : 'prohibited'}.</li>
+        </ul>
+      </div>
+
+      {/* 2. At-a-Glance Statutory Data Table */}
       <div className="brief-card overflow-hidden">
         <div className="bg-[#09221c] text-white px-5 py-3.5 flex items-center justify-between">
           <h2 className="text-sm font-extrabold uppercase tracking-wider">
-            {s.name} ({s.abbr}) Fine Appeal &amp; Hearing Benchmarks
+            2. At-a-Glance Statutory Data: {s.name} ({s.abbr})
           </h2>
           <span className="text-xs font-mono text-[#e2c275]">{s.primaryStatute}</span>
         </div>
@@ -176,9 +231,33 @@ Sincerely,
 [Homeowner Name]`}</pre>
       </div>
 
-      {/* FAQs */}
+      {/* 3. 3 Concrete Dollar Worked Examples */}
       <div className="space-y-4">
-        <h2 className="text-xl font-extrabold text-[#0c2921]">{s.name} HOA Fine Appeal FAQs</h2>
+        <div>
+          <div className="text-xs font-mono uppercase tracking-widest text-[#c8a24a] font-bold">
+            3. WORKED STATUTORY CALCULATIONS · {s.abbr}
+          </div>
+          <h2 className="text-xl font-extrabold text-[#0c2921] mt-1">
+            3 Concrete Dollar Worked Examples ({s.name})
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {workedExamples.map((ex) => (
+            <div key={ex.title} className="brief-card p-5 space-y-2.5">
+              <h3 className="text-sm font-extrabold text-[#0c2921]">{ex.title}</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">{ex.scenario}</p>
+              <div className="bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 font-mono text-xs font-bold text-[#059669]">
+                {ex.math}
+              </div>
+              <p className="text-xs font-semibold text-slate-800">{ex.outcome}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* 4. Frequently Asked Questions */}
+      <div className="space-y-4">
+        <h2 className="text-xl font-extrabold text-[#0c2921]">4. Frequently Asked Questions ({s.name})</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {faqs.map((f) => (
             <div key={f.q} className="brief-card p-5 space-y-2">
@@ -188,6 +267,12 @@ Sincerely,
           ))}
         </div>
       </div>
+
+      <TableExitCaptureStrip
+        label={`Export this ${s.name} checklist / Email your HOA hearing guide →`}
+        calculationType={`${s.abbr.toLowerCase()}_hoa_appeal_checklist`}
+        summaryData={`${s.name} (${s.primaryStatute}): ${s.mandatoryNoticeDays}d notice / ${s.mandatoryCureDays}d cure, ${s.capSummary}`}
+      />
     </div>
   );
 }
