@@ -546,6 +546,19 @@ export default function ToolPaywallDossier({
           </div>
         </div>
       </div>
+
+      {/* Primary Statutory Scope & When NOT to DIY (Limitations) */}
+      <div className="mt-6 rounded-xl bg-[#091a32]/85 border border-amber-500/30 px-4 py-3 text-[11px] leading-relaxed text-slate-300 space-y-1">
+        <div className="font-bold uppercase tracking-wider text-amber-300 text-[10px]">
+          Primary Statutory Scope &amp; When NOT to DIY (Limitations)
+        </div>
+        <p className="break-words">
+          <strong className="text-slate-200">Primary Citations:</strong> Cal. Civ. Code §§ 5200, 5850, 5900 · Fla. Stat. § 720.305 · Tex. Prop. Code § 209.006 · MN HF 1268
+        </p>
+        <p className="break-words text-slate-400">
+          <strong className="text-amber-200/90">When NOT to DIY:</strong> Do not rely solely on a DIY objection or records demand if an HOA foreclosure notice, recorded assessment lien, or court lawsuit has already been served — engage a licensed HOA/real estate attorney.
+        </p>
+      </div>
     </div>
   );
 }
