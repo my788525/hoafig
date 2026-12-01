@@ -376,14 +376,15 @@ export default function HoaIgnoredObjectionClient() {
       {/* Mid-Page VIP Dossier Offer */}
       <ToolPaywallDossier
         badge="STEP-2 HOA ESCALATION & RECORDS KIT"
-        title="Download Editable Ombudsman Complaint, IDR Demand & Evidence Index"
-        desc="Unlock the editable .DOCX Statutory Records & IDR/ADR Demand Suite, State Ombudsman Escalation Templates, and 51-State HOA Fine & Hearing Compliance Matrix."
-        pid="pdt_0NsmkloFUuNMrFIQIYxtQ"
+        title="HOA Ignored Objection, Records Penalty & ADR Escalation Pack (2026)"
+        desc="Unlock the editable .DOCX FL DBPR/CA IDR & Records Penalty Demand templates, Statutory Records Penalty & Small Claims Ledger, and Board Recall & Exhibit Index."
+        price="$14.90"
+        pid="pdt_0Nt8gu0rziWwWK1XbF3Sc"
         features={[
-          'Editable .DOCX Statutory Records & IDR/ADR Demand Letters',
-          'State Ombudsman & DBPR Complaint Filing Templates',
-          '5-Tab .XLSX Fine, Late-Fee & Records Penalty Workstation',
-          'Printable Board Recall & Small Claims Evidence Binder'
+          '00_START_HERE_HOA_OMBUDSMAN_&_ADR_PLAYBOOK.pdf',
+          '01_FL_DBPR_CA_IDR_&_Records_Penalty_Demand.docx',
+          '02_Statutory_Records_Penalty_&_Small_Claims_Ledger.xlsx',
+          '03_Board_Recall_&_Small_Claims_Exhibit_Index.txt'
         ]}
         dynamicAmount={fmt(calc.totalClaimable)}
         docType="Step-2 HOA Escalation & Statutory Records Dossier"
