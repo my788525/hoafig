@@ -439,14 +439,14 @@ export default function ToolPaywallDossier({
               <span>FREE BRIEF ABOVE vs. TURNKEY VIP DEFENSE KIT</span>
               <span className="text-slate-400">HOA Attorney: <span className="line-through">$350+/hr</span></span>
             </div>
-            <div className="flex justify-between text-slate-400">
-              <span>✓ Free Tier: Printable Hearing Brief + Violation Summary</span>
-              <span className="text-emerald-400 font-semibold">Included ($0)</span>
+            <div className="flex justify-between gap-2 items-baseline text-slate-400">
+              <span className="min-w-0">✓ Free Tier: Printable Hearing Brief + Violation Summary</span>
+              <span className="text-emerald-400 font-semibold shrink-0 whitespace-nowrap">Included ($0)</span>
             </div>
-            <div className="flex justify-between text-[#e2c275]"><span>├── 01_Certified_Mail_Hearing_&_Records_Request.docx</span><span className="text-[#c8a24a]">Editable Word</span></div>
-            <div className="flex justify-between text-[#e2c275]"><span>├── 02_Selective_Enforcement_&_CC&amp;R_Exhibit_Log.docx</span><span className="text-[#c8a24a]">Defense Log</span></div>
-            <div className="flex justify-between text-sky-300"><span>├── 03_HOA_Ledger_&_Reserve_Audit_Workbook.xlsx</span><span className="text-sky-400">Live Formulas</span></div>
-            <div className="flex justify-between text-emerald-300"><span>└── 04_51_State_HOA_Statute_Citation_Matrix_2026.pdf</span><span className="text-emerald-400">2026 Verified</span></div>
+            <div className="flex justify-between gap-2 items-baseline text-[#e2c275]"><span className="min-w-0 break-all sm:break-normal">├── 01_Certified_Mail_Hearing_&amp;_Records_Request.docx</span><span className="text-[#c8a24a] shrink-0 whitespace-nowrap">Editable Word</span></div>
+            <div className="flex justify-between gap-2 items-baseline text-[#e2c275]"><span className="min-w-0 break-all sm:break-normal">├── 02_Selective_Enforcement_&amp;_CC&amp;R_Exhibit_Log.docx</span><span className="text-[#c8a24a] shrink-0 whitespace-nowrap">Defense Log</span></div>
+            <div className="flex justify-between gap-2 items-baseline text-sky-300"><span className="min-w-0 break-all sm:break-normal">├── 03_HOA_Ledger_&amp;_Reserve_Audit_Workbook.xlsx</span><span className="text-sky-400 shrink-0 whitespace-nowrap">Live Formulas</span></div>
+            <div className="flex justify-between gap-2 items-baseline text-emerald-300"><span className="min-w-0 break-all sm:break-normal">└── 04_51_State_HOA_Statute_Citation_Matrix_2026.pdf</span><span className="text-emerald-400 shrink-0 whitespace-nowrap">2026 Verified</span></div>
           </div>
 
           <div className="pt-1 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">

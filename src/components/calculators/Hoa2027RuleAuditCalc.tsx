@@ -140,7 +140,7 @@ export default function Hoa2027RuleAuditCalc() {
       </div>
 
       {/* Live Personalized HOA Certified Mail Objection Preview (Sharp Top + Blurred Bottom) */}
-      <div className="rounded-2xl border-2 border-slate-300 bg-white shadow-lg overflow-hidden no-print">
+      <div className="lg:col-span-12 rounded-2xl border-2 border-slate-300 bg-white shadow-lg overflow-hidden no-print">
         <div className="bg-[#09221c] px-5 py-3 flex flex-wrap items-center justify-between gap-2 text-white">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
             <span className="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
