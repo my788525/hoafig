@@ -1,28 +1,29 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
+import ProFulfillmentSuite from '@/components/ProFulfillmentSuite';
 import ToolkitHeroControls from '@/components/ToolkitHeroControls';
 import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
 
 export const metadata: Metadata = {
-  title: 'VIP HOA Defense Toolkits & Templates (2026)',
+  title: 'VIP HOA Defense Toolkits & Templates (2027)',
   description:
-    'Download the 50-State HOA Fine Compliance & Board Hearing Defense VIP Suite (2026) for $24.99. Includes editable Certified Mail .DOCX letters and .XLSX ledger audit workbook vs. $350/hr HOA counsel.',
+    'Download the HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027) for $9.90. 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle vs. $350/hr HOA counsel.',
   alternates: { canonical: '/toolkits/' }
 };
 
-const CHECKOUT_URL = 'https://checkout.dodopayments.com/buy/pdt_0NsmkloFUuNMrFIQIYxtQ?src=toolkits_hub';
+const CHECKOUT_URL = 'https://checkout.dodopayments.com/buy/pdt_0NszjQXB10fekXGN7jziK?src=hoafig_toolkits&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 const B2B_CHECKOUT_URL =
-  'https://checkout.dodopayments.com/buy/pdt_0NrujTQMAWzTIJb4VscRu?src=toolkits_hub&b2b_site=hoafig.com';
+  'https://checkout.dodopayments.com/buy/pdt_0NrujTQMAWzTIJb4VscRu?src=toolkits_hub&b2b_site=hoafig.com&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 const FAQS = [
   {
-    q: 'What files are included in the 50-State HOA Fine Compliance & Board Hearing Defense VIP Suite (2026)?',
-    a: 'You receive two turnkey, ready-to-edit files: HOAFig_Certified_Mail_Hearing_Suite_2026.docx (editable Certified Mail demand letters, cure-notice objections, records inspection requests, and board hearing scripts) and HOAFig_Ledger_&_Reserve_Audit_2026.xlsx (live-formula fine cap, late-fee waterfall, and reserve shortfall audit workbook).'
+    q: 'What files are included in the HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027)?',
+    a: 'You receive a complete 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle: Certified Mail Hearing & Fine-Cap Demand (.DOCX), Selective Enforcement & Reserve Records Request (.DOCX), Fine / Assessment Auditor (.XLSX), 50-State Statutory Fine-Cap & Cure DB, and the 2027 HOA Hearing Defense Playbook (.PDF).'
   },
   {
-    q: 'Why pay $24.99 instead of hiring an HOA attorney at $350/hr?',
-    a: 'Most HOA violation fines, late-fee stacking disputes, and procedural notice defects range from $100 to $2,500—less than a single 1-hour $350/hr attorney consultation. Our $24.99 VIP Suite gives you the exact statutory citations and Certified Mail templates to force board compliance before legal fees escalate.'
+    q: 'Why pay $9.90 instead of hiring an HOA attorney at $350/hr?',
+    a: 'Most HOA violation fines, late-fee stacking disputes, and procedural notice defects range from $100 to $2,500—less than a single 1-hour $350/hr attorney consultation. Our $9.90 Defense Kit gives you the exact statutory citations and Certified Mail templates to force board compliance before legal fees escalate.'
   },
   {
     q: 'Does the VIP Suite cover all 50 U.S. states and D.C.?',
@@ -52,7 +53,7 @@ const collectionPageJsonLd = {
         '@type': 'ListItem',
         position: 1,
         url: 'https://hoafig.com/toolkits/#vip-suite-2026',
-        name: '50-State HOA Fine Compliance & Board Hearing Defense VIP Suite (2026)'
+        name: 'HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027)'
       },
       {
         '@type': 'ListItem',
@@ -67,10 +68,10 @@ const collectionPageJsonLd = {
 const productJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Product',
-  name: '50-State HOA Fine Compliance & Board Hearing Defense VIP Suite (2026)',
+  name: 'HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027)',
   description:
-    'Turnkey homeowner defense toolkit containing HOAFig_Certified_Mail_Hearing_Suite_2026.docx and HOAFig_Ledger_&_Reserve_Audit_2026.xlsx for fighting unlawful HOA fines, late-fee stacking, and special assessments across all 50 states.',
-  sku: 'pdt_0NsmkloFUuNMrFIQIYxtQ',
+    '7-file .DOCX + .XLSX + 50-State DB + .PDF homeowner defense bundle featuring Certified Mail Hearing & Fine-Cap Demand (.DOCX), Selective Enforcement & Reserve Records Request (.DOCX), Fine/Assessment Auditor (.XLSX), 50-State DB, and Playbook (.PDF).',
+  sku: 'pdt_0NszjQXB10fekXGN7jziK',
   brand: {
     '@type': 'Brand',
     name: 'HOAFig'
@@ -79,11 +80,11 @@ const productJsonLd = {
   offers: [
     {
       '@type': 'Offer',
-      name: '50-State HOA Fine Compliance & Board Hearing Defense VIP Suite (2026) — Homeowner License',
+      name: 'HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027) — Homeowner License',
       url: CHECKOUT_URL,
       priceCurrency: 'USD',
-      price: '24.99',
-      priceValidUntil: '2026-12-31',
+      price: '9.90',
+      priceValidUntil: '2027-12-31',
       availability: 'https://schema.org/InStock',
       seller: {
         '@type': 'Organization',
@@ -158,7 +159,7 @@ export default function ToolkitsPage() {
         className="bg-[#0f2747] border border-slate-700/80 rounded-2xl p-6 sm:p-8 lg:p-10 shadow-2xl relative overflow-hidden text-white"
         data-matrix-offer="1"
         data-offer-slot="store_hero"
-        data-offer-id="pdt_0NsmkloFUuNMrFIQIYxtQ"
+        data-offer-id="pdt_0NszjQXB10fekXGN7jziK"
       >
         <div className="absolute top-0 right-0 w-96 h-96 bg-[#c8a24a]/10 rounded-full blur-3xl pointer-events-none" />
 
@@ -167,27 +168,27 @@ export default function ToolkitsPage() {
           <div className="lg:col-span-7 space-y-5">
             <div className="flex flex-wrap items-center gap-2">
               <span className="px-3.5 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#c8a24a] text-[#091a32] shadow-md">
-                ★ MOST POPULAR · 90%+ CHOOSE THIS
+                ★ FEATURED DEFENSE KIT · 7-FILE BUNDLE
               </span>
               <span className="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-[#c8a24a]/20 text-[#e2c275] border border-[#c8a24a]/40">
-                Flagship 2026 VIP Suite
+                2027 Edition
               </span>
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#059669]/20 text-emerald-300 border border-[#059669]/40">
                 50 States + D.C. Verified
               </span>
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-800 text-slate-300 border border-slate-700">
-                SKU: pdt_0NsmkloFUuNMrFIQIYxtQ
+                SKU: pdt_0NszjQXB10fekXGN7jziK
               </span>
             </div>
 
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-white">
-              50-State HOA Fine Compliance &amp; Board Hearing Defense VIP Suite (2026)
+              HOA Violation Hearing Defense &amp; Statutory Fine-Cap Demand Kit (2027)
             </h2>
 
             <p className="text-sm text-slate-300 leading-relaxed">
-              The complete turnkey defense package for homeowners facing unlawful HOA violation fines, daily-accrual
-              penalties, payment-waterfall late fees, or sudden special assessments. Built to establish a formal
-              Certified Mail legal record before fines compound or liens are filed.
+              The complete 7-file <code className="text-[#e2c275]">.DOCX + .XLSX + 50-State DB + .PDF</code> bundle for
+              homeowners facing unlawful HOA violation fines, daily-accrual penalties, selective enforcement, or
+              payment-waterfall late fees. Built to establish a formal Certified Mail legal record before fines compound.
             </p>
 
             {/* Price Anchor Box */}
@@ -198,9 +199,9 @@ export default function ToolkitsPage() {
                 </div>
                 <div className="flex items-baseline gap-3 mt-1">
                   <span className="text-lg font-bold text-slate-400 line-through">$350/hr</span>
-                  <span className="text-3xl sm:text-4xl font-black text-[#e2c275] tabular-nums">$24.99</span>
+                  <span className="text-3xl sm:text-4xl font-black text-[#e2c275] tabular-nums">$9.90</span>
                   <span className="text-xs font-semibold text-emerald-400 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded-full">
-                    One-Time · Save 92%+
+                    One-Time · 7-File Bundle
                   </span>
                 </div>
               </div>
@@ -211,7 +212,12 @@ export default function ToolkitsPage() {
             </div>
 
             {/* Interactive State Selector, Primary Instant Buy CTA, Sample Preview Modal & 3 Zero-Risk Badges */}
-            <ToolkitHeroControls checkoutUrl={CHECKOUT_URL} states={stateOptions} />
+            <ToolkitHeroControls
+              checkoutUrl={CHECKOUT_URL}
+              states={stateOptions}
+              offerId="pdt_0NszjQXB10fekXGN7jziK"
+              priceLabel="$9.90"
+            />
           </div>
 
           {/* Right: Exact Itemized "What's Inside" File Manifest */}
@@ -224,48 +230,75 @@ export default function ToolkitsPage() {
                 <h3 className="text-base font-extrabold text-white">What&apos;s Inside Your Download</h3>
               </div>
               <span className="text-xs font-mono px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-                2 Core Files
+                7-File Bundle
               </span>
             </div>
 
             <div className="space-y-3">
-              {/* File 1: DOCX */}
-              <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-4 space-y-2">
+              {/* File 1: Certified Mail Hearing & Fine-Cap Demand .DOCX */}
+              <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 space-y-1.5">
                 <div className="flex items-start justify-between gap-2">
                   <div className="font-mono text-xs font-bold text-[#e2c275] break-all">
-                    HOAFig_Certified_Mail_Hearing_Suite_2026.docx
+                    Certified Mail Hearing &amp; Fine-Cap Demand
                   </div>
                   <span className="shrink-0 text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-[#c8a24a]/20 text-[#e2c275] border border-[#c8a24a]/40">
                     .DOCX
                   </span>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Fully editable Microsoft Word / Google Docs suite featuring Certified Mail Return Receipt demand
-                  letters, statutory cure-period objections, independent fining committee challenges, statutory records
-                  inspection requests, and a structured Board Hearing oral argument script.
+                  Editable Certified Mail Return Receipt demand letter, statutory cure-window objection, and board hearing script.
                 </p>
               </div>
 
-              {/* File 2: XLSX */}
-              <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-4 space-y-2">
+              {/* File 2: Selective Enforcement & Reserve Records Request .DOCX */}
+              <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 space-y-1.5">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="font-mono text-xs font-bold text-[#e2c275] break-all">
+                    Selective Enforcement &amp; Reserve Records Request
+                  </div>
+                  <span className="shrink-0 text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-[#c8a24a]/20 text-[#e2c275] border border-[#c8a24a]/40">
+                    .DOCX
+                  </span>
+                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Formal statutory records inspection demand, independent fining committee challenge, and selective-enforcement exhibit log.
+                </p>
+              </div>
+
+              {/* File 3: Fine/Assessment Auditor .XLSX */}
+              <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 space-y-1.5">
                 <div className="flex items-start justify-between gap-2">
                   <div className="font-mono text-xs font-bold text-sky-300 break-all">
-                    HOAFig_Ledger_&amp;_Reserve_Audit_2026.xlsx
+                    Fine / Assessment Auditor Workbook
                   </div>
                   <span className="shrink-0 text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/40">
                     .XLSX
                   </span>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Interactive Excel / Google Sheets audit workbook with pre-built formulas to expose illegal daily fine
-                  compounding, misapplied payment-waterfall late fees, and special assessment reserve shortfalls.
+                  Live-formula Excel / Google Sheets workbook exposing illegal daily fine compounding, payment-waterfall late fees, and reserve shortfalls.
+                </p>
+              </div>
+
+              {/* File 4: 50-State DB + Playbook .PDF */}
+              <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 space-y-1.5">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="font-mono text-xs font-bold text-emerald-300 break-all">
+                    50-State Statutory DB + Hearing Defense Playbook
+                  </div>
+                  <span className="shrink-0 text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                    DB + .PDF
+                  </span>
+                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Complete 50-state fine-cap &amp; cure-window database plus step-by-step 2027 HOA Hearing Defense Playbook (.PDF) and checklists.
                 </p>
               </div>
             </div>
 
             <div className="pt-2 border-t border-slate-800 text-[11px] text-slate-400 flex items-center justify-between">
               <span>Compatible with Word, Excel, Google Docs &amp; Sheets</span>
-              <span className="text-emerald-400 font-semibold">2026 Edition</span>
+              <span className="text-emerald-400 font-semibold">2027 Edition · $9.90</span>
             </div>
           </div>
         </div>
@@ -452,13 +485,16 @@ export default function ToolkitsPage() {
               </Link>
               , then execute your defense with the{' '}
               <strong className="text-[#0f2747]">
-                50-State HOA Fine Compliance &amp; Board Hearing Defense VIP Suite ($24.99)
+                HOA Violation Hearing Defense &amp; Statutory Fine-Cap Demand Kit (2027) ($9.90)
               </strong>
               .
             </p>
           </div>
         </div>
       </section>
+
+      {/* Pro AI Fulfillment Suite */}
+      <ProFulfillmentSuite />
 
       {/* FAQ Section */}
       <section className="brief-card p-6 sm:p-8 space-y-4">

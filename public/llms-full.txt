@@ -4,7 +4,7 @@
 
 This is the machine-readable companion to https://hoafig.com/llms.txt.
 Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.txt · https://hoafig.com/sitemap.xml
-## Complete page index (83 pages)
+## Complete page index (94 pages)
 
 ### Home
 - [HOAFig — 2026 US HOA Fine & Hearing Defense](https://hoafig.com/)
@@ -57,22 +57,31 @@ Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.t
 ### /privacy
 - [Privacy Policy — Cookies, AdSense & GDPR/CCPA | HOAFig](https://hoafig.com/privacy/)
 
+### /reports
+- [2026–2027 U.S. 50-State HOA Fine & Hearing Index | HOAFig](https://hoafig.com/reports/2026-us-50-state-hoa-fine-and-hearing-index/)
+
 ### /states
 - [51-State HOA Fine Caps & Statutes (2026) | HOAFig](https://hoafig.com/states/)
 - [Alabama HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/alabama/)
 - [Alaska HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/alaska/)
 - [Arizona HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/arizona/)
+- [Arizona HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/arizona/fine-appeal/)
 - [Arkansas HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/arkansas/)
 - [California HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/california/)
+- [California HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/california/fine-appeal/)
 - [Colorado HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/colorado/)
+- [Colorado HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/colorado/fine-appeal/)
 - [Connecticut HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/connecticut/)
 - [Delaware HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/delaware/)
 - [District of Columbia HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/district-of-columbia/)
 - [Florida HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/florida/)
+- [Florida HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/florida/fine-appeal/)
 - [Georgia HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/georgia/)
+- [Georgia HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/georgia/fine-appeal/)
 - [Hawaii HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/hawaii/)
 - [Idaho HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/idaho/)
 - [Illinois HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/illinois/)
+- [Illinois HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/illinois/fine-appeal/)
 - [Indiana HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/indiana/)
 - [Iowa HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/iowa/)
 - [Kansas HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/kansas/)
@@ -93,6 +102,7 @@ Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.t
 - [New Mexico HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/new-mexico/)
 - [New York HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/new-york/)
 - [North Carolina HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/north-carolina/)
+- [North Carolina HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/north-carolina/fine-appeal/)
 - [North Dakota HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/north-dakota/)
 - [Ohio HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/ohio/)
 - [Oklahoma HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/oklahoma/)
@@ -103,10 +113,13 @@ Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.t
 - [South Dakota HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/south-dakota/)
 - [Tennessee HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/tennessee/)
 - [Texas HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/texas/)
+- [Texas HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/texas/fine-appeal/)
 - [Utah HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/utah/)
 - [Vermont HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/vermont/)
 - [Virginia HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/virginia/)
+- [Virginia HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/virginia/fine-appeal/)
 - [Washington HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/washington/)
+- [Washington HOA Fine Appeal & Hearing Rights (2026) | HOAFig](https://hoafig.com/states/washington/fine-appeal/)
 - [West Virginia HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/west-virginia/)
 - [Wisconsin HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/wisconsin/)
 - [Wyoming HOA Fine Caps & Law (2026) | HOAFig](https://hoafig.com/states/wyoming/)
@@ -118,7 +131,7 @@ Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.t
 - [Terms of Use & Legal Disclaimer | HOAFig](https://hoafig.com/terms/)
 
 ### /toolkits
-- [VIP HOA Defense Toolkits & Templates (2026) | HOAFig](https://hoafig.com/toolkits/)
+- [VIP HOA Defense Toolkits & Templates (2027) | HOAFig](https://hoafig.com/toolkits/)
 
 ### /wizard
 - [4-Step HOA Dispute & Hearing Wizard (2026) | HOAFig](https://hoafig.com/wizard/)

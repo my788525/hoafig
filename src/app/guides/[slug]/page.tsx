@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { HOA_GUIDES, GUIDES_BY_SLUG } from '@/data/guides';
 import { JsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
+import InlineHoaMiniCalc from '@/components/InlineHoaMiniCalc';
 
 export function generateStaticParams() {
   return HOA_GUIDES.map((g) => ({ slug: g.slug }));
@@ -141,7 +142,9 @@ export default async function GuideDetailPage({
             </section>
 
             {idx === 0 && (
-              <div id="defense-kit" className="scroll-mt-20">
+              <>
+                <InlineHoaMiniCalc relatedHref={g.relatedCalculator.href} relatedLabel={g.relatedCalculator.label} />
+                <div id="defense-kit" className="scroll-mt-20">
                 <ToolPaywallDossier
                   badge="Defense Playbook Kit"
                   title="Download Editable Hearing Briefs & Certified Mail Templates"
@@ -153,7 +156,8 @@ export default async function GuideDetailPage({
                     'Printable Hearing Brief PDF'
                   ]}
                 />
-              </div>
+                </div>
+              </>
             )}
           </div>
         ))}

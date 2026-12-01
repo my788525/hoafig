@@ -14,6 +14,7 @@ interface ToolPaywallDossierProps {
   docType?: string;
   storageKey?: string;
   sampleLines?: { label: string; value: string }[];
+  ctaLabel?: string;
 }
 
 export default function ToolPaywallDossier({
@@ -28,9 +29,11 @@ export default function ToolPaywallDossier({
   docType = "Official HOA Statutory Defense Packet",
   storageKey,
   sampleLines,
+  ctaLabel,
 }: ToolPaywallDossierProps) {
   const [showQr, setShowQr] = useState(false);
   const [previewTab, setPreviewTab] = useState<"docx" | "xlsx">("docx");
+  const [showSample, setShowSample] = useState(true);
   const [restoredNotice, setRestoredNotice] = useState(false);
   const [paymentSuccess, setPaymentSuccess] = useState(false);
   const [hasActivePass, setHasActivePass] = useState(false);
@@ -38,6 +41,12 @@ export default function ToolPaywallDossier({
   const [inputKey, setInputKey] = useState("");
   const [passError, setPassError] = useState("");
   const [verifyingPass, setVerifyingPass] = useState(false);
+  const [leadEmail, setLeadEmail] = useState("");
+  const [leadSending, setLeadSending] = useState(false);
+  const [leadMsg, setLeadMsg] = useState<{ ok: boolean; text: string } | null>(null);
+
+  const numericAmount = (dynamicAmount || "").replace(/[^0-9.]/g, "");
+  const proSuiteHref = `/toolkits/${numericAmount ? `?amount=${encodeURIComponent(numericAmount)}&calc=${encodeURIComponent(title)}` : `?calc=${encodeURIComponent(title)}`}#pro-suite`;
 
   const checkoutUrl = `https://checkout.dodopayments.com/buy/${encodeURIComponent(pid)}`;
   const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&margin=4&data=${encodeURIComponent(checkoutUrl)}`;
@@ -71,9 +80,76 @@ export default function ToolPaywallDossier({
             setTimeout(() => setRestoredNotice(false), 5000);
           }
         }
+        const jurisdictionLine = sampleLines?.find((s) => s.label.toLowerCase().includes("jurisdiction"))?.value || "";
+        const stateMatch = jurisdictionLine.match(/\(([A-Z]{2})\)/);
+        const summaryDetails = sampleLines?.map((s) => `${s.label}: ${s.value}`).join(" | ") || desc;
+        localStorage.setItem(
+          "matrix_pro_prefill",
+          JSON.stringify({
+            amount: numericAmount || "",
+            calc: title,
+            state: stateMatch ? stateMatch[1] : "",
+            details: summaryDetails,
+            updatedAt: new Date().toISOString(),
+          })
+        );
       } catch {}
     }
-  }, [storageKey]);
+  }, [storageKey, numericAmount, title, desc, sampleLines]);
+
+  const trackMatrixEvent = (eventName: string, extra?: Record<string, unknown>) => {
+    try {
+      if (typeof window !== "undefined" && typeof (window as unknown as { matrixTrack?: (ev: string, data?: Record<string, unknown>) => void }).matrixTrack === "function") {
+        (window as unknown as { matrixTrack: (ev: string, data?: Record<string, unknown>) => void }).matrixTrack(eventName, {
+          site,
+          offer_id: pid,
+          slot: "inline",
+          ...extra,
+        });
+      }
+    } catch {}
+  };
+
+  const handleToggleSample = () => {
+    const next = !showSample;
+    setShowSample(next);
+    if (next) {
+      trackMatrixEvent("SampleOpened", { calculation_type: title });
+    }
+  };
+
+  const handleSendNumbers = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const cleanEmail = leadEmail.trim().toLowerCase();
+    if (!cleanEmail) return;
+    setLeadSending(true);
+    setLeadMsg(null);
+    trackMatrixEvent("EmailSubmitted", { calculation_type: title });
+    try {
+      const res = await fetch("https://send.lianu.com/api/report/send", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          recipient_email: cleanEmail,
+          site_domain: site,
+          calculation_type: title,
+          summary_data: {
+            doc_type: docType,
+            disputed_amount: dynamicAmount || "N/A",
+            audit_summary: sampleLines?.map((s) => `${s.label}: ${s.value}`).join(" | ") || docType,
+            page_path: typeof window !== "undefined" ? window.location.pathname : "/",
+          },
+        }),
+      });
+      if (!res.ok) throw new Error("Failed");
+      setLeadMsg({ ok: true, text: "Free sample sent! Check your inbox in 1–2 minutes." });
+      setLeadEmail("");
+    } catch {
+      setLeadMsg({ ok: false, text: "Could not send right now. Please try again." });
+    } finally {
+      setLeadSending(false);
+    }
+  };
 
   const handleVerifyPass = async () => {
     const clean = inputKey.trim().toUpperCase();
@@ -248,44 +324,80 @@ export default function ToolPaywallDossier({
 
             <div className="pt-3 mt-2 border-t border-slate-800 space-y-2">
               <div className="flex items-center justify-between gap-1 text-[10px] font-mono">
-                <span className="text-[#e2c275] font-bold">LIVE KIT PREVIEW</span>
+                <span className="text-[#e2c275] font-bold">40/60 SAMPLE PREVIEW</span>
                 <div className="flex gap-1">
                   <button
                     type="button"
-                    onClick={() => setPreviewTab("docx")}
+                    onClick={() => {
+                      setPreviewTab("docx");
+                      if (!showSample) setShowSample(true);
+                      trackMatrixEvent("SampleOpened", { calculation_type: title, tab: "docx" });
+                    }}
                     className={`px-2 py-0.5 rounded cursor-pointer ${previewTab === "docx" ? "bg-[#c8a24a] text-[#09221c] font-bold" : "bg-slate-800 text-slate-300"}`}
                   >
                     .DOCX
                   </button>
                   <button
                     type="button"
-                    onClick={() => setPreviewTab("xlsx")}
+                    onClick={() => {
+                      setPreviewTab("xlsx");
+                      if (!showSample) setShowSample(true);
+                      trackMatrixEvent("SampleOpened", { calculation_type: title, tab: "xlsx" });
+                    }}
                     className={`px-2 py-0.5 rounded cursor-pointer ${previewTab === "xlsx" ? "bg-[#059669] text-white font-bold" : "bg-slate-800 text-slate-300"}`}
                   >
                     .XLSX
                   </button>
+                  <button
+                    type="button"
+                    onClick={handleToggleSample}
+                    className="px-2 py-0.5 rounded bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer"
+                  >
+                    {showSample ? "Hide" : "Preview"}
+                  </button>
                 </div>
               </div>
-              {previewTab === "docx" ? (
-                <div className="bg-white/95 text-slate-900 rounded-lg p-2.5 text-[10px] leading-snug space-y-1 font-serif">
-                  <div className="font-bold text-[#0c2921] uppercase tracking-wider text-[9px] font-mono">
-                    BOARD HEARING &amp; RECORDS DEMAND
+              {showSample && (
+                previewTab === "docx" ? (
+                  <div className="bg-white/95 text-slate-900 rounded-lg p-2.5 text-[10px] leading-snug space-y-1.5 font-serif">
+                    <div className="font-bold text-[#0c2921] uppercase tracking-wider text-[9px] font-mono">
+                      BOARD HEARING &amp; RECORDS DEMAND (40% CLEAR)
+                    </div>
+                    <div className="font-bold">Re: Statutory Cure &amp; Fine Cap Objection</div>
+                    <div className="text-[9px] text-slate-700">
+                      Notice of procedural defect: independent fining committee &amp; statutory cure period...
+                    </div>
+                    <div className="relative pt-1.5 border-t border-dashed border-slate-300">
+                      <div className="blur-[3.5px] select-none pointer-events-none text-[9px] text-slate-600 space-y-0.5">
+                        <div>Section III: Mandatory 14-Day Written Notice &amp; Records Inspection Demand</div>
+                        <div>Section IV: Selective Enforcement Exhibit Log &amp; Statutory Penalty Cap</div>
+                      </div>
+                      <div className="absolute inset-0 flex items-center justify-center bg-white/55">
+                        <span className="px-2 py-0.5 rounded-full bg-[#091a32] text-[#e2c275] text-[9px] font-bold font-sans">
+                          🔒 60% Redacted — Email Free Sample
+                        </span>
+                      </div>
+                    </div>
                   </div>
-                  <div className="font-bold">Re: Statutory Cure &amp; Fine Cap Objection</div>
-                  <div className="h-1.5 w-4/5 bg-slate-200 rounded" />
-                  <div className="text-[9px] text-slate-600">
-                    Notice of procedural defect: independent fining committee &amp; statutory cure period...
+                ) : (
+                  <div className="bg-slate-950 border border-slate-700 rounded-lg p-2 text-[9px] font-mono text-slate-300 space-y-1">
+                    <div className="grid grid-cols-3 text-emerald-400 font-bold border-b border-slate-800 pb-0.5">
+                      <span>Ledger</span><span>Assessed</span><span>Max Cap</span>
+                    </div>
+                    <div className="grid grid-cols-3"><span>Daily Fine</span><span className="text-rose-400">$1,200</span><span>$100</span></div>
+                    <div className="relative pt-1 border-t border-dashed border-slate-800">
+                      <div className="blur-[3.5px] select-none pointer-events-none space-y-1">
+                        <div className="grid grid-cols-3"><span>Late Fee</span><span className="text-rose-400">$250</span><span>$25</span></div>
+                        <div className="grid grid-cols-3"><span>Legal Fee</span><span className="text-rose-400">$650</span><span>$0</span></div>
+                      </div>
+                      <div className="absolute inset-0 flex items-center justify-center bg-slate-950/60">
+                        <span className="px-2 py-0.5 rounded-full bg-slate-900 border border-slate-700 text-[#e2c275] text-[9px] font-bold">
+                          🔒 60% Redacted
+                        </span>
+                      </div>
+                    </div>
                   </div>
-                  <div className="h-1.5 w-3/5 bg-slate-200 rounded" />
-                </div>
-              ) : (
-                <div className="bg-slate-950 border border-slate-700 rounded-lg p-2 text-[9px] font-mono text-slate-300 space-y-1">
-                  <div className="grid grid-cols-3 text-emerald-400 font-bold border-b border-slate-800 pb-0.5">
-                    <span>Ledger</span><span>Assessed</span><span>Max Cap</span>
-                  </div>
-                  <div className="grid grid-cols-3"><span>Daily Fine</span><span className="text-rose-400">$1,200</span><span>$100</span></div>
-                  <div className="grid grid-cols-3"><span>Late Fee</span><span className="text-rose-400">$250</span><span>$25</span></div>
-                </div>
+                )
               )}
             </div>
           </div>
@@ -354,7 +466,7 @@ export default function ToolPaywallDossier({
                 data-offer-id={pid}
                 className="flex-1 bg-[#c8a24a] hover:bg-[#e2c275] text-[#091a32] font-extrabold px-6 py-3.5 rounded-xl text-sm transition shadow-lg cursor-pointer"
               >
-                Unlock All-Access Matrix Pass ({price})
+                {ctaLabel || `Unlock All-Access Matrix Pass (${price})`}
               </button>
             )}
 
@@ -365,7 +477,37 @@ export default function ToolPaywallDossier({
             >
               {showQr ? "Hide QR" : "Pay via Phone"}
             </button>
+
+            <a
+              href={proSuiteHref}
+              className="px-4 py-3.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/40 text-xs font-bold text-center transition"
+            >
+              AI Pro Suite →
+            </a>
           </div>
+
+          <form onSubmit={handleSendNumbers} className="rounded-xl bg-[#091a32]/90 border border-slate-700/80 p-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+            <input
+              type="email"
+              required
+              value={leadEmail}
+              onChange={(e) => setLeadEmail(e.target.value)}
+              placeholder="you@example.com — Email Free Sample"
+              className="flex-1 bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:ring-1 focus:ring-[#c8a24a]"
+            />
+            <button
+              type="submit"
+              disabled={leadSending}
+              className="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-[#e2c275] border border-slate-600 text-xs font-bold transition cursor-pointer disabled:opacity-50"
+            >
+              {leadSending ? "Sending..." : "Email Free Sample"}
+            </button>
+          </form>
+          {leadMsg && (
+            <div className={`text-xs font-medium ${leadMsg.ok ? "text-emerald-400" : "text-rose-400"}`}>
+              {leadMsg.text}
+            </div>
+          )}
 
           {showQr && (
             <div className="p-4 bg-[#091a32] border border-slate-700 rounded-xl flex items-center gap-4">

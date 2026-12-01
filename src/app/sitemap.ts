@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/calculators/selective-enforcement-analyzer/',
     '/calculators/ccr-preemption-checker/',
     '/states/',
+    '/reports/2026-us-50-state-hoa-fine-and-hearing-index/',
     '/cases/',
     '/guides/',
     '/pitfalls/',
@@ -48,6 +49,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85
   }));
 
+  const top10AppealSlugs = [
+    'california',
+    'florida',
+    'texas',
+    'arizona',
+    'colorado',
+    'north-carolina',
+    'georgia',
+    'virginia',
+    'illinois',
+    'washington'
+  ];
+
+  const appealRoutes: MetadataRoute.Sitemap = top10AppealSlugs.map((slug) => ({
+    url: `${BASE}/states/${slug}/fine-appeal/`,
+    lastModified: '2026-11-30',
+    changeFrequency: 'monthly',
+    priority: 0.85
+  }));
+
   const caseRoutes: MetadataRoute.Sitemap = HOA_CASES.map((c) => ({
     url: `${BASE}/cases/${c.slug}/`,
     lastModified: '2026-11-01',
@@ -62,5 +83,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8
   }));
 
-  return [...routes, ...stateRoutes, ...caseRoutes, ...guideRoutes];
+  return [...routes, ...stateRoutes, ...appealRoutes, ...caseRoutes, ...guideRoutes];
 }

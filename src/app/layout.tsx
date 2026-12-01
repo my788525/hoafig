@@ -92,6 +92,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <CookieConsent />
         <Script src="https://mail.lianu.com/matrix-analytics.js" strategy="afterInteractive" />
+        <Script src="/article-interactive-bridge.js" strategy="afterInteractive" />
       </body>
     </html>
   );

@@ -69,14 +69,17 @@ export default function Hoa2027RuleAuditPage() {
       </section>
 
       <ToolPaywallDossier
-        badge="2027 HOA Hearing Defense VIP Suite"
-        title="Download Certified Mail Hearing & Records Demand Kit"
-        desc="Unlock editable .DOCX Certified Mail hearing demands, board conflict-of-interest objections, and 51-state fine cap citations."
+        badge="2027 Defense Kit · 7-File Bundle"
+        title="HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027)"
+        desc="Download the 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle: Certified Mail Hearing & Fine-Cap Demand .DOCX, Selective Enforcement & Reserve Records Request .DOCX, Fine/Assessment Auditor .XLSX, 50-State DB, and Playbook .PDF — only $9.90."
+        price="$9.90"
+        pid="pdt_0NszjQXB10fekXGN7jziK"
+        ctaLabel="Get 7-File Hearing Defense Kit ($9.90) →"
         features={[
-          'Editable .DOCX Certified Mail Demand Letters',
-          'Board Conflict & Notice-Defect Templates',
-          'HOA Ledger & Reserve Audit Workbook (.XLSX)',
-          '51-State Statutory Citation Matrix'
+          'Certified Mail Hearing & Fine-Cap Demand (.DOCX)',
+          'Selective Enforcement & Reserve Records Request (.DOCX)',
+          'Fine / Assessment Auditor (.XLSX) + 50-State DB',
+          '2027 HOA Hearing Defense Playbook (.PDF) · Only $9.90'
         ]}
       />
     </div>

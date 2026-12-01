@@ -600,9 +600,12 @@ Sincerely,
       </div>
 
       <ToolPaywallDossier
-        badge="VIP Hearing Defense Kit"
-        title="Download Certified Board Hearing Brief & Records Demand (.DOCX / .PDF)"
-        desc="Export an unwatermarked, board-ready statutory defense packet with editable Certified Mail templates, 51-state citation matrix, and ledger audit workbook."
+        badge="2027 Defense Kit · 7-File Bundle"
+        title="HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027)"
+        desc="Download the 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle: Certified Mail Hearing & Fine-Cap Demand .DOCX, Selective Enforcement & Reserve Records Request .DOCX, Fine/Assessment Auditor .XLSX, 50-State DB, and Playbook .PDF — only $9.90."
+        price="$9.90"
+        pid="pdt_0NszjQXB10fekXGN7jziK"
+        ctaLabel="Get 7-File Hearing Defense Kit ($9.90) →"
         dynamicAmount={audit.unlawfulExcess > 0 ? `$${audit.unlawfulExcess.toLocaleString()} Disputed` : undefined}
         storageKey="hoa_fine_compliance"
         sampleLines={[
@@ -611,10 +614,10 @@ Sincerely,
           { label: "Records Deadline", value: `${jurisdiction.recordsInspectionDays} Bus. Days` },
         ]}
         features={[
-          "Editable Word (.DOCX) Certified Mail Demand",
-          "Board Hearing Script & Exhibit Log",
-          "51-State Statutory Cap Citation Matrix",
-          "Reserve & Ledger Audit Spreadsheet",
+          "Certified Mail Hearing & Fine-Cap Demand (.DOCX)",
+          "Selective Enforcement & Reserve Records Request (.DOCX)",
+          "Fine / Assessment Auditor (.XLSX) + 50-State DB",
+          "2027 HOA Hearing Defense Playbook (.PDF) · Only $9.90",
         ]}
       />
     </div>

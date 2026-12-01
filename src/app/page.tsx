@@ -5,7 +5,8 @@ import { HOA_CASES } from '@/data/cases';
 import { HOA_GUIDES } from '@/data/guides';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
 import HiddenTrapsCallout from '@/components/HiddenTrapsCallout';
-import { JsonLd, datasetJsonLd } from '@/components/JsonLd';
+import HoaStatutoryMatrix from '@/components/HoaStatutoryMatrix';
+import { JsonLd, datasetJsonLd, faqJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: 'HOAFig — 2026 US HOA Fine & Hearing Defense' },
@@ -55,17 +56,35 @@ const CALCULATORS = [
 
 const FEATURED_STATES = ['CA', 'FL', 'TX', 'CO', 'NV', 'AZ', 'NC', 'VA'];
 
+const HOME_FAQS = [
+  {
+    q: 'Can an HOA fine me without advance notice and a hearing?',
+    a: 'No. Across major HOA jurisdictions including California (10 days), Florida (14 days), Texas (30 days certified mail), and Arizona (21 days), associations must provide statutory written notice, a cure period, and an opportunity to be heard before imposing fines.'
+  },
+  {
+    q: 'Which states cap HOA fines by statute?',
+    a: 'California (Cal. Civ. Code § 5850) caps most violation fines at $100, Florida (Fla. Stat. § 720.305) caps continuing fines at $1,000 unless governing documents state otherwise, and Colorado (C.R.S. § 38-33.3-209.5) caps fines at $500 with two 30-day cure windows.'
+  },
+  {
+    q: 'Can my HOA charge late fees or interest on unpaid fines?',
+    a: 'Many states—including California (Cal. Civ. Code § 5725) and Texas—restrict or prohibit charging interest, late fees, or non-judicial foreclosure solely for unpaid violation fines.'
+  }
+];
+
 export default function HomePage() {
   const spotlightStates = HOA_STATUTES_2026.filter((s) => FEATURED_STATES.includes(s.abbr));
 
   return (
     <div className="space-y-14 pb-10">
       <JsonLd
-        data={datasetJsonLd({
-          name: '2026 U.S. 51-Jurisdiction HOA Statutory Fine Cap & Compliance Dataset',
-          description: 'Verified statutory fine caps, cure/hearing periods, independent committee mandates, and solar/EV overrides across all 50 states and D.C.',
-          url: '/statutes/'
-        })}
+        data={[
+          datasetJsonLd({
+            name: '2026 U.S. 51-Jurisdiction HOA Statutory Fine Cap & Compliance Dataset',
+            description: 'Verified statutory fine caps, cure/hearing periods, independent committee mandates, and solar/EV overrides across all 50 states and D.C.',
+            url: '/statutes/'
+          }),
+          faqJsonLd(HOME_FAQS)
+        ]}
       />
 
       {/* Executive Hero */}
@@ -218,6 +237,8 @@ export default function HomePage() {
       </div>
 
       {/* State Spotlight */}
+      <HoaStatutoryMatrix />
+
       <section className="container-exec space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>

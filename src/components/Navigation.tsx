@@ -16,6 +16,7 @@ const RESEARCH_LINKS = [
   { href: '/cases/', label: 'Case Studies' },
   { href: '/guides/', label: 'Defense Guides' },
   { href: '/statutes/', label: 'Statute Index' },
+  { href: '/reports/2026-us-50-state-hoa-fine-and-hearing-index/', label: '2026–2027 Annual Index Report' },
   { href: '/methodology/', label: 'Methodology' }
 ];
 

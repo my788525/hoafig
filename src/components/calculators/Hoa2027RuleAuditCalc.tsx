@@ -126,6 +126,53 @@ export default function Hoa2027RuleAuditCalc() {
             url="https://hoafig.com/calculators/2027-hoa-rule-fine-audit/"
             label="Add 21-Day Deadline (.ics)"
           />
+          <a
+            href="https://checkout.dodopayments.com/buy/pdt_0NszjQXB10fekXGN7jziK?src=hoafig_calculators_Hoa2027RuleAuditCalc&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-offer-action="buy"
+            data-offer-id="pdt_0NszjQXB10fekXGN7jziK"
+            className="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-[#09221c] font-extrabold text-xs transition shadow-md"
+          >
+            Download 7-File Defense Kit ($9.90) →
+          </a>
+        </div>
+      </div>
+
+      {/* Live Personalized HOA Certified Mail Objection Preview (Sharp Top + Blurred Bottom) */}
+      <div className="rounded-2xl border-2 border-slate-300 bg-white shadow-lg overflow-hidden no-print">
+        <div className="bg-[#09221c] px-5 py-3 flex flex-wrap items-center justify-between gap-2 text-white">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
+            <span className="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Live Personalized HOA Objection Draft</span>
+          </div>
+          <span className="text-[11px] font-mono text-emerald-200">{result.statute}</span>
+        </div>
+        <div className="p-6 font-serif text-slate-800 space-y-3">
+          <div className="text-[11px] font-sans font-bold uppercase tracking-widest text-rose-700">
+            VIA USPS CERTIFIED MAIL — RETURN RECEIPT REQUESTED
+          </div>
+          <h4 className="text-base font-extrabold text-slate-950 font-sans">
+            FORMAL OBJECTION TO HOA FINE (${result.fineExcess.toLocaleString()} UNLAWFUL EXCESS) &amp; HEARING DEMAND
+          </h4>
+          <p className="text-sm leading-relaxed text-slate-800">
+            <strong>TO: HOA Board &amp; Management Company.</strong> Pursuant to <strong>{result.statute}</strong>, statutory law supersedes HOA CC&amp;Rs. Only <strong>{noticeDays} days</strong> notice was provided versus the mandatory <strong>{result.minNotice} days</strong>, rendering the fine procedurally defective.
+          </p>
+          <div className="relative pt-2">
+            <div className="select-none pointer-events-none blur-[3.5px] opacity-65 space-y-2 text-sm text-slate-700">
+              <p><strong>2. SELECTIVE ENFORCEMENT &amp; RECORDS DEMAND:</strong> Produce the 24-month violation ledger and committee hearing minutes within statutory inspection deadlines.</p>
+              <p><strong>3. DEMAND FOR LEDGER VACATUR:</strong> Remove ${result.fineExcess.toLocaleString()} in unlawful charges within 10 business days.</p>
+            </div>
+            <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-t from-white via-white/85 to-transparent p-4 text-center">
+              <a
+                href="https://checkout.dodopayments.com/buy/pdt_0NszjQXB10fekXGN7jziK?src=hoafig_calculators_Hoa2027RuleAuditCalc&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+                data-offer-id="pdt_0NszjQXB10fekXGN7jziK"
+                className="inline-flex items-center justify-center rounded-xl bg-emerald-600 hover:bg-emerald-500 px-6 py-3 text-sm font-black text-white shadow-lg transition no-underline font-sans"
+              >
+                Unlock Custom HOA Objection + 7-File Kit ($9.90) →
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>

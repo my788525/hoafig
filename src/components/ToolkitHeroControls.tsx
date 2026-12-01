@@ -13,9 +13,16 @@ export interface ToolkitStateOption {
 interface ToolkitHeroControlsProps {
   checkoutUrl: string;
   states: ToolkitStateOption[];
+  offerId?: string;
+  priceLabel?: string;
 }
 
-export default function ToolkitHeroControls({ checkoutUrl, states }: ToolkitHeroControlsProps) {
+export default function ToolkitHeroControls({
+  checkoutUrl,
+  states,
+  offerId = 'pdt_0NszjQXB10fekXGN7jziK',
+  priceLabel = '$9.90',
+}: ToolkitHeroControlsProps) {
   const [selectedState, setSelectedState] = useState<string>('California');
   const [isPreviewOpen, setIsPreviewOpen] = useState(false);
   const [previewTab, setPreviewTab] = useState<'docx' | 'xlsx'>('docx');
@@ -78,10 +85,10 @@ export default function ToolkitHeroControls({ checkoutUrl, states }: ToolkitHero
           target="_blank"
           rel="noopener noreferrer"
           data-offer-action="buy"
-          data-offer-id="pdt_0NsmkloFUuNMrFIQIYxtQ"
+          data-offer-id={offerId}
           className="inline-flex items-center justify-center bg-[#c8a24a] hover:bg-[#e2c275] text-[#091a32] font-extrabold px-7 py-4 rounded-xl text-sm sm:text-base transition shadow-lg text-center"
         >
-          Instant Buy VIP Suite — $24.99 →
+          Instant Buy 7-File Defense Kit — {priceLabel} →
         </a>
         <button
           type="button"
@@ -100,7 +107,7 @@ export default function ToolkitHeroControls({ checkoutUrl, states }: ToolkitHero
 
       {/* 3 Zero-Risk Badges */}
       <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-semibold text-emerald-300 bg-[#091a32]/70 border border-emerald-500/25 rounded-xl px-4 py-2.5">
-        <span>✓ Instant ZIP Download (.DOCX + .XLSX)</span>
+        <span>✓ 7-File Bundle (.DOCX + .XLSX + 50-State DB + .PDF)</span>
         <span className="hidden sm:inline text-slate-600">·</span>
         <span>✓ One-Time Payment (No Subscription)</span>
         <span className="hidden sm:inline text-slate-600">·</span>
@@ -271,10 +278,10 @@ export default function ToolkitHeroControls({ checkoutUrl, states }: ToolkitHero
                 target="_blank"
                 rel="noopener noreferrer"
                 data-offer-action="buy"
-                data-offer-id="pdt_0NsmkloFUuNMrFIQIYxtQ"
+                data-offer-id={offerId}
                 className="inline-flex items-center justify-center bg-[#c8a24a] hover:bg-[#e2c275] text-[#091a32] font-extrabold px-6 py-3 rounded-xl text-xs sm:text-sm transition shadow-lg text-center"
               >
-                Download Full VIP Suite — $24.99 →
+                Download 7-File Defense Kit — {priceLabel} →
               </a>
             </div>
           </div>
