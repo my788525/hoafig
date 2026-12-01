@@ -32,6 +32,26 @@ export default function GuidesIndexPage() {
         </p>
       </div>
 
+      <div className="brief-card p-6 bg-amber-50/60 border-[#c8a24a]/50 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div className="space-y-1">
+          <div className="text-[11px] font-mono uppercase tracking-widest text-[#c8a24a] font-bold">
+            STEP-2 ESCALATION ROADMAP · INTERACTIVE TOOL
+          </div>
+          <h2 className="text-lg font-extrabold text-[#0c2921]">
+            HOA Board Ignored Your Objection or Records Request?
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600 max-w-2xl">
+            Run our 3-step escalation playbook: State Ombudsman / DBPR pressure checklist, statutory records penalty estimator, and Board Recall / Small Claims evidence binder.
+          </p>
+        </div>
+        <Link
+          href="/guides/hoa-ignored-objection/"
+          className="px-5 py-3 rounded-xl bg-[#0c2921] hover:bg-[#0f332a] text-white text-xs font-bold whitespace-nowrap transition self-start md:self-center"
+        >
+          Open Step-2 Roadmap →
+        </Link>
+      </div>
+
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {HOA_GUIDES.map((g) => (
           <Link

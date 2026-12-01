@@ -4,7 +4,7 @@
 
 This is the machine-readable companion to https://hoafig.com/llms.txt.
 Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.txt · https://hoafig.com/sitemap.xml
-## Complete page index (94 pages)
+## Complete page index (95 pages)
 
 ### Home
 - [HOAFig — 2026 US HOA Fine & Hearing Defense](https://hoafig.com/)
@@ -41,6 +41,7 @@ Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.t
 
 ### /guides
 - [HOA Defense Guides & Statutory Playbooks (2026) | HOAFig](https://hoafig.com/guides/)
+- [HOA Board Ignored Your Objection or Records Request? 3-Step Roadmap (2026) | HOAFig](https://hoafig.com/guides/hoa-ignored-objection/)
 - [How to Fight an HOA Fine: 2026 Statutory Defense… | HOAFig](https://hoafig.com/guides/how-to-fight-an-hoa-fine/)
 - [Independent Fining Committees: Why Board-Only… | HOAFig](https://hoafig.com/guides/independent-fining-committees-explained/)
 - [Requesting HOA Financial, Reserve & Violation… | HOAFig](https://hoafig.com/guides/requesting-hoa-financial-violation-records/)

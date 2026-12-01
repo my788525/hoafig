@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/reports/2026-us-50-state-hoa-fine-and-hearing-index/',
     '/cases/',
     '/guides/',
+    '/guides/hoa-ignored-objection/',
     '/pitfalls/',
     '/toolkits/',
     '/statutes/',
