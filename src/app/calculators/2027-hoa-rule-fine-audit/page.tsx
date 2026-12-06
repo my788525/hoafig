@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Hoa2027RuleAuditCalc from '@/components/calculators/Hoa2027RuleAuditCalc';
+import HoaEnforceabilityWizard from '@/components/calculators/HoaEnforceabilityWizard';
 import StatutoryAuditStamp from '@/components/StatutoryAuditStamp';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
 import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
@@ -63,6 +64,8 @@ export default function Hoa2027RuleAuditPage() {
         </ul>
       </section>
 
+      <HoaEnforceabilityWizard />
+
       <Hoa2027RuleAuditCalc />
 
       <section className="brief-card p-6 sm:p-8 space-y-4">
@@ -81,20 +84,22 @@ export default function Hoa2027RuleAuditPage() {
         />
       </section>
 
-      <ToolPaywallDossier
-        badge="2027 Defense Kit · 7-File Bundle"
-        title="HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027)"
-        desc="Download the 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle: Certified Mail Hearing & Fine-Cap Demand .DOCX, Selective Enforcement & Reserve Records Request .DOCX, Fine/Assessment Auditor .XLSX, 50-State DB, and Playbook .PDF — only $9.90."
-        price="$9.90"
-        pid="pdt_0NszjQXB10fekXGN7jziK"
-        ctaLabel="Get 7-File Hearing Defense Kit ($9.90) →"
-        features={[
-          'Certified Mail Hearing & Fine-Cap Demand (.DOCX)',
-          'Selective Enforcement & Reserve Records Request (.DOCX)',
-          'Fine / Assessment Auditor (.XLSX) + 50-State DB',
-          '2027 HOA Hearing Defense Playbook (.PDF) · Only $9.90'
-        ]}
-      />
+      <div id="cure-demand-dossier">
+        <ToolPaywallDossier
+          badge="2027 Defense Kit · 7-File Bundle"
+          title="HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027)"
+          desc="Download the 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle: Certified Mail Hearing & Fine-Cap Demand .DOCX, Selective Enforcement & Reserve Records Request .DOCX, Fine/Assessment Auditor .XLSX, 50-State DB, and Playbook .PDF — only $9.90."
+          price="$9.90"
+          pid="pdt_0NszjQXB10fekXGN7jziK"
+          ctaLabel="Get 7-File Hearing Defense Kit ($9.90) →"
+          features={[
+            'Certified Mail Hearing & Fine-Cap Demand (.DOCX)',
+            'Selective Enforcement & Reserve Records Request (.DOCX)',
+            'Fine / Assessment Auditor (.XLSX) + 50-State DB',
+            '2027 HOA Hearing Defense Playbook (.PDF) · Only $9.90'
+          ]}
+        />
+      </div>
     </div>
   );
 }

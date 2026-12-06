@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/calculators/arc-override-checker/',
     '/calculators/selective-enforcement-analyzer/',
     '/calculators/ccr-preemption-checker/',
+    '/calculators/2027-hoa-rule-fine-audit/',
     '/states/',
     '/reports/2026-us-50-state-hoa-fine-and-hearing-index/',
     '/cases/',
