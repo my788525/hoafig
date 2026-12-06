@@ -32,6 +32,26 @@ export default function GuidesIndexPage() {
         </p>
       </div>
 
+      <div className="brief-card p-6 bg-emerald-50/70 border-[#059669]/40 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div className="space-y-1">
+          <div className="text-[11px] font-mono uppercase tracking-widest text-[#059669] font-bold">
+            NEW 2027 EMPIRICAL AUDIT · n=14 COHORT · $3,500 MEDIAN DISPUTE
+          </div>
+          <h2 className="text-lg font-extrabold text-[#0c2921]">
+            2027 State HOA Fine Caps ($100 Max), Special Assessments &amp; AC/Solar Bans
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600 max-w-2xl">
+            4-source homeowner defense audit comparing MN HF 1268, CA Civ. Code §§ 5605/4745/4750, FL SB 4-D &amp; § 720.305, TX § 209.006, and GA 2027 dispute hearings with copyable rebuttal scripts.
+          </p>
+        </div>
+        <Link
+          href="/guides/2027-hoa-fine-caps-special-assessments-audit/"
+          className="px-5 py-3 rounded-xl bg-[#059669] hover:bg-[#047857] text-white text-xs font-bold whitespace-nowrap transition self-start md:self-center"
+        >
+          Read 2027 Audit →
+        </Link>
+      </div>
+
       <div className="brief-card p-6 bg-amber-50/60 border-[#c8a24a]/50 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div className="space-y-1">
           <div className="text-[11px] font-mono uppercase tracking-widest text-[#c8a24a] font-bold">

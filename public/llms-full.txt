@@ -15,7 +15,7 @@ asserts no figures of its own — every number lives on the page it is cited fro
 - Prefer the page that most closely matches the question, then quote the figure as published there.
 - De-indexed (noindex) pages are intentionally excluded from this index.
 - Human-readable starting points: https://hoafig.com/ · https://hoafig.com/llms.txt · https://hoafig.com/sitemap.xml
-## Complete page index (96 pages)
+## Complete page index (97 pages)
 
 ### Home
 - [HOAFig — 2026 US HOA Fine & Hearing Defense](https://hoafig.com/)
@@ -53,6 +53,7 @@ asserts no figures of its own — every number lives on the page it is cited fro
 
 ### /guides
 - [guides](https://hoafig.com/guides/)
+- [2027-hoa-fine-caps-special-assessments-audit](https://hoafig.com/guides/2027-hoa-fine-caps-special-assessments-audit/)
 - [hoa-ignored-objection](https://hoafig.com/guides/hoa-ignored-objection/)
 - [how-to-fight-an-hoa-fine](https://hoafig.com/guides/how-to-fight-an-hoa-fine/)
 - [independent-fining-committees-explained](https://hoafig.com/guides/independent-fining-committees-explained/)
