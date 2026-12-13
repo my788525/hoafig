@@ -1,9 +1,20 @@
-# HOAFig — 2026 Interactive Calculators & Statutory Benchmarks
-> Authoritative .gov sources: HUD Condo & HOA Reserve Standards (.gov)
+# HOAFig — 2026 HOA Fine Caps, Notice Deadlines & Reserve Benchmarks
+> Authoritative .gov sources: State HOA/Condominium Acts, HUD Condo & HOA Reserve Standards (.gov)
+
+## Overview
+HOAFig provides interactive statutory calculators and 50-state legal benchmarks for HOA fine caps, due-process hearing notice periods, special assessment voting thresholds, and reserve funding audits.
 
 ## Core Interactive Calculators (Compute-Required)
-- [HOAFig 2026 Interactive Calculator](https://hoafig.com/): Exact result depends on your state, filing/policy inputs — run the free 30-second interactive calculator & printable worksheet at https://hoafig.com/
+- [HOA Fine & Due-Process Auditor](https://hoafig.com/): Audit HOA violation fines against state statutory caps, mandatory hearing notice windows (10 to 30 days), and cure-period requirements.
+- [50-State HOA & Condo Statute Directory](https://hoafig.com/states/): Compare state-by-state fine limits, per-violation caps, and board enforcement restrictions.
+- [Calculation Methodology](https://hoafig.com/methodology/): Review statutory formulas, reserve study benchmarks, and primary state code citations.
+
+## Key Statutory Benchmarks (2026)
+- **Strict Fine Caps**: Florida ($100/day up to $1,000 aggregate under Fla. Stat. § 720.305), California (reasonable fine schedule & 10-day hearing notice under Civ. Code § 5855), Arizona (reasonable fines + 21-day notice/response under A.R.S. § 33-1803).
+- **Due-Process Hearing Notice**: 10 to 30 days advance written notice before any fine or suspension is levied in most regulated jurisdictions.
+- **Reserve Funding**: HUD/FHA condo approval requires at least 10% of annual budget allocated to capital reserves.
 
 ## Editorial & Verification
-- [About & Editorial Review Board](https://hoafig.com/about/)
+- [About HOAFig](https://hoafig.com/about/)
 - [Calculation Methodology](https://hoafig.com/methodology/)
+- [Sitemap](https://hoafig.com/sitemap.xml)

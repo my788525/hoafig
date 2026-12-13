@@ -346,6 +346,89 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* SSR Citation-Ready Statutory Benchmark Block */}
+      <section className="container-exec pb-16">
+        <div className="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6 shadow-sm">
+          <div className="space-y-3">
+            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0c2921]">
+              2026 HOA Statutory Fine Caps &amp; Hearing Notice Benchmarks
+            </h2>
+            <p className="text-sm text-slate-700 leading-relaxed">
+              Under state HOA and condominium acts, boards cannot levy arbitrary fines or skip due process. Most regulated states mandate <strong>10 to 30 days</strong> of advance written hearing notice and cap continuing violation fines (such as Florida’s <strong>$100/day, $1,000 aggregate cap</strong>). Unlawful fee stacking or missed notice windows void the fine.{' '}
+              <Link href="/calculators/hoa-fine-cap/" className="font-bold text-[#0c2921] underline hover:text-[#059669]">
+                Audit your HOA violation fine against state caps →
+              </Link>
+            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="border-b-2 border-slate-200 text-[#0c2921]">
+                  <th className="py-2.5 pr-4 font-bold">State</th>
+                  <th className="py-2.5 pr-4 font-bold">Statutory Fine Cap</th>
+                  <th className="py-2.5 pr-4 font-bold">Hearing Advance Notice</th>
+                  <th className="py-2.5 font-bold">Primary Statute Citation</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100 text-slate-700">
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Florida</td>
+                  <td className="py-2.5 pr-4">$100/day ($1,000 max aggregate)</td>
+                  <td className="py-2.5 pr-4">14 days written notice</td>
+                  <td className="py-2.5">Fla. Stat. § 720.305(2)</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">California</td>
+                  <td className="py-2.5 pr-4">Reasonable published schedule</td>
+                  <td className="py-2.5 pr-4">10 days written notice</td>
+                  <td className="py-2.5">Cal. Civ. Code § 5855</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Texas</td>
+                  <td className="py-2.5 pr-4">Reasonable; cure-period required</td>
+                  <td className="py-2.5 pr-4">20–30 days cure/hearing notice</td>
+                  <td className="py-2.5">Tex. Prop. Code § 209.006</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Arizona</td>
+                  <td className="py-2.5 pr-4">Reasonable; no lien for fines</td>
+                  <td className="py-2.5 pr-4">21 days response/hearing window</td>
+                  <td className="py-2.5">A.R.S. § 33-1803</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Nevada</td>
+                  <td className="py-2.5 pr-4">$100/violation ($1,000 max)</td>
+                  <td className="py-2.5 pr-4">10 days written notice</td>
+                  <td className="py-2.5">NRS 116.31031</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="pt-2 border-t border-slate-100 text-xs text-slate-600 space-y-1.5">
+            <p>
+              <strong>Enforceable Fine Formula:</strong>{' '}
+              <code>Enforceable Fine = min(Assessed Fine, Statutory Cap) × (Valid Hearing Notice ? 1 : 0)</code>
+            </p>
+            <p>
+              <strong>Primary Data Sources:</strong>{' '}
+              <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0720/Sections/0720.305.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0c2921]">
+                Florida Statutes § 720.305 (.gov)
+              </a>
+              {' · '}
+              <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=5855" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0c2921]">
+                California Civil Code § 5855 (.gov)
+              </a>
+              {' · '}
+              <a href="https://www.hud.gov/program_offices/housing/sfh/title/ti_condo" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0c2921]">
+                HUD Condominium &amp; Reserve Standards (.gov)
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
