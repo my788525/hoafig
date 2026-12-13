@@ -65,9 +65,9 @@ export default function PrivacyPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-extrabold text-[#0f2747]">3. Analytics &amp; Payment Processing</h2>
+          <h2 className="text-lg font-extrabold text-[#0f2747]">3. Analytics, Email Delivery &amp; Payment Processing</h2>
           <p>
-            We use lightweight, privacy-conscious site analytics to measure aggregate page traffic, tool engagement, and checkout click events so we can prioritize statutory updates. We do not sell personal browsing histories to data brokers. If you choose to purchase an optional All-Access Matrix Pass, checkout and payment processing are handled securely by Dodo Payments under their own privacy policy and PCI-DSS security standards; HOAFig.com never receives or stores your credit card number.
+            We use privacy-conscious analytics—including Cloudflare Web Analytics (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">static.cloudflareinsights.com</code>) and our first-party telemetry script (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">mail.lianu.com/matrix-analytics.js</code>)—to measure aggregate page traffic, tool engagement, and checkout click events so we can prioritize statutory updates. We also display Google AdSense advertisements. If you request a statutory audit report by email or submit a contact inquiry, your message is routed through our first-party mail delivery service. We do not sell personal browsing histories to data brokers. If you choose to purchase an optional HOAFig Statutory Defense Toolkit, checkout and payment processing are handled securely by Dodo Payments (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">checkout.dodopayments.com</code>) under their own privacy policy and PCI-DSS security standards; HOAFig.com never receives or stores your credit card number.
           </p>
         </section>
 

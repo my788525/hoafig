@@ -34,7 +34,7 @@ export default function DisclaimerPage() {
         <section className="space-y-2">
           <h2 className="text-lg font-extrabold text-[#0f2747]">1. Not a Law Firm; No Attorney-Client Relationship</h2>
           <p>
-            HOAFig.com is an independent statutory research and educational compliance platform. Neither HOAFig.com nor its editorial team, software engineers, or research contributors is a law firm, and none of the calculators, statutory matrices, case studies, or downloadable templates provided on this website constitute formal legal advice. Accessing this website, running any interactive compliance workbench, or purchasing an optional All-Access Matrix Pass does not create an attorney-client relationship between you and HOAFig.com.
+            HOAFig.com is an independent statutory research and educational compliance platform. Neither HOAFig.com nor its editorial team, software engineers, or research contributors is a law firm, and none of the calculators, statutory matrices, case studies, or downloadable templates provided on this website constitute formal legal advice. Accessing this website, running any interactive compliance workbench, or purchasing an optional HOAFig Statutory Defense Toolkit does not create an attorney-client relationship between you and HOAFig.com.
           </p>
           <p>
             Homeowners facing active lien recordings, non-judicial or judicial foreclosure notices, litigation summonses, or complex covenant interpretation disputes should promptly consult a licensed real estate or community-association attorney in their state.

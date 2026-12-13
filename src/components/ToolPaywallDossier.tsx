@@ -197,7 +197,7 @@ export default function ToolPaywallDossier({
             <div className="w-14 h-14 bg-emerald-50 border border-emerald-200 text-emerald-700 rounded-full flex items-center justify-center text-2xl mx-auto">
               ✓
             </div>
-            <h4 className="text-2xl font-bold text-slate-900">All-Access Matrix Pass Confirmed</h4>
+            <h4 className="text-2xl font-bold text-slate-900">HOAFig Statutory Defense Toolkit Confirmed</h4>
             <p className="text-sm text-slate-600">
               Your official unwatermarked HOA Hearing Defense Brief &amp; Statutory Records Packet is ready to print or save as PDF.
             </p>
@@ -222,7 +222,7 @@ export default function ToolPaywallDossier({
       {showPassModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-4">
           <div className="bg-white border border-slate-200 rounded-xl p-6 sm:p-8 max-w-md w-full space-y-4 text-left shadow-xl">
-            <h4 className="text-lg font-bold text-slate-900">Unlock with All-Access Matrix Pass</h4>
+            <h4 className="text-lg font-bold text-slate-900">Unlock with HOAFig Statutory Defense Toolkit</h4>
             <p className="text-xs text-slate-600">
               Enter your 16-character license key (<code className="bg-slate-100 px-1 py-0.5 rounded text-slate-800 font-mono">PASS-XXXX-XXXX-XXXX-XXXX</code>).
             </p>
@@ -473,7 +473,7 @@ export default function ToolPaywallDossier({
                 data-offer-id={pid}
                 className="flex-1 bg-slate-900 hover:bg-slate-800 text-white font-semibold px-6 py-3.5 rounded-lg text-sm transition cursor-pointer"
               >
-                {ctaLabel || `Unlock All-Access Matrix Pass (${price})`}
+                {ctaLabel || `Unlock HOAFig Statutory Defense Toolkit (${price})`}
               </button>
             )}
 

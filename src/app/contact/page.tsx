@@ -31,7 +31,7 @@ export default function ContactPage() {
         <section className="space-y-2">
           <h2 className="text-lg font-extrabold text-[#0f2747]">1. Direct Email Support</h2>
           <p>
-            For statutory updates, legislative amendments, technical bug reports, privacy inquiries, or All-Access Matrix Pass billing support, please contact our editorial and support desk at{' '}
+            For statutory updates, legislative amendments, technical bug reports, privacy inquiries, or HOAFig Statutory Defense Toolkit billing support, please contact our editorial and support desk at{' '}
             <a href="mailto:support@hoafig.com" className="text-[#0f2747] font-bold underline">
               support@hoafig.com
             </a>
@@ -53,9 +53,9 @@ export default function ContactPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-extrabold text-[#0f2747]">3. All-Access Matrix Pass &amp; Order Support</h2>
+          <h2 className="text-lg font-extrabold text-[#0f2747]">3. HOAFig Statutory Defense Toolkit &amp; Order Support</h2>
           <p>
-            If you purchased an All-Access Matrix Pass via Dodo Payments and need help locating your 16-character license key (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">PASS-XXXX-XXXX-XXXX-XXXX</code>), downloading your editable <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.docx</code> or <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.xlsx</code> kit, or requesting a 30-day money-back refund, email{' '}
+            If you purchased an HOAFig Statutory Defense Toolkit via Dodo Payments and need help locating your 16-character license key (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">PASS-XXXX-XXXX-XXXX-XXXX</code>), downloading your editable <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.docx</code> or <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.xlsx</code> kit, or requesting a 30-day money-back refund, email{' '}
             <a href="mailto:support@hoafig.com" className="text-[#0f2747] font-bold underline">
               support@hoafig.com
             </a>{' '}

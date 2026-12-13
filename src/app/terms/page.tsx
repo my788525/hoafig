@@ -53,14 +53,14 @@ export default function TermsPage() {
         <section className="space-y-2">
           <h2 className="text-lg font-extrabold text-[#0f2747]">3. License &amp; Acceptable Use</h2>
           <p>
-            You are granted a limited, non-exclusive, non-transferable license to use HOAFig.com tools for personal, non-commercial homeowner defense, educational research, or individual property compliance audits. If you purchase an All-Access Matrix Pass, your license permits you to customize and print the included <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.docx</code>, <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.xlsx</code>, and <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.pdf</code> materials for your own household or property disputes. You may not scrape, bulk-republish, resell, or redistribute HOAFig.com&apos;s proprietary calculator code, statutory datasets, or paid templates as a competing commercial product.
+            You are granted a limited, non-exclusive, non-transferable license to use HOAFig.com tools for personal, non-commercial homeowner defense, educational research, or individual property compliance audits. If you purchase an HOAFig Statutory Defense Toolkit, your license permits you to customize and print the included <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.docx</code>, <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.xlsx</code>, and <code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">.pdf</code> materials for your own household or property disputes. You may not scrape, bulk-republish, resell, or redistribute HOAFig.com&apos;s proprietary calculator code, statutory datasets, or paid templates as a competing commercial product.
           </p>
         </section>
 
         <section className="space-y-2">
           <h2 className="text-lg font-extrabold text-[#0f2747]">4. Digital Products &amp; 30-Day Refund Policy</h2>
           <p>
-            All-Access Matrix Pass purchases are processed by Dodo Payments and delivered digitally via license key and instant download. Every purchase is backed by our 30-day money-back guarantee. If a defense kit does not meet your expectations, contact{' '}
+            HOAFig Statutory Defense Toolkit purchases are processed by Dodo Payments (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">checkout.dodopayments.com</code>) and delivered digitally via license key and instant download. Every purchase is backed by our 30-day money-back guarantee. If a defense kit does not meet your expectations, contact{' '}
             <a href="mailto:support@hoafig.com" className="text-[#0f2747] font-bold underline">
               support@hoafig.com
             </a>{' '}

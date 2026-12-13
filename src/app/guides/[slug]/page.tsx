@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { HOA_GUIDES, GUIDES_BY_SLUG } from '@/data/guides';
-import { JsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
+import { JsonLd, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
 import InlineHoaMiniCalc from '@/components/InlineHoaMiniCalc';
 
@@ -12,10 +12,10 @@ export function generateStaticParams() {
 
 function fitTitle(text: string, maxLen = 51): string {
   if (text.length <= maxLen) return text;
-  const cut = text.slice(0, maxLen - 1);
+  const cut = text.slice(0, maxLen);
   const lastSpace = cut.lastIndexOf(' ');
   const base = lastSpace > Math.floor(maxLen * 0.5) ? cut.slice(0, lastSpace) : cut;
-  return `${base.replace(/[\s—–:;,.-]+$/, '')}…`;
+  return base.replace(/[\s—–:;,.-]+$/, '');
 }
 
 export async function generateMetadata({
@@ -52,6 +52,14 @@ export default async function GuideDetailPage({
         ])}
       />
       <JsonLd data={faqJsonLd(g.faq)} />
+      <JsonLd
+        data={articleJsonLd({
+          headline: g.title,
+          description: g.description,
+          url: `/guides/${g.slug}/`,
+          dateModified: '2026-12-13'
+        })}
+      />
 
       <div className="space-y-3">
         <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">

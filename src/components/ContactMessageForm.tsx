@@ -126,7 +126,7 @@ export default function ContactMessageForm() {
               className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 bg-white focus:outline-none focus:border-[#0c2921]"
             >
               <option value="Statutory Correction">HOA / Condo Statute Correction</option>
-              <option value="Digital Kit & Pass Support">Defense Kit / Matrix Pass Support</option>
+              <option value="Digital Kit & Pass Support">Statutory Defense Toolkit Support</option>
               <option value="Calculator Bug Report">Calculator Edge Case / Bug Report</option>
               <option value="Press & Data Citation">Press / Dataset Citation</option>
               <option value="Privacy & GDPR/CCPA">Privacy / GDPR / CCPA Request</option>

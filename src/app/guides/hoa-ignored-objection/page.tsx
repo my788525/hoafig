@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { JsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
+import { JsonLd, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
 import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
 import HoaIgnoredObjectionClient from './HoaIgnoredObjectionClient';
 
@@ -37,6 +37,14 @@ export default function HoaIgnoredObjectionPage() {
         ])}
       />
       <JsonLd data={faqJsonLd(FAQS)} />
+      <JsonLd
+        data={articleJsonLd({
+          headline: 'What to Do When Your HOA Ignores Your Written Objection',
+          description: 'Step-by-step statutory escalation protocol when an HOA board ignores a timely hearing request or written objection.',
+          url: '/guides/hoa-ignored-objection/',
+          dateModified: '2026-12-13'
+        })}
+      />
 
       {/* Header */}
       <div className="space-y-3 border-b border-slate-200 pb-6">

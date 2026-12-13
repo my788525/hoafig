@@ -124,3 +124,38 @@ export function faqJsonLd(items: { q: string; a: string }[]) {
     }))
   };
 }
+
+export function articleJsonLd(opts: {
+  headline: string;
+  description: string;
+  url: string;
+  datePublished?: string;
+  dateModified?: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: opts.headline,
+    description: opts.description,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `${BASE}${opts.url}`
+    },
+    datePublished: opts.datePublished || '2026-01-15',
+    dateModified: opts.dateModified || '2026-12-13',
+    author: {
+      '@type': 'Organization',
+      name: 'HOAFig Statutory Research Team',
+      url: `${BASE}/about/`
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'HOAFig',
+      url: BASE,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${BASE}/favicon.svg`
+      }
+    }
+  };
+}

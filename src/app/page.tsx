@@ -6,6 +6,7 @@ import { HOA_GUIDES } from '@/data/guides';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
 import HiddenTrapsCallout from '@/components/HiddenTrapsCallout';
 import HoaStatutoryMatrix from '@/components/HoaStatutoryMatrix';
+import HomeQuickAudit from '@/components/HomeQuickAudit';
 import { JsonLd, datasetJsonLd, faqJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
@@ -121,6 +122,9 @@ export default function HomePage() {
                 Browse 51 State Statutes
               </Link>
             </div>
+            <div className="mt-6">
+              <HomeQuickAudit />
+            </div>
           </div>
 
           <div className="lg:col-span-5 mt-2 lg:mt-0 bg-[#09221c]/95 border border-[#19473a] rounded-2xl p-5 sm:p-6 space-y-4 shadow-2xl">
@@ -224,7 +228,7 @@ export default function HomePage() {
       {/* Inline Offer at ~35-40% Scroll Depth (Right After Core Tool Showcase) */}
       <div className="container-exec">
         <ToolPaywallDossier
-          badge="All-Access Matrix Pass"
+          badge="HOAFig Statutory Defense Toolkit"
           title="Unlock the Complete 2026 HOA Hearing Defense & Ledger Audit Suite"
           desc="Download editable Word (.DOCX) Certified Mail demand letters, 51-state fine cap citations, and reserve study audit workbooks."
           features={[

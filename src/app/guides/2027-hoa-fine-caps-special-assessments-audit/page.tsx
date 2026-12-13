@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { JsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
+import { JsonLd, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
 import StatutoryAuditStamp from '@/components/StatutoryAuditStamp';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
 import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
@@ -117,7 +117,13 @@ export default function Hoa2027FineCapsAuditGuidePage() {
             { name: 'Defense Guides', url: '/guides/' },
             { name: '2027 Fine Caps & Special Assessment Audit', url: '/guides/2027-hoa-fine-caps-special-assessments-audit/' }
           ]),
-          faqJsonLd(FAQS)
+          faqJsonLd(FAQS),
+          articleJsonLd({
+            headline: '2027 HOA Fine Caps & Special Assessments Audit',
+            description: '2027 statutory audit of HOA fine caps, notice windows, and special assessment voting thresholds across U.S. states.',
+            url: '/guides/2027-hoa-fine-caps-special-assessments-audit/',
+            dateModified: '2026-12-13'
+          })
         ]}
       />
 

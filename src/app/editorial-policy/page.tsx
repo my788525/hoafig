@@ -41,7 +41,7 @@ export default function EditorialPolicyPage() {
         <section className="space-y-2">
           <h2 className="text-lg font-extrabold text-[#0f2747]">2. Separation of Editorial Analysis &amp; Monetization</h2>
           <p>
-            Our editorial content, statutory calculators, and state compliance ratings are produced independently of advertising and digital product sales. HOAFig.com displays Google AdSense advertisements and offers optional All-Access Matrix Pass defense kits to fund ongoing statutory research and keep our core calculators free for every U.S. homeowner. Advertisers do not influence how we score HOA violation notices, interpret statutory caps, or rank procedural defenses. All sponsored or commercial offerings are clearly labeled and separated from statutory analysis.
+            Our editorial content, statutory calculators, and state compliance ratings are produced independently of advertising and digital product sales. HOAFig.com displays Google AdSense advertisements and offers optional HOAFig Statutory Defense Toolkit defense kits to fund ongoing statutory research and keep our core calculators free for every U.S. homeowner. Advertisers do not influence how we score HOA violation notices, interpret statutory caps, or rank procedural defenses. All sponsored or commercial offerings are clearly labeled and separated from statutory analysis.
           </p>
         </section>
 
