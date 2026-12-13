@@ -91,7 +91,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="flex-1">{children}</main>
         <Footer />
         <CookieConsent />
-        <Script src="https://mail.lianu.com/matrix-analytics.js" strategy="afterInteractive" />
         <Script src="/article-interactive-bridge.js" strategy="afterInteractive" />
       </body>
     </html>
