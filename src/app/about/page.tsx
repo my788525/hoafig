@@ -67,6 +67,17 @@ export default function AboutPage() {
             for full terms.
           </p>
         </section>
+
+        <section className="space-y-2">
+          <h2 className="text-lg font-extrabold text-[#0f2747]">5. Contact &amp; Corrections</h2>
+          <p>
+            For statutory citation updates, bug reports, or editorial inquiries, reach our research team at{' '}
+            <a href="mailto:team@hoafig.com" className="text-[#0f2747] font-bold underline">
+              team@hoafig.com
+            </a>
+            .
+          </p>
+        </section>
       </div>
     </div>
   );
