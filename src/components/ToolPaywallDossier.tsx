@@ -316,7 +316,7 @@ export default function ToolPaywallDossier({
             </div>
 
             <div className="border-t border-slate-200 pt-2 flex justify-between items-center text-[9px] text-slate-500 font-mono">
-              <span>ALL-ACCESS MATRIX PASS</span>
+              <span>HOAFIG STATUTORY DEFENSE TOOLKIT</span>
               <span>100% IN-BROWSER</span>
             </div>
 
