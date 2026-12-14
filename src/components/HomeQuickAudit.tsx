@@ -266,7 +266,7 @@ export default function HomeQuickAudit() {
 
       <VipConversionModule
         stateAbbr={stateAbbr}
-        stateName={statute.state}
+        stateName={statute.name}
         statuteCitation={statute.statuteCitation}
         billedFine={fine}
         capExcess={exceedsCap && maxCap ? fine - maxCap : 0}
