@@ -101,7 +101,15 @@ export default function CookieConsent() {
       aria-label="Cookie and Privacy Consent"
       className="fixed bottom-4 left-4 right-4 z-50 mx-auto max-w-4xl rounded-2xl border border-slate-700/80 bg-[#091a32]/95 p-4 sm:p-5 text-slate-200 shadow-2xl backdrop-blur-md no-print"
     >
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <button
+        type="button"
+        onClick={() => handleChoice('essential')}
+        aria-label="Close cookie banner"
+        className="absolute top-3 right-3 rounded-lg p-1 text-slate-400 hover:bg-slate-800 hover:text-white transition cursor-pointer"
+      >
+        <span aria-hidden="true" className="text-base leading-none font-bold">×</span>
+      </button>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between pr-6">
         <div className="space-y-1 text-xs leading-relaxed text-slate-300">
           <div className="font-bold text-white text-sm">
             Privacy &amp; Cookie Preferences (GDPR / CCPA)

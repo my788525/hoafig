@@ -15,7 +15,7 @@ export default function HoaStatutoryMatrix() {
       <div className="brief-card overflow-hidden">
         <div className="p-6 border-b border-slate-200 flex flex-col md:flex-row md:items-end md:justify-between gap-4">
           <div>
-            <div className="text-xs font-mono uppercase tracking-widest text-[#c8a24a] font-bold">
+            <div className="text-xs font-mono uppercase tracking-widest text-[#854d0e] font-bold">
               2026 STATUTORY MATRIX · TOP 10 HOA STATES
             </div>
             <h2 id="hoa-matrix-heading" className="mt-1 text-2xl font-extrabold text-[#0c2921]">
@@ -51,37 +51,37 @@ export default function HoaStatutoryMatrix() {
           <table className="w-full text-left border-collapse text-xs sm:text-sm">
             <thead>
               <tr className="bg-[#09221c] text-white text-[11px] font-mono uppercase tracking-wider">
-                <th scope="col" className="px-4 py-3">State</th>
-                <th scope="col" className="px-4 py-3">Notice / Cure</th>
-                <th scope="col" className="px-4 py-3">Statutory Fine Cap</th>
-                <th scope="col" className="px-4 py-3">Hearing Mandate</th>
-                <th scope="col" className="px-4 py-3">Primary Statute</th>
-                <th scope="col" className="px-4 py-3 text-right">Appeal Guide</th>
+                <th scope="col" className="px-2.5 py-2.5">State</th>
+                <th scope="col" className="px-2.5 py-2.5">Notice / Cure</th>
+                <th scope="col" className="px-2.5 py-2.5">Statutory Fine Cap</th>
+                <th scope="col" className="px-2.5 py-2.5">Hearing Mandate</th>
+                <th scope="col" className="px-2.5 py-2.5">Primary Statute</th>
+                <th scope="col" className="px-2.5 py-2.5 text-right">Appeal Guide</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200">
               {rows.map((s) => (
                 <tr key={s.abbr} className="hover:bg-slate-50 transition-colors">
-                  <td className="px-4 py-3 font-bold text-[#0c2921] whitespace-nowrap">
+                  <td className="px-2.5 py-2.5 font-bold text-[#0c2921] whitespace-nowrap">
                     {s.name} ({s.abbr})
                   </td>
-                  <td className="px-4 py-3 text-slate-700 whitespace-nowrap font-medium">
+                  <td className="px-2.5 py-2.5 text-slate-700 whitespace-nowrap font-medium">
                     {s.mandatoryNoticeDays}d notice / {s.mandatoryCureDays}d cure
                   </td>
-                  <td className="px-4 py-3 font-mono font-bold text-[#059669] whitespace-nowrap">
+                  <td className="px-2.5 py-2.5 font-mono font-bold text-[#059669] whitespace-nowrap">
                     {s.continuingFineCapUsd
                       ? `$${s.continuingFineCapUsd.toLocaleString()} cap`
                       : s.perViolationCapUsd
                       ? `$${s.perViolationCapUsd.toLocaleString()} / violation`
                       : 'Reasonable / Gov. Docs'}
                   </td>
-                  <td className="px-4 py-3 text-slate-600 max-w-xs truncate" title={s.hearingRight}>
+                  <td className="px-2.5 py-2.5 text-slate-600 max-w-[180px] truncate" title={s.hearingRight}>
                     {s.independentCommitteeRequired ? 'Independent Committee' : 'Board Hearing Right'}
                   </td>
-                  <td className="px-4 py-3 font-mono text-xs text-slate-600 max-w-xs truncate" title={s.primaryStatute}>
+                  <td className="px-2.5 py-2.5 font-mono text-xs text-slate-600 max-w-[180px] truncate" title={s.primaryStatute}>
                     {s.primaryStatute}
                   </td>
-                  <td className="px-4 py-3 text-right whitespace-nowrap">
+                  <td className="px-2.5 py-2.5 text-right whitespace-nowrap">
                     <Link
                       href={`/states/${s.slug}/fine-appeal/`}
                       className="text-xs font-bold text-[#0c2921] hover:text-[#059669] hover:underline"

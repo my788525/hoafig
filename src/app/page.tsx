@@ -160,6 +160,18 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Direct Answer Card */}
+      <section className="container-exec">
+        <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 sm:p-6 shadow-xs space-y-2">
+          <div className="text-[11px] font-mono uppercase tracking-widest font-bold text-[#854d0e]">
+            Direct Answer · 2026 HOA Fine &amp; Hearing Rules
+          </div>
+          <p className="text-sm sm:text-base text-[#0c2921] font-semibold leading-relaxed">
+            Most state HOA and condominium statutes require <strong>10–30 days</strong> of advance written hearing notice and cap non-health/safety fines (for example, <strong>$100/violation in California under AB 130</strong> and <strong>$100/day up to $1,000 aggregate in Florida</strong>). If your board skipped the statutory cure window, independent fining committee, or hearing notice, the fine is procedurally defective.
+          </p>
+        </div>
+      </section>
+
       {/* 4 Executive Calculators */}
       <section className="container-exec space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
@@ -337,7 +349,7 @@ export default function HomePage() {
               href={`/guides/${g.slug}/`}
               className="brief-card p-5 hover:border-[#0c2921] transition space-y-2"
             >
-              <div className="text-[11px] font-bold uppercase tracking-wider text-[#c8a24a]">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#854d0e]">
                 {g.category}
               </div>
               <h3 className="text-base font-extrabold text-[#0c2921]">{g.shortTitle}</h3>
@@ -381,9 +393,9 @@ export default function HomePage() {
                 </tr>
                 <tr>
                   <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">California</td>
-                  <td className="py-2.5 pr-4">Reasonable published schedule</td>
+                  <td className="py-2.5 pr-4">$100 / violation (AB 130 cap; published schedule &amp; health/safety exceptions)</td>
                   <td className="py-2.5 pr-4">10 days written notice</td>
-                  <td className="py-2.5">Cal. Civ. Code § 5855</td>
+                  <td className="py-2.5">Cal. Civ. Code §§ 5850, 5855 (AB 130)</td>
                 </tr>
                 <tr>
                   <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Texas</td>

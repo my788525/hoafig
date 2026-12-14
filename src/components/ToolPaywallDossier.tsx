@@ -26,7 +26,7 @@ export default function ToolPaywallDossier({
   site = "hoafig.com",
   features,
   dynamicAmount,
-  docType = "Official HOA Statutory Defense Packet",
+  docType = "HOA Statutory Defense & Hearing Reference Packet",
   storageKey,
   sampleLines,
   ctaLabel,
@@ -276,12 +276,12 @@ export default function ToolPaywallDossier({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-5 flex justify-center">
           <div className="w-full max-w-[330px] bg-white border border-slate-200 rounded-lg p-4 shadow-xs">
-            <div className="border-b border-slate-200 pb-3 flex justify-between items-center">
-              <div>
+            <div className="border-b border-slate-200 pb-3 flex justify-between items-center gap-3">
+              <div className="pr-2 min-w-0 flex-1">
                 <div className="text-[10px] font-mono uppercase tracking-widest text-slate-500">2026 STATUTORY BRIEF</div>
                 <div className="text-xs font-bold text-slate-900 uppercase">{docType}</div>
               </div>
-              <div className="w-7 h-7 rounded-full border border-slate-300 bg-slate-100 flex items-center justify-center text-[10px] text-slate-700 font-bold">
+              <div className="w-7 h-7 shrink-0 rounded-full border border-slate-300 bg-slate-100 flex items-center justify-center text-[10px] text-slate-700 font-bold">
                 §
               </div>
             </div>
