@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { HOA_GUIDES } from '@/data/guides';
 import { JsonLd, breadcrumbJsonLd } from '@/components/JsonLd';
+import { HearingTimelineVisual, Top15FineCapBarVisual } from '@/components/EmbeddableHoaVisuals';
 
 export const metadata: Metadata = {
   title: 'HOA Defense Guides & Statutory Playbooks (2026)',
@@ -30,6 +31,11 @@ export default function GuidesIndexPage() {
         <p className="text-slate-600 max-w-3xl text-sm sm:text-base leading-relaxed">
           Actionable legal-compliance playbooks with Direct Answer tables, evidentiary checklists, certified-mail timelines, and primary statutory citations across all 51 U.S. jurisdictions.
         </p>
+      </div>
+
+      <div className="space-y-6">
+        <HearingTimelineVisual />
+        <Top15FineCapBarVisual />
       </div>
 
       <div className="brief-card p-6 bg-emerald-50/70 border-[#059669]/40 flex flex-col md:flex-row md:items-center md:justify-between gap-4">

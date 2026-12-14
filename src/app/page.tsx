@@ -7,6 +7,7 @@ import ToolPaywallDossier from '@/components/ToolPaywallDossier';
 import HiddenTrapsCallout from '@/components/HiddenTrapsCallout';
 import HoaStatutoryMatrix from '@/components/HoaStatutoryMatrix';
 import HomeQuickAudit from '@/components/HomeQuickAudit';
+import { HoaDecisionTreeVisual } from '@/components/EmbeddableHoaVisuals';
 import { JsonLd, datasetJsonLd, faqJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
@@ -170,6 +171,11 @@ export default function HomePage() {
             Most state HOA and condominium statutes require <strong>10–30 days</strong> of advance written hearing notice and cap non-health/safety fines (for example, <strong>$100/violation in California under AB 130</strong> and <strong>$100/day up to $1,000 aggregate in Florida</strong>). If your board skipped the statutory cure window, independent fining committee, or hearing notice, the fine is procedurally defective.
           </p>
         </div>
+      </section>
+
+      {/* Inline SVG Decision Tree */}
+      <section className="container-exec">
+        <HoaDecisionTreeVisual />
       </section>
 
       {/* 4 Executive Calculators */}
