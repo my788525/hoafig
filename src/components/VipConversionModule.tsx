@@ -322,6 +322,31 @@ export default function VipConversionModule({
             + Add Hearing Deadline (.ics)
           </button>
         </div>
+
+        {/* Dual-Tier Frosted Preview + Trust Strip */}
+        <div className="mt-4 rounded-xl border border-slate-200 bg-white/80 backdrop-blur-md p-4 shadow-sm">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+              <div className="text-xs font-extrabold uppercase tracking-wider text-slate-900">
+                Dual-Tier Statutory Defense Pack — $9 Starter · $19–$29 Complete Hearing Kit
+              </div>
+              <p className="text-xs text-slate-600 mt-1">
+                $9 Single-Notice Rebuttal &amp; Cure Demand · $19–$29 Full Board Hearing Brief, Certified-Mail Templates &amp; 51-State Statute Citations.
+              </p>
+            </div>
+            <a
+              href="/toolkits"
+              className="shrink-0 inline-flex items-center justify-center rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 transition"
+            >
+              Preview Tiers ($9 / $19–$29) →
+            </a>
+          </div>
+          <div className="mt-3 pt-2.5 border-t border-slate-200/80 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] font-medium text-slate-500">
+            <span>✓ 100% Client-Side Privacy</span>
+            <span>✓ Instant Printable PDF/DOCX</span>
+            <span>✓ 2026–2027 Enacted State Statutes</span>
+          </div>
+        </div>
       </div>
     </section>
   );

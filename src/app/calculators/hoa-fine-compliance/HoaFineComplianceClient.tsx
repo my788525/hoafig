@@ -75,6 +75,8 @@ export default function HoaFineComplianceClient() {
   const [certifiedMailSent, setCertifiedMailSent] = useState(false);
   const [similarViolationsUnfined, setSimilarViolationsUnfined] = useState(true);
   const [ccrFineScheduleMissing, setCcrFineScheduleMissing] = useState(false);
+  const [writtenCureWindowProvided, setWrittenCureWindowProvided] = useState(false);
+  const [exactCcrSectionCited, setExactCcrSectionCited] = useState(false);
 
   const applyPreset = (p: Preset) => {
     setStateAbbr(p.stateAbbr);
@@ -469,6 +471,28 @@ Sincerely,
                   />
                   <span className="font-medium text-slate-700">
                     No Recorded CC&amp;R Fine Schedule Provided
+                  </span>
+                </label>
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={writtenCureWindowProvided}
+                    onChange={(e) => setWrittenCureWindowProvided(e.target.checked)}
+                    className="rounded border-slate-300"
+                  />
+                  <span className="font-medium text-slate-700">
+                    Written Cure Window Provided Before Fine
+                  </span>
+                </label>
+                <label className="flex items-center gap-2 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={exactCcrSectionCited}
+                    onChange={(e) => setExactCcrSectionCited(e.target.checked)}
+                    className="rounded border-slate-300"
+                  />
+                  <span className="font-medium text-slate-700">
+                    Exact CC&amp;R Section &amp; Violation Date Cited
                   </span>
                 </label>
               </div>
