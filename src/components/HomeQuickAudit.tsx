@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
+import VipConversionModule from '@/components/VipConversionModule';
 
 const DODO_PACKET_URL =
   'https://checkout.dodopayments.com/buy/pdt_0NszjQXB10fekXGN7jziK?src=hoafig_quick_audit&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
@@ -262,6 +263,26 @@ export default function HomeQuickAudit() {
           Open Full {stateAbbr} Workbench →
         </Link>
       </div>
+
+      <VipConversionModule
+        stateAbbr={stateAbbr}
+        stateName={statute.state}
+        statuteCitation={statute.statuteCitation}
+        billedFine={fine}
+        capExcess={exceedsCap && maxCap ? fine - maxCap : 0}
+        defectsChecked={[
+          ...(hasNoticeDefect ? [`Notice < ${reqNotice} Days`] : []),
+          ...(exceedsCap ? [`Exceeds $${maxCap} Cap`] : []),
+          ...(missingSpecifics ? ['Missing Written Specifics'] : []),
+        ].length > 0
+          ? [
+              ...(hasNoticeDefect ? [`Notice < ${reqNotice} Days`] : []),
+              ...(exceedsCap ? [`Exceeds $${maxCap} Cap`] : []),
+              ...(missingSpecifics ? ['Missing Written Specifics'] : []),
+            ]
+          : ['6-Point Procedural Audit']}
+        noticeDays={reqNotice || 14}
+      />
 
       {/* Next-Step Decision Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2 border-t border-white/10">
