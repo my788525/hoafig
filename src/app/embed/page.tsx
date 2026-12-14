@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Hoa2027RuleAuditCalc from '@/components/calculators/Hoa2027RuleAuditCalc';
 import EmbedCodeBox from '@/components/EmbedCodeBox';
+import EmbeddableHoaVisuals from '@/components/EmbeddableHoaVisuals';
 
 export const metadata: Metadata = {
   title: 'Embed Free HOA Fine Compliance Widget',
@@ -32,6 +33,8 @@ export default function HoaEmbedPage() {
         embedUrl="https://hoafig.com/embed/"
         accentClass="bg-[#c8a24a] hover:bg-[#e2c275] text-[#09221c]"
       />
+
+      <EmbeddableHoaVisuals />
     </div>
   );
 }

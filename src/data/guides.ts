@@ -24,6 +24,96 @@ export interface HoaGuide {
 
 export const HOA_GUIDES: HoaGuide[] = [
   {
+    slug: '14-day-hoa-violation-response-playbook',
+    title: 'The 14-Day HOA Violation Response Playbook: Procedural Questions to Ask at Your Board Hearing (With Statutory Checklists)',
+    shortTitle: '14-Day HOA Violation Response Playbook',
+    category: 'Hearing Defense',
+    readTime: '9 min read',
+    updated: '2026-12-14',
+    description:
+      'A 14-day statutory response playbook for HOA violation notices: how to audit notice-window defects, demand written specifics, and ask the exact procedural questions that preserve your record at a board or fining-committee hearing.',
+    directAnswer: {
+      question: 'What are the 4 mandatory procedural checks in a 14-day HOA violation response?',
+      rows: [
+        {
+          factor: '1. Advance Hearing Notice',
+          rule: 'Most states require 10 to 14 days advance written notice before a fine or suspension can be imposed.',
+          statuteExample: 'Fla. Stat. § 720.305(2)(b) (14 days); Cal. Civ. Code § 5855(a) (10 days)'
+        },
+        {
+          factor: '2. Written Violation Specifics',
+          rule: 'Notice must state the exact CC&R/rule section, date/location of alleged conduct, and cure or hearing rights.',
+          statuteExample: 'Tex. Prop. Code § 209.006(b); Ariz. Rev. Stat. § 33-1803(B)'
+        },
+        {
+          factor: '3. Statutory Fine Cap',
+          rule: 'Per-violation and continuing fines cannot exceed state statutory ceilings regardless of higher CC&R schedules.',
+          statuteExample: 'Cal. Civ. Code § 5850 ($100); Fla. Stat. § 720.305 ($100/day, $1,000 max)'
+        },
+        {
+          factor: '4. Independent Decision-Maker',
+          rule: 'In states like Florida, fines require approval by an independent committee of non-board, non-family members.',
+          statuteExample: 'Fla. Stat. § 720.305(2)(b); N.C. Gen. Stat. § 47F-3-107.1'
+        }
+      ]
+    },
+    sections: [
+      {
+        heading: 'Days 1–3: Audit the Notice for Statutory & Delivery Defects',
+        body: [
+          'Do not pay or ignore an HOA violation letter on day one. First, log the postmark date, delivery method (regular mail vs. certified mail), and the scheduled hearing date. Under statutes such as Fla. Stat. § 720.305(2)(b) (14 days) and Cal. Civ. Code § 5855(a) (10 days), an association cannot lawfully impose a fine if it shortens the statutory notice window.',
+          'Check whether the notice identifies the exact governing-document provision, the specific date and nature of the alleged violation, and whether a reasonable cure period was offered. In Texas (Tex. Prop. Code § 209.006), failure to send required statutory notice by verified/certified mail with cure-period disclosures can invalidate the fine and any related attorney-fee shifting.'
+        ],
+        callout:
+          'Statutory Checklist (Days 1–3): (1) Postmark-to-hearing days ≥ state minimum; (2) Certified mail used where required; (3) Exact CC&R section cited; (4) Cure deadline clearly stated.'
+      },
+      {
+        heading: 'Days 4–7: Request the Violation File & Selective-Enforcement Records',
+        body: [
+          'Send a concise written request (email plus certified mail) asking for: (a) all photographs, inspection logs, and timestamps relied upon by management; (b) the current board-adopted fine schedule; and (c) confirmation of whether the violation is classified as a single or continuing offense.',
+          'Under state inspection statutes (e.g., Cal. Civ. Code § 5200, Fla. Stat. § 720.303(5)), members have a statutory right to inspect association records. Documenting any refusal or delay creates a clear procedural record before the hearing.'
+        ]
+      },
+      {
+        heading: 'Days 8–14: Procedural Questions to Ask at Your Board or Committee Hearing',
+        body: [
+          'At the hearing, stay calm, keep your remarks under 5 minutes, and ask procedural questions on the record so they appear in the hearing minutes:',
+          '1. "Can the board/committee confirm on the record the exact date this notice was mailed and verify that it met the statutory advance-notice window?"',
+          '2. "Which specific section of the recorded CC&Rs—not just a management summary—authorizes this fine amount?"',
+          '3. "In states requiring an independent fining committee (such as Florida), can you confirm that no member of this committee is a board director, officer, or spouse/relative of a director?"',
+          '4. "Has the association enforced this exact rule consistently against neighboring lots with identical conditions?"'
+        ],
+        callout:
+          'Always hand the committee a 1-page written summary of your procedural objections and ask that it be attached to the official hearing minutes.'
+      },
+      {
+        heading: 'Post-Hearing: Written Decision, Fine Cap Audit & Escalation',
+        body: [
+          'Following the hearing, the board or committee must issue a written decision within the statutory window (for example, 15 days under Cal. Civ. Code § 5855(c)). If a fine is imposed, compare the billed amount against your state statutory cap—many boards mistakenly apply outdated CC&R fine schedules that exceed modern state caps.',
+          'If the association ignores a documented statutory defect, preserve your certified-mail receipts and hearing summary for state-mandated pre-suit ADR/mediation or small-claims review.'
+        ]
+      }
+    ],
+    relatedCalculator: {
+      href: '/calculators/hoa-fine-compliance/',
+      label: 'Run 50-State HOA Fine & Notice Compliance Calculator'
+    },
+    faq: [
+      {
+        q: 'Can an HOA fine me without a hearing?',
+        a: 'In most U.S. states with HOA statutory frameworks (including CA, FL, TX, AZ, CO, NC, VA, and WA), an association cannot levy a fine without first providing written notice and an opportunity for a hearing before the board or an independent committee.'
+      },
+      {
+        q: 'What if the HOA gave me 7 days notice instead of 14 days?',
+        a: 'If your state statute mandates 10 or 14 days advance written notice (such as Fla. Stat. § 720.305 or Cal. Civ. Code § 5855), a 7-day notice is a facial procedural defect. Object in writing before and during the hearing and request that the fine be vacated or the hearing rescheduled.'
+      },
+      {
+        q: 'Does curing the violation before the hearing stop the fine?',
+        a: 'In many states (such as Texas under Tex. Prop. Code § 209.006 and Florida under Fla. Stat. § 720.305), if a curable violation is remedied within the statutory cure period, no fine may be imposed.'
+      }
+    ]
+  },
+  {
     slug: 'how-to-fight-an-hoa-fine',
     title: 'How to Fight an HOA Fine: 2026 Statutory Defense Playbook',
     shortTitle: 'How to Fight an HOA Fine',

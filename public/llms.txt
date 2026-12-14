@@ -7,6 +7,9 @@ HOAFig provides interactive statutory calculators and 50-state legal benchmarks 
 ## Core Interactive Calculators (Compute-Required)
 - [HOA Fine & Due-Process Auditor](https://hoafig.com/): Audit HOA violation fines against state statutory caps, mandatory hearing notice windows (10 to 30 days), and cure-period requirements.
 - [50-State HOA & Condo Statute Directory](https://hoafig.com/states/): Compare state-by-state fine limits, per-violation caps, and board enforcement restrictions.
+- [2026–2027 50-State HOA Fine Cap & Hearing Index](https://hoafig.com/research/2026-2027-50-state-hoa-fine-cap-and-hearing-index/): Full 50-state statutory matrix with exact state code citations, CSV export, and Dataset JSON-LD.
+- [14-Day HOA Violation Response Playbook](https://hoafig.com/guides/14-day-hoa-violation-response-playbook/): Procedural questions to ask at your board hearing with statutory checklists.
+- [Embeddable HOA SVG Charts & Compliance Widget](https://hoafig.com/embed/): Free-with-attribution decision tree, hearing notice timeline, and top-15 state fine cap comparison SVGs.
 - [Calculation Methodology](https://hoafig.com/methodology/): Review statutory formulas, reserve study benchmarks, and primary state code citations.
 
 ## Key Statutory Benchmarks (2026)
