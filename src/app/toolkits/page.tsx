@@ -12,9 +12,9 @@ export const metadata: Metadata = {
   alternates: { canonical: '/toolkits/' }
 };
 
-const CHECKOUT_URL = 'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_toolkits&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+const CHECKOUT_URL = 'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_toolkits&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 const B2B_CHECKOUT_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_2c4hh7ur6FcpEoG6qHpjuN?src=toolkits_hub&b2b_site=hoafig.com&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_2c4hh7ur6FcpEoG6qHpjuN&src=toolkits_hub&b2b_site=hoafig.com&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 const FAQS = [
   {

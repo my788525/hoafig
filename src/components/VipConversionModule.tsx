@@ -6,10 +6,10 @@ import { useEffect, useRef, useState } from 'react';
 // Tier 1 ($9): Written Fine Dispute Letter
 // TODO: Replace with $9 single-letter Dodo link when created
 export const DODO_TIER1_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_tier1_letter&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_tier1_letter&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 // Tier 2 ($24.99): Complete HOA Hearing Defense Packet (MOST POPULAR)
 export const DODO_TIER2_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_tier2_packet&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_tier2_packet&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 interface VipConversionModuleProps {
   stateAbbr: string;

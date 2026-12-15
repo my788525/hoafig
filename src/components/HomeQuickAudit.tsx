@@ -6,7 +6,7 @@ import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
 import VipConversionModule from '@/components/VipConversionModule';
 
 const DODO_PACKET_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_quick_audit&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_quick_audit&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 export default function HomeQuickAudit() {
   const [stateAbbr, setStateAbbr] = useState('FL');

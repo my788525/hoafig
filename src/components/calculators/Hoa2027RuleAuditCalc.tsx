@@ -127,7 +127,7 @@ export default function Hoa2027RuleAuditCalc() {
             label="Add 21-Day Deadline (.ics)"
           />
           <a
-            href="https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_calculators_Hoa2027RuleAuditCalc&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+            href="https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_calculators_Hoa2027RuleAuditCalc&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
             target="_blank"
             rel="noopener noreferrer"
             data-offer-action="buy"
@@ -165,7 +165,7 @@ export default function Hoa2027RuleAuditCalc() {
             </div>
             <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-t from-white via-white/85 to-transparent p-4 text-center">
               <a
-                href="https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_calculators_Hoa2027RuleAuditCalc&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
+                href="https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_calculators_Hoa2027RuleAuditCalc&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess"
                 data-offer-id="pdt_0NszjQXB10fekXGN7jziK"
                 className="inline-flex items-center justify-center rounded-xl bg-emerald-600 hover:bg-emerald-500 px-6 py-3 text-sm font-black text-white shadow-lg transition no-underline font-sans"
               >
