@@ -22,7 +22,7 @@ export default function ToolPaywallDossier({
   title,
   desc,
   price = "$24.99",
-  pid = "pdt_0NsmkloFUuNMrFIQIYxtQ",
+  pid = "prod_8ZNFikYaIvMxS0yKe7lBO",
   site = "hoafig.com",
   features,
   dynamicAmount,

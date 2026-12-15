@@ -106,7 +106,7 @@ interface KitTier {
 const KIT_TIERS: KitTier[] = [
   {
     id: 'fine',
-    pid: 'pdt_0NsmkloFUuNMrFIQIYxtQ',
+    pid: 'prod_8ZNFikYaIvMxS0yKe7lBO',
     price: '$24.99',
     badge: 'Fine & Hearing Defense Suite',
     title: '50-State HOA Fine Compliance & Board Hearing Defense VIP Suite',
@@ -122,7 +122,7 @@ const KIT_TIERS: KitTier[] = [
   },
   {
     id: 'arc',
-    pid: 'pdt_0NsmwwfDV7JbBnq8xutN0',
+    pid: 'prod_2Ajd895pO5SMWwnxipYU7K',
     price: '$29.99',
     badge: 'ARC Statutory Override Kit',
     title: 'Solar Access, EV Charger & FCC OTARD Statutory Override Kit',
@@ -138,7 +138,7 @@ const KIT_TIERS: KitTier[] = [
   },
   {
     id: 'reserve',
-    pid: 'pdt_0Nsmwx3dR4hTpaHlLUuUt',
+    pid: 'prod_5bIJyM5SyAlnOmzD7Of3zM',
     price: '$39.99',
     badge: 'Reserve & Assessment Pack',
     title: 'HOA Reserve Study Audit & Special Assessment Petition Pack',

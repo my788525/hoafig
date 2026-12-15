@@ -139,7 +139,7 @@ export default function WizardPage() {
           title="50-State HOA Fine Compliance & Board Hearing Defense VIP Suite"
           desc="Complete editable Word (.DOCX) Certified Mail demand letters, 51-state fine cap citations, and board hearing scripts tailored to your HOA dispute."
           price="$24.99"
-          pid="pdt_0NsmkloFUuNMrFIQIYxtQ"
+          pid="prod_8ZNFikYaIvMxS0yKe7lBO"
           docType="HOA Fine & Hearing Defense Suite"
           storageKey="hoa_dispute_wizard"
           features={[

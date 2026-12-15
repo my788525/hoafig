@@ -12,9 +12,9 @@ export const metadata: Metadata = {
   alternates: { canonical: '/toolkits/' }
 };
 
-const CHECKOUT_URL = 'https://checkout.dodopayments.com/buy/pdt_0NszjQXB10fekXGN7jziK?src=hoafig_toolkits&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+const CHECKOUT_URL = 'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_toolkits&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 const B2B_CHECKOUT_URL =
-  'https://checkout.dodopayments.com/buy/pdt_0NrujTQMAWzTIJb4VscRu?src=toolkits_hub&b2b_site=hoafig.com&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_2c4hh7ur6FcpEoG6qHpjuN?src=toolkits_hub&b2b_site=hoafig.com&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 const FAQS = [
   {
@@ -94,7 +94,7 @@ const productJsonLd = {
     {
       '@type': 'Offer',
       name: 'Property Manager, CAM & HOA Board Multi-Community Commercial License',
-      sku: 'pdt_0NrujTQMAWzTIJb4VscRu',
+      sku: 'prod_2c4hh7ur6FcpEoG6qHpjuN',
       url: B2B_CHECKOUT_URL,
       priceCurrency: 'USD',
       price: '99.00',
@@ -310,7 +310,7 @@ export default function ToolkitsPage() {
         className="bg-white border-2 border-[#0f2747] rounded-2xl p-6 sm:p-8 shadow-lg relative overflow-hidden"
         data-matrix-offer="1"
         data-offer-slot="store_b2b_tier"
-        data-offer-id="pdt_0NrujTQMAWzTIJb4VscRu"
+        data-offer-id="prod_2c4hh7ur6FcpEoG6qHpjuN"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-4">
@@ -322,7 +322,7 @@ export default function ToolkitsPage() {
                 Property Managers · CAMs · HOA Boards
               </span>
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600 border border-slate-200">
-                SKU: pdt_0NrujTQMAWzTIJb4VscRu
+                SKU: prod_2c4hh7ur6FcpEoG6qHpjuN
               </span>
             </div>
 

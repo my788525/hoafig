@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from 'react';
 
 const PRO_CHECKOUT_URL =
-  'https://checkout.dodopayments.com/buy/pdt_0NryTUNyfdta6f959Z51a?src=hoafig_pro_suite&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO?src=hoafig_pro_suite&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 const CATEGORIES = [
   'HOA Violation Fine Dispute',

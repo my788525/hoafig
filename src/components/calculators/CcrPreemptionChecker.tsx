@@ -433,7 +433,7 @@ Sincerely,
         title="Download Editable CC&R Preemption Demand & Federal/State Citation Packet"
         desc="Get the Word (.DOCX) Certified Mail Statutory Preemption Notice, FCC OTARD & State Solar/EV/Xeriscape Exhibit Citations, and Board Hearing Script."
         price="$29.99"
-        pid="pdt_0NsmwwfDV7JbBnq8xutN0"
+        pid="prod_2Ajd895pO5SMWwnxipYU7K"
         docType="CC&R Statutory Preemption Packet"
         dynamicAmount={verdict.preempted ? `PREEMPTED (${jurisdiction.abbr})` : `CC&R AUDIT (${jurisdiction.abbr})`}
         storageKey="ccr_preemption_checker"
