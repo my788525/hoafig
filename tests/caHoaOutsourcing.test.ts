@@ -4,7 +4,7 @@ import {
   calculateCaHoaOutsourcing,
   DAVIS_STIRLING_BASELINE_CHECKLIST,
   DEFAULT_FULL_SERVICE_PER_UNIT
-} from '../src/lib/caHoaOutsourcing.ts';
+} from '../src/lib/caHoaOutsourcing';
 
 test('calculates 8-unit California condo HOA partial outsourcing vs full-service savings', () => {
   const result = calculateCaHoaOutsourcing({
