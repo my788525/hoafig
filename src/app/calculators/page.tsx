@@ -45,6 +45,12 @@ const TOOLS = [
     title: 'HOA CC&R vs. State & Federal Law Override Checker',
     desc: 'Checks FCC OTARD, U.S. Flag Act, Solar, EV, Xeriscaping, and Right-to-Dry preemption across all 51 jurisdictions.',
     badge: 'Preemption'
+  },
+  {
+    href: '/calculators/ca-hoa-partial-outsourcing-calculator/',
+    title: 'California Small HOA Partial Outsourcing vs. Full-Service Calculator',
+    desc: 'Compares per-unit costs and annual savings for small CA condo HOAs with a Davis-Stirling Civil Code §§ 5300, 5500, and 5550 compliance checklist.',
+    badge: 'California'
   }
 ];
 
