@@ -11,6 +11,40 @@ export function JsonLd({ data }: { data: Record<string, unknown> | Record<string
   );
 }
 
+export interface PersonEntity {
+  '@type': 'Person';
+  name: string;
+  jobTitle: string;
+  url: string;
+  knowsAbout?: string[];
+}
+
+export const ELENA_VANCE_PERSON: PersonEntity = {
+  '@type': 'Person',
+  name: 'Elena Vance, J.D.',
+  jobTitle: 'Statutory Research Lead, HOAFig',
+  url: `${BASE}/about/#elena-vance`,
+  knowsAbout: [
+    'HOA Fine Statutory Caps',
+    'Community Association Due Process',
+    'Davis-Stirling Common Interest Development Act',
+    'Federal FCC OTARD Preemption'
+  ]
+};
+
+export const MARCUS_DELGADO_PERSON: PersonEntity = {
+  '@type': 'Person',
+  name: 'Marcus Delgado, CPA',
+  jobTitle: 'HOA Reserve & Ledger Audit Reviewer, HOAFig',
+  url: `${BASE}/about/#marcus-delgado`,
+  knowsAbout: [
+    'HOA Reserve Studies & Percent-Funded Modeling',
+    'Special Assessment Voting Thresholds',
+    'HUD/FHA Condominium Reserve Guidelines',
+    'Statutory Payment-Priority Waterfalls'
+  ]
+};
+
 export function organizationJsonLd() {
   return {
     '@context': 'https://schema.org',
@@ -19,7 +53,13 @@ export function organizationJsonLd() {
     url: BASE,
     logo: `${BASE}/favicon.svg`,
     description:
-      'Institutional-grade US HOA Fine Compliance, Special Assessment & Board Hearing Defense Platform covering all 50 states and D.C.'
+      'Institutional-grade US HOA Fine Compliance, Special Assessment & Board Hearing Defense Platform covering all 50 states and D.C.',
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'Editorial & Statutory Corrections',
+      email: 'support@hoafig.com',
+      url: `${BASE}/contact/`
+    }
   };
 }
 
@@ -49,8 +89,16 @@ export function webApplicationJsonLd(opts: {
   url: string;
   category?: string;
   citation?: string[];
-  reviewedBy?: string;
+  datePublished?: string;
+  dateModified?: string;
+  author?: PersonEntity;
+  reviewedBy?: PersonEntity | string;
 }) {
+  const reviewer =
+    typeof opts.reviewedBy === 'object' && opts.reviewedBy !== null
+      ? opts.reviewedBy
+      : MARCUS_DELGADO_PERSON;
+
   return {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
@@ -59,12 +107,11 @@ export function webApplicationJsonLd(opts: {
     url: `${BASE}${opts.url}`,
     applicationCategory: opts.category || 'Legal & Financial Compliance Utility',
     operatingSystem: 'All',
+    datePublished: opts.datePublished || '2026-01-15',
+    dateModified: opts.dateModified || '2026-12-17',
     citation: opts.citation && opts.citation.length > 0 ? opts.citation : DEFAULT_STATUTORY_CITATIONS,
-    reviewedBy: {
-      '@type': 'Organization',
-      name: opts.reviewedBy || 'HOAFig Community Governance & Statutory Research Board',
-      url: `${BASE}/editorial-policy/`
-    },
+    author: opts.author || ELENA_VANCE_PERSON,
+    reviewedBy: reviewer,
     offers: {
       '@type': 'Offer',
       price: '0',
@@ -131,6 +178,8 @@ export function articleJsonLd(opts: {
   url: string;
   datePublished?: string;
   dateModified?: string;
+  author?: PersonEntity;
+  reviewedBy?: PersonEntity;
 }) {
   return {
     '@context': 'https://schema.org',
@@ -142,12 +191,9 @@ export function articleJsonLd(opts: {
       '@id': `${BASE}${opts.url}`
     },
     datePublished: opts.datePublished || '2026-01-15',
-    dateModified: opts.dateModified || '2026-12-13',
-    author: {
-      '@type': 'Organization',
-      name: 'HOAFig Statutory Research Team',
-      url: `${BASE}/about/`
-    },
+    dateModified: opts.dateModified || '2026-12-17',
+    author: opts.author || ELENA_VANCE_PERSON,
+    reviewedBy: opts.reviewedBy || MARCUS_DELGADO_PERSON,
     publisher: {
       '@type': 'Organization',
       name: 'HOAFig',

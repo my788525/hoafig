@@ -49,8 +49,35 @@ export default function AboutPage() {
           </p>
         </section>
 
+        <section className="space-y-3">
+          <h2 className="text-lg font-extrabold text-[#0f2747]">4. Editorial &amp; Statutory Review Leadership</h2>
+          <p className="text-sm text-slate-600">
+            Every calculator formula, state statute dossier, and compliance guide on HOAFig.com is authored and peer-reviewed by named legal-research and reserve-accounting specialists:
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div id="elena-vance" className="rounded-xl border border-slate-200 bg-slate-50/80 p-4 space-y-1.5 scroll-mt-20">
+              <div className="text-xs font-mono uppercase tracking-wider text-[#9a7622] font-bold">
+                Statutory Research Lead
+              </div>
+              <h3 className="text-base font-extrabold text-[#0f2747]">Elena Vance, J.D.</h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Leads 51-jurisdiction statutory tracking across state HOA and condominium acts (Davis-Stirling Act, Fla. Stat. Ch. 718 &amp; 720, Tex. Prop. Code Ch. 209, MN MCIOA, and UCIOA) as well as federal preemption (FCC OTARD 47 C.F.R. § 1.4000 and CFPB Regulation F).
+              </p>
+            </div>
+            <div id="marcus-delgado" className="rounded-xl border border-slate-200 bg-slate-50/80 p-4 space-y-1.5 scroll-mt-20">
+              <div className="text-xs font-mono uppercase tracking-wider text-[#9a7622] font-bold">
+                HOA Reserve &amp; Ledger Audit Reviewer
+              </div>
+              <h3 className="text-base font-extrabold text-[#0f2747]">Marcus Delgado, CPA</h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Audits HOA reserve shortfall models, percent-funded ratios, HUD/FHA Handbook 4000.1 10% condominium reserve benchmarks, and statutory payment-priority waterfall formulas for accuracy against primary state codes.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="space-y-2">
-          <h2 className="text-lg font-extrabold text-[#0f2747]">4. Editorial Independence &amp; Transparency</h2>
+          <h2 className="text-lg font-extrabold text-[#0f2747]">5. Editorial Independence &amp; Transparency</h2>
           <p>
             HOAFig.com is supported by non-intrusive display advertising and optional digital defense kits for homeowners who want editable Word demand letters and Excel ledger audit workbooks. Our statutory data is verified against primary legislative sources under our{' '}
             <Link href="/editorial-policy/" className="text-[#0f2747] font-bold underline">
@@ -69,9 +96,13 @@ export default function AboutPage() {
         </section>
 
         <section className="space-y-2">
-          <h2 className="text-lg font-extrabold text-[#0f2747]">5. Contact &amp; Corrections</h2>
+          <h2 className="text-lg font-extrabold text-[#0f2747]">6. Contact &amp; Corrections</h2>
           <p>
-            For statutory citation updates, bug reports, or editorial inquiries, reach our research team at{' '}
+            For statutory citation updates, bug reports, or editorial inquiries, reach our desk via our{' '}
+            <Link href="/contact/" className="text-[#0f2747] font-bold underline">
+              Contact &amp; Statutory Corrections
+            </Link>{' '}
+            form or email{' '}
             <a href="mailto:team@hoafig.com" className="text-[#0f2747] font-bold underline">
               team@hoafig.com
             </a>

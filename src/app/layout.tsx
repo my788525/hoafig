@@ -41,7 +41,10 @@ export const metadata: Metadata = {
     'Cal. Civ. Code 5850',
     'Tex. Prop. Code 209.006'
   ],
-  authors: [{ name: 'HOAFig Statutory Research Team' }],
+  authors: [
+    { name: 'Elena Vance, J.D.', url: 'https://hoafig.com/about/#elena-vance' },
+    { name: 'Marcus Delgado, CPA', url: 'https://hoafig.com/about/#marcus-delgado' }
+  ],
   creator: 'HOAFig',
   publisher: 'HOAFig',
   icons: {

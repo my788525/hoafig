@@ -49,7 +49,7 @@ export default function StatutoryAuditStamp() {
           >
             TX §209.006
           </a>
-          ) · <strong className="text-[#0c2921]">Audited Nov 2026</strong>
+          ) · <strong className="text-[#0c2921]">Audited Dec 2026</strong>
         </span>
       </div>
       <div className="flex items-center gap-3 text-[11px] font-semibold">

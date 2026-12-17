@@ -41,9 +41,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/disclaimer/'
   ];
 
+  const updatedRoutes20261217 = new Set([
+    '/calculators/hoa-fine-compliance/',
+    '/calculators/special-assessment-calculator/',
+    '/about/'
+  ]);
+
   const routes: MetadataRoute.Sitemap = staticRoutes.map((r) => ({
     url: BASE + (r || '/'),
-    lastModified: '2026-11-01',
+    lastModified: updatedRoutes20261217.has(r) ? '2026-12-17' : '2026-11-01',
     changeFrequency: r === '' ? 'daily' : r === '/wizard/' || r.startsWith('/calculators/') || r === '/pitfalls/' || r === '/toolkits/' ? 'weekly' : 'monthly',
     priority: r === '' ? 1.0 : r === '/wizard/' ? 0.95 : r.startsWith('/calculators/') || r === '/pitfalls/' || r === '/toolkits/' ? 0.9 : 0.8
   }));
