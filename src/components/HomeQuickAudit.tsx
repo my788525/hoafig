@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
 import VipConversionModule from '@/components/VipConversionModule';
 
-const DODO_PACKET_URL =
+const CREEM_PACKET_URL =
   'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_quick_audit&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 export default function HomeQuickAudit() {
@@ -249,7 +249,7 @@ export default function HomeQuickAudit() {
       {/* Compliant CTA + Workbench Link */}
       <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
         <a
-          href={DODO_PACKET_URL}
+          href={CREEM_PACKET_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center px-3.5 py-2 rounded-lg text-xs font-bold bg-amber-400 hover:bg-amber-300 text-slate-950 transition-colors"

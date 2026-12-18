@@ -158,7 +158,7 @@ export default function ContactMessageForm() {
             rows={4}
             value={message}
             onChange={(e) => setMessage(e.target.value)}
-            placeholder="Include the state dossier URL, HOA/condo statute citation, or Dodo receipt ID..."
+            placeholder="Include the state dossier URL, HOA/condo statute citation, or Creem receipt ID..."
             className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-[#0c2921]"
           />
         </div>

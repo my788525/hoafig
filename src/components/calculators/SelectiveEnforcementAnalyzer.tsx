@@ -527,7 +527,7 @@ Sincerely,
         letterText={letterText}
       />
 
-      {/* Dodo Paywall Dossier */}
+      {/* Creem Paywall Dossier */}
       <ToolPaywallDossier
         badge="Selective Enforcement Defense Kit"
         title="Download Editable Selective Enforcement Exhibit Log & Certified Mail Demand"

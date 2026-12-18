@@ -160,7 +160,7 @@ export default function Navigation() {
 
           <Link
             href="/toolkits/"
-            className="whitespace-nowrap text-sm font-semibold text-[#e2c275] hover:text-white transition"
+            className="whitespace-nowrap text-sm font-semibold text-slate-100 hover:text-[#e2c275] transition"
           >
             Toolkits
           </Link>

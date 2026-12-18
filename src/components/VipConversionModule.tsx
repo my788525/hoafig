@@ -2,13 +2,13 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-// Dodo Payments Checkout URLs
+// Creem Checkout URLs
 // Tier 1 ($9): Written Fine Dispute Letter
-// TODO: Replace with $9 single-letter Dodo link when created
-export const DODO_TIER1_URL =
+// Tier 1 ($19) / Tier 2 ($49)
+export const CREEM_TIER1_URL =
   'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_tier1_letter&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 // Tier 2 ($24.99): Complete HOA Hearing Defense Packet (MOST POPULAR)
-export const DODO_TIER2_URL =
+export const CREEM_TIER2_URL =
   'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_tier2_packet&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 interface VipConversionModuleProps {
@@ -223,7 +223,7 @@ export default function VipConversionModule({
           </div>
 
           <a
-            href={DODO_TIER1_URL}
+            href={CREEM_TIER1_URL}
             target="_blank"
             rel="noopener noreferrer"
             data-offer-action="buy"
@@ -268,7 +268,7 @@ export default function VipConversionModule({
           </div>
 
           <a
-            href={DODO_TIER2_URL}
+            href={CREEM_TIER2_URL}
             target="_blank"
             rel="noopener noreferrer"
             data-offer-action="buy"
@@ -292,7 +292,7 @@ export default function VipConversionModule({
       <div className="bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-[11px] font-semibold text-slate-700">
         <div>✓ Instant PDF + Editable DOCX Download</div>
         <div>✓ No Account or Subscription Required</div>
-        <div>✓ Apple Pay · Google Pay · Major Cards (Dodo Payments)</div>
+        <div>✓ Apple Pay · Google Pay · Major Cards (Creem)</div>
         <div>✓ 14-Day Money-Back Guarantee · support@hoafig.com</div>
       </div>
 

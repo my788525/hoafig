@@ -91,72 +91,36 @@ export default function HomePage() {
 
       {/* Executive Hero */}
       <section className="bg-gradient-to-br from-[#09221c] via-[#0c2921] to-[#0f332a] text-white border-b border-[#19473a]">
-        <div className="container-exec py-12 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          <div className="lg:col-span-7">
+        <div className="container-exec py-10 lg:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#c8a24a]/15 border border-[#c8a24a]/45 text-[#e2c275] text-[11px] font-bold uppercase tracking-wider leading-snug">
               51 U.S. Jurisdictions · 2026 Primary Code Verified
             </div>
-            <h1 className="mt-6 text-[28px] sm:text-5xl font-extrabold tracking-tight leading-[1.15] text-white">
+            <h1 className="mt-5 text-[28px] sm:text-4xl xl:text-5xl font-extrabold tracking-tight leading-[1.15] text-white">
               Audit Any HOA Fine, Special Assessment, or ARC Denial Against State Law.
             </h1>
-            <p className="mt-6 text-emerald-50/85 text-base sm:text-lg leading-relaxed max-w-2xl">
+            <p className="mt-5 text-emerald-50/85 text-base sm:text-lg leading-relaxed max-w-xl">
               An institutional-grade statutory compliance workbench for U.S. homeowners. Verify fine caps, mandatory cure windows, independent fining committees, and generate a printable{' '}
               <strong className="text-white">Board Hearing Brief &amp; Certified Mail Demand</strong> in 60 seconds.
             </p>
-            <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-4">
+            <div className="mt-7 flex flex-col sm:flex-row sm:flex-nowrap items-stretch sm:items-center gap-3.5">
               <Link
                 href="/wizard/"
-                className="px-6 py-3.5 rounded-xl bg-[#c8a24a] hover:bg-[#e2c275] text-[#09221c] font-extrabold text-sm text-center transition shadow-lg"
+                className="px-5 py-3.5 rounded-xl bg-[#c8a24a] hover:bg-[#e2c275] text-[#09221c] font-extrabold text-sm text-center whitespace-nowrap transition shadow-lg"
               >
                 Start 4-Step Dispute Wizard →
               </Link>
               <Link
                 href="/calculators/hoa-fine-compliance/"
-                className="px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm text-center transition"
+                className="px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm text-center whitespace-nowrap transition"
               >
                 Run Fine Compliance Audit
               </Link>
-              <Link
-                href="/states/"
-                className="px-5 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-emerald-50/90 font-semibold text-sm text-center transition"
-              >
-                Browse 51 State Statutes
-              </Link>
-            </div>
-            <div className="mt-6">
-              <HomeQuickAudit />
             </div>
           </div>
 
-          <div className="lg:col-span-5 mt-2 lg:mt-0 bg-[#09221c]/95 border border-[#19473a] rounded-2xl p-5 sm:p-6 space-y-4 shadow-2xl">
-            <div className="flex items-center justify-between gap-2 border-b border-[#163d32] pb-3">
-              <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-[#e2c275] font-bold">
-                2026 STATUTORY BENCHMARKS
-              </span>
-              <span className="text-[11px] font-semibold text-emerald-400 shrink-0">Live Verified</span>
-            </div>
-            <div className="space-y-2 text-xs font-mono">
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-3 py-2 border-b border-[#163d32]">
-                <span className="text-emerald-50/85">California (Cal. Civ. Code § 5850)</span>
-                <span className="text-emerald-400 font-bold tabular-nums shrink-0">$100 Cap · 0% Interest</span>
-              </div>
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-3 py-2 border-b border-[#163d32]">
-                <span className="text-emerald-50/85">Florida (Fla. Stat. § 720.305)</span>
-                <span className="text-emerald-400 font-bold tabular-nums shrink-0">$1,000 Cap · 3-Member Comm.</span>
-              </div>
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-3 py-2 border-b border-[#163d32]">
-                <span className="text-emerald-50/85">Texas (Tex. Prop. Code § 209.006)</span>
-                <span className="text-emerald-400 font-bold tabular-nums shrink-0">Cert. Mail · 30d Hearing</span>
-              </div>
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-3 py-2 border-b border-[#163d32]">
-                <span className="text-emerald-50/85">Colorado (C.R.S. § 38-33.3-209.5)</span>
-                <span className="text-emerald-400 font-bold tabular-nums shrink-0">$500 Cap · Two 30d Cures</span>
-              </div>
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-3 py-2">
-                <span className="text-emerald-50/85">Nevada (NRS § 116.31031)</span>
-                <span className="text-emerald-400 font-bold tabular-nums shrink-0">$100 / $1,000 · 14d Cure</span>
-              </div>
-            </div>
+          <div className="lg:col-span-6 mt-2 lg:mt-0">
+            <HomeQuickAudit />
           </div>
         </div>
       </section>

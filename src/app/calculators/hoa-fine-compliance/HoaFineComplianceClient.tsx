@@ -144,10 +144,11 @@ export default function HoaFineComplianceClient() {
       maxLawfulFine = 0;
     }
 
-    // 6. Mandatory cure window
-    if (cureDaysGiven < jurisdiction.mandatoryCureDays) {
+    // 6. Mandatory cure window (in quick mode, shares the single noticeDaysGiven input)
+    const effectiveCureDays = mode === "quick" ? noticeDaysGiven : cureDaysGiven;
+    if (effectiveCureDays < jurisdiction.mandatoryCureDays) {
       defects.push(
-        `Truncated cure period: ${cureDaysGiven} days given vs. ${jurisdiction.mandatoryCureDays}-day statutory cure window.`
+        `Truncated cure period: ${effectiveCureDays} days given vs. ${jurisdiction.mandatoryCureDays}-day statutory cure window.`
       );
       maxLawfulFine = 0;
     }

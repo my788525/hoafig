@@ -124,7 +124,7 @@ export default function ProFulfillmentSuite() {
     setVerifying(true);
     setPassMsg('');
 
-    if (clean.startsWith('PAY_') || clean.startsWith('DODO_') || clean.length >= 12 && !clean.startsWith('PASS-')) {
+    if (clean.startsWith('PAY_') || clean.startsWith('CREEM_') || clean.length >= 12 && !clean.startsWith('PASS-')) {
       localStorage.setItem('hoafig_pro_unlocked', clean);
       setUnlocked(true);
       setPassMsg('Payment ID accepted. Pro AI Letter Suite unlocked.');
@@ -145,7 +145,7 @@ export default function ProFulfillmentSuite() {
         setUnlocked(true);
         setPassMsg('All-Access Pass verified!');
       } else {
-        setPassMsg(data.message || 'Invalid key. Format: PASS-XXXX-XXXX-XXXX-XXXX or Dodo payment_id.');
+        setPassMsg(data.message || 'Invalid key. Format: PASS-XXXX-XXXX-XXXX-XXXX or Creem payment_id.');
       }
     } catch {
       setPassMsg('Network error verifying key. Please try again.');
@@ -275,7 +275,7 @@ export default function ProFulfillmentSuite() {
         <form onSubmit={handleUnlockPass} className="rounded-xl bg-slate-900/90 border border-slate-700 p-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
           <div className="flex-1 space-y-1">
             <label className="block text-[11px] font-bold uppercase tracking-wider text-[#e2c275]">
-              Already purchased? Enter PASS-XXXX key or Dodo payment_id
+              Already purchased? Enter PASS-XXXX key or Creem payment_id
             </label>
             <input
               type="text"

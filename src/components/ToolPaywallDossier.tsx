@@ -48,7 +48,7 @@ export default function ToolPaywallDossier({
   const numericAmount = (dynamicAmount || "").replace(/[^0-9.]/g, "");
   const proSuiteHref = `/toolkits/${numericAmount ? `?amount=${encodeURIComponent(numericAmount)}&calc=${encodeURIComponent(title)}` : `?calc=${encodeURIComponent(title)}`}#pro-suite`;
 
-  const checkoutUrl = `https://checkout.dodopayments.com/buy/${encodeURIComponent(pid)}`;
+  const checkoutUrl = `https://mail.lianu.com/api/creem/checkout?pid=${encodeURIComponent(pid)}&src=hoafig_dossier&redirect_url=${encodeURIComponent('https://hoafig.com/toolkits/?status=success')}`;
   const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=160x160&margin=4&data=${encodeURIComponent(checkoutUrl)}`;
 
   const handleCheckout = () => {
@@ -526,7 +526,7 @@ export default function ToolPaywallDossier({
               <div className="space-y-1 text-xs">
                 <div className="font-bold text-slate-900">Apple Pay / Google Pay Mobile Checkout</div>
                 <p className="text-slate-600 text-[11px]">
-                  Scan with your phone camera to complete checkout via Dodo Payments and unlock your All-Access Pass immediately.
+                  Scan with your phone camera to complete checkout via Creem and unlock your All-Access Pass immediately.
                 </p>
               </div>
             </div>

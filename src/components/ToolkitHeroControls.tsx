@@ -115,7 +115,7 @@ export default function ToolkitHeroControls({
       </div>
 
       <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-300">
-        <span>Pay / GPay / All Major Cards via Dodo Payments</span>
+        <span>Pay / GPay / All Major Cards via Creem</span>
         <Link href="/wizard/" className="text-[#e2c275] hover:text-white underline font-semibold">
           Or start with the 4-Step Dispute Wizard →
         </Link>

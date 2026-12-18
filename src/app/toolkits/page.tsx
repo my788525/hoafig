@@ -35,7 +35,7 @@ const FAQS = [
   },
   {
     q: 'How is the VIP Suite delivered after checkout?',
-    a: 'Immediately after completing checkout via Dodo Payments (Apple Pay, Google Pay, or card), you receive instant download access to the complete 2026 VIP Suite files plus a 30-day money-back guarantee.'
+    a: 'Immediately after completing checkout via Creem (Apple Pay, Google Pay, or card), you receive instant download access to the complete 2026 VIP Suite files plus a 30-day money-back guarantee.'
   }
 ];
 

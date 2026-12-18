@@ -427,7 +427,7 @@ Sincerely,
         letterText={letterText}
       />
 
-      {/* Dodo Paywall Dossier */}
+      {/* Creem Paywall Dossier */}
       <ToolPaywallDossier
         badge="CC&R Statutory Preemption Kit"
         title="Download Editable CC&R Preemption Demand & Federal/State Citation Packet"

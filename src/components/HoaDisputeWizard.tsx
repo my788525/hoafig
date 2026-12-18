@@ -811,7 +811,7 @@ export default function HoaDisputeWizard() {
             statuteCitation={jurisdiction.primaryStatute}
           />
 
-          {/* Matched Dodo Digital Product via ToolPaywallDossier */}
+          {/* Matched Creem Digital Product via ToolPaywallDossier */}
           <ToolPaywallDossier
             badge={`Matched Kit: ${matchedKit.badge}`}
             title={matchedKit.title}
@@ -842,7 +842,7 @@ export default function HoaDisputeWizard() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {KIT_TIERS.map((tier) => {
                 const isMatch = tier.id === matchedKit.id;
-                const checkoutUrl = `https://checkout.dodopayments.com/buy/${encodeURIComponent(tier.pid)}`;
+                const checkoutUrl = `https://mail.lianu.com/api/creem/checkout?pid=${encodeURIComponent(tier.pid)}&src=hoafig_wizard&redirect_url=${encodeURIComponent('https://hoafig.com/toolkits/?status=success')}`;
                 return (
                   <div
                     key={tier.id}

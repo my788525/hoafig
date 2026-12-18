@@ -60,7 +60,7 @@ export default function TermsPage() {
         <section className="space-y-2">
           <h2 className="text-lg font-extrabold text-[#0f2747]">4. Digital Products &amp; 30-Day Refund Policy</h2>
           <p>
-            HOAFig Statutory Defense Toolkit purchases are processed by Dodo Payments (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">checkout.dodopayments.com</code>) and delivered digitally via license key and instant download. Every purchase is backed by our 30-day money-back guarantee. If a defense kit does not meet your expectations, contact{' '}
+            HOAFig Statutory Defense Toolkit purchases are processed by Creem (<code className="bg-slate-100 px-1.5 py-0.5 rounded text-xs">creem.io</code>) and delivered digitally via license key and instant download. Every purchase is backed by our 30-day money-back guarantee. If a defense kit does not meet your expectations, contact{' '}
             <a href="mailto:support@hoafig.com" className="text-[#0f2747] font-bold underline">
               support@hoafig.com
             </a>{' '}
