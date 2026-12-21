@@ -53,6 +53,12 @@ const CALCULATORS = [
     tag: 'Federal + State',
     title: 'HOA CC&R vs. State & Federal Law Override Checker',
     desc: 'Verify statutory preemption for Solar, EV Chargers, Starlink (FCC OTARD), Xeriscaping, U.S. Flags, and Right-to-Dry clotheslines.'
+  },
+  {
+    href: '/calculators/ca-hoa-partial-outsourcing-calculator/',
+    tag: 'CA Small HOA',
+    title: 'CA HOA Partial Outsourcing Cost Calculator',
+    desc: 'Compare self-managed accounting, partial operations outsourcing, and full-service management costs under Davis-Stirling Civil Code §§ 5300, 5500, and 5550.'
   }
 ];
 

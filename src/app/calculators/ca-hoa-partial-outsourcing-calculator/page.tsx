@@ -36,7 +36,7 @@ const ARTICLE_JSON_LD = {
   description:
     'Cost comparison calculator and Davis-Stirling financial compliance baseline for small self-managed California condo HOAs evaluating partial operations outsourcing.',
   datePublished: '2026-12-16',
-  dateModified: '2026-12-16',
+  dateModified: '2026-12-21',
   author: {
     '@type': 'Organization',
     name: 'HOAFig Community Governance & Statutory Research Board',
