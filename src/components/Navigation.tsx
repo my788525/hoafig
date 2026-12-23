@@ -6,6 +6,7 @@ import Link from 'next/link';
 const CALCULATOR_LINKS = [
   { href: '/calculators/hoa-fine-compliance/', label: 'Fine Compliance Checker' },
   { href: '/calculators/special-assessment-calculator/', label: 'Special Assessments' },
+  { href: '/calculators/non-warrantable-condo-calculator/', label: 'Non-Warrantable Condo' },
   { href: '/calculators/hoa-late-fee-auditor/', label: 'Late Fee Auditor' },
   { href: '/calculators/arc-override-checker/', label: 'ARC Overrides' },
   { href: '/calculators/selective-enforcement-analyzer/', label: 'Selective Enforcement' },

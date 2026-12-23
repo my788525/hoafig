@@ -23,6 +23,12 @@ const TOOLS = [
     badge: 'Reserve Study'
   },
   {
+    href: '/calculators/non-warrantable-condo-calculator/',
+    title: 'Non-Warrantable Condo Loan & Resale Discount Calculator',
+    desc: 'Compares conforming vs. portfolio condo loan payments, 10% reserve allocation gaps, special assessment share, and all-cash buyer resale discounts.',
+    badge: 'New · 2026'
+  },
+  {
     href: '/calculators/hoa-late-fee-auditor/',
     title: 'HOA Late Fee & Payment Priority Auditor',
     desc: 'Audits illegal fee/interest stacking on fines and payment-waterfall violations where dues are misapplied to fines first.',
