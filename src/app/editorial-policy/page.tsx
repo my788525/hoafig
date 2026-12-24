@@ -83,7 +83,7 @@ export default function EditorialPolicyPage() {
           <p>
             Our{' '}
             <Link href="/cases/" className="text-[#0f2747] font-bold underline">
-              Real-Ledger Case Studies
+              Illustrative Statutory Scenarios
             </Link>{' '}
             illustrate how statutory caps, independent fining committee rules, and ledger waterfall protections operate in practice. All homeowner names, street addresses, parcel numbers, and association identifiers are redacted or anonymized to protect privacy while preserving exact dollar figures, notice timelines, and statutory citations.
           </p>

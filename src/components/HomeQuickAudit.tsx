@@ -38,7 +38,8 @@ export default function HomeQuickAudit() {
   const fine = Math.max(0, Number(fineAmount) || 0);
   const days = Math.max(0, Number(noticeDays) || 0);
   const reqNotice = statute.mandatoryNoticeDays || 0;
-  const maxCap = statute.perViolationCapUsd;
+  const maxCap = statute.continuingFineCapUsd ?? statute.perViolationCapUsd;
+  const isContinuingCap = Boolean(statute.continuingFineCapUsd && statute.dailyAccrualCapUsd);
 
   const hasNoticeDefect = reqNotice > 0 && days < reqNotice;
   const exceedsCap = maxCap !== null && maxCap > 0 && fine > maxCap;
@@ -64,11 +65,13 @@ export default function HomeQuickAudit() {
       list.push({
         code: 'FINE_CAP_BREACH',
         label: 'Statutory Fine Cap Breach',
-        detail: `Billed fine ($${fine.toLocaleString()}) exceeds the $${maxCap.toLocaleString()} per-violation cap (${statute.primaryStatute}).`,
+        detail: isContinuingCap
+          ? `Billed fine ($${fine.toLocaleString()}) exceeds the $${maxCap.toLocaleString()} max aggregate cap ($${statute.dailyAccrualCapUsd}/day continuing unless governing documents expressly authorize more) under ${statute.primaryStatute}.`
+          : `Billed fine ($${fine.toLocaleString()}) exceeds the $${maxCap.toLocaleString()} per-violation cap (${statute.primaryStatute}).`,
       });
     }
     return list;
-  }, [hasNoticeDefect, missingSpecifics, exceedsCap, days, reqNotice, fine, maxCap, statute.primaryStatute]);
+  }, [hasNoticeDefect, missingSpecifics, exceedsCap, isContinuingCap, days, reqNotice, fine, maxCap, statute.primaryStatute, statute.dailyAccrualCapUsd]);
 
   const handleCopyShareLink = () => {
     if (typeof window === 'undefined') return;
@@ -212,7 +215,7 @@ export default function HomeQuickAudit() {
         <svg viewBox="0 0 420 76" className="w-full h-auto" role="img" aria-label="Live fine cap and notice window comparison chart">
           {/* Fine vs Cap */}
           <text x="0" y="12" fill="#cbd5e1" fontSize="10" fontWeight="600">
-            Billed Fine (${fine.toLocaleString()}) vs Cap ({maxCap ? `$${maxCap.toLocaleString()}` : 'CC&Rs'})
+            Billed Fine (${fine.toLocaleString()}) vs {isContinuingCap ? `Aggregate Cap ($${maxCap?.toLocaleString()} max; $${statute.dailyAccrualCapUsd}/day)` : `Cap (${maxCap ? `$${maxCap.toLocaleString()}` : 'CC&Rs'})`}
           </text>
           <rect x="0" y="17" width="420" height="8" rx="4" fill="#1e293b" />
           <rect x="0" y="17" width={Math.max(4, (fineBarPct / 100) * 420)} height="8" rx="4" fill={exceedsCap ? '#f43f5e' : '#38bdf8'} />

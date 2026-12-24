@@ -31,7 +31,7 @@ export default function Footer() {
           <ul className="space-y-1.5 text-xs">
             <li><Link href="/states/" className="hover:text-white transition">51-State HOA Statute Directory</Link></li>
             <li><Link href="/statutes/" className="hover:text-white transition">2026 Master Statute Matrix</Link></li>
-            <li><Link href="/cases/" className="hover:text-white transition">Real-Ledger Case Studies</Link></li>
+            <li><Link href="/cases/" className="hover:text-white transition">Illustrative Statutory Scenarios</Link></li>
             <li><Link href="/guides/" className="hover:text-white transition">Homeowner Defense Guides</Link></li>
             <li><Link href="/pitfalls/" className="hover:text-white transition">HOA Pitfalls &amp; Traps Playbook</Link></li>
             <li><Link href="/toolkits/" className="hover:text-[#e2c275] transition font-semibold">VIP Defense Toolkits Store</Link></li>

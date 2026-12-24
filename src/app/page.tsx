@@ -11,9 +11,9 @@ import { HoaDecisionTreeVisual } from '@/components/EmbeddableHoaVisuals';
 import { JsonLd, datasetJsonLd, faqJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: { absolute: 'HOAFig — 2026 US HOA Fine & Hearing Defense' },
+  title: { absolute: '2026 HOA Fine Limits & Hearing Rules by State | Free Tool' },
   description:
-    'Audit HOA fines, late-fee stacking, special assessments, and solar/EV ARC denials against 2026 primary state statutes across all 50 states and D.C.',
+    'Check 2026 HOA fine caps, hearing notice periods, cure windows, late-fee limits, and special assessments across 50 states and D.C. Free client-side tool.',
   alternates: { canonical: '/' }
 };
 
@@ -67,11 +67,11 @@ const FEATURED_STATES = ['CA', 'FL', 'TX', 'CO', 'NV', 'AZ', 'NC', 'VA'];
 const HOME_FAQS = [
   {
     q: 'Can an HOA fine me without advance notice and a hearing?',
-    a: 'No. Across major HOA jurisdictions including California (10 days), Florida (14 days), Texas (30 days certified mail), and Arizona (21 days), associations must provide statutory written notice, a cure period, and an opportunity to be heard before imposing fines.'
+    a: 'No. Across major HOA jurisdictions including California (AB 130: at least 10 days written notice before hearing + cure prior to hearing, health/safety exceptions apply), Florida (14 days), Texas (certified mail + reasonable period to cure with no fixed day count + 30 days from mailing to request a hearing), and Colorado (two consecutive 30-day cure periods before legal action), associations must follow statutory notice and hearing rules.'
   },
   {
     q: 'Which states cap HOA fines by statute?',
-    a: 'California (Cal. Civ. Code § 5850) caps most violation fines at $100, Florida (Fla. Stat. § 720.305) caps continuing fines at $1,000 unless governing documents state otherwise, and Colorado (C.R.S. § 38-33.3-209.5) caps fines at $500 with two 30-day cure windows.'
+    a: 'California (Cal. Civ. Code § 5850 / AB 130) caps most violation fines at $100 (health/safety exceptions apply). Florida (Fla. Stat. § 720.305) sets $100/day for continuing violations with a $1,000 max aggregate unless governing documents expressly authorize more. Colorado (C.R.S. § 38-33.3-209.5) caps fines at $500 with health/safety exemptions and two consecutive 30-day cure periods before legal action.'
   },
   {
     q: 'Can my HOA charge late fees or interest on unpaid fines?',
@@ -100,7 +100,7 @@ export default function HomePage() {
         <div className="container-exec py-10 lg:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#c8a24a]/15 border border-[#c8a24a]/45 text-[#e2c275] text-[11px] font-bold uppercase tracking-wider leading-snug">
-              51 U.S. Jurisdictions · 2026 Primary Code Verified
+              51 U.S. Jurisdictions · Statutory Reference Guide
             </div>
             <h1 className="mt-5 text-[28px] sm:text-4xl xl:text-5xl font-extrabold tracking-tight leading-[1.15] text-white">
               Audit Any HOA Fine, Special Assessment, or ARC Denial Against State Law.
@@ -138,8 +138,16 @@ export default function HomePage() {
             Direct Answer · 2026 HOA Fine &amp; Hearing Rules
           </div>
           <p className="text-sm sm:text-base text-[#0c2921] font-semibold leading-relaxed">
-            Most state HOA and condominium statutes require <strong>10–30 days</strong> of advance written hearing notice and cap non-health/safety fines (for example, <strong>$100/violation in California under AB 130</strong> and <strong>$100/day up to $1,000 aggregate in Florida</strong>). If your board skipped the statutory cure window, independent fining committee, or hearing notice, the fine is procedurally defective.
+            Most state HOA and condo statutes require advance written hearing notice and cap non-health/safety fines. California (AB 130) requires at least 10 days notice plus cure prior to hearing; Florida caps continuing fines at $100/day ($1,000 max aggregate unless governing documents expressly authorize more); Texas mandates a reasonable cure period plus 30 days from mailing to request a hearing.
           </p>
+          <div className="flex flex-wrap gap-3 pt-1 text-xs font-bold">
+            <Link href="/calculators/special-assessment-calculator/" className="text-[#0c2921] underline hover:text-[#059669]">
+              Fannie Mae 10% Reserve Check →
+            </Link>
+            <Link href="/calculators/special-assessment-calculator/" className="text-[#0c2921] underline hover:text-[#059669]">
+              FL SB 4-D SIRS Reserve Estimator →
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -272,17 +280,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Real-Ledger Case Studies */}
+      {/* Illustrative Statutory Scenarios */}
       <section className="container-exec space-y-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="text-2xl font-extrabold text-[#0c2921]">Real-Ledger Case Studies</h2>
+            <h2 className="text-2xl font-extrabold text-[#0c2921]">Illustrative Statutory Scenarios</h2>
             <p className="text-sm text-slate-600 mt-1">
-              Line-by-line statutory audits showing how unlawful HOA fines and fee stacking were voided.
+              Hypothetical, line-by-line statutory math examples (not actual court rulings) illustrating how notice and cap rules apply.
             </p>
           </div>
           <Link href="/cases/" className="text-xs font-bold text-[#0c2921] underline">
-            All Case Studies →
+            All Scenarios →
           </Link>
         </div>
 

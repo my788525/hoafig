@@ -220,7 +220,7 @@ export default function ProFulfillmentSuite() {
               ★ PRO AI FULFILLMENT SUITE · 3-TIER LETTERS
             </span>
             <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
-              14-Day Money-Back Guarantee
+              30-Day Money-Back Guarantee
             </span>
             {unlocked && (
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-sky-500/20 text-sky-300 border border-sky-400/40">
@@ -257,7 +257,7 @@ export default function ProFulfillmentSuite() {
             </button>
           )}
           <span className="text-[11px] text-slate-400">
-            14-Day Money-Back Guarantee · Instant Unlock
+            30-Day Money-Back Guarantee · Instant Unlock
           </span>
         </div>
       </div>
@@ -460,7 +460,7 @@ export default function ProFulfillmentSuite() {
               rel="noopener noreferrer"
               className="text-xs font-bold text-[#e2c275] hover:underline"
             >
-              Get Instant Access for $9.90 (14-Day Money-Back Guarantee) →
+              Get Instant Access for $9.90 (30-Day Money-Back Guarantee) →
             </a>
           )}
         </div>
