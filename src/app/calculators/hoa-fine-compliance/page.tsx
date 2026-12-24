@@ -313,6 +313,21 @@ export default function HoaFineCompliancePage() {
           ))}
         </div>
       </section>
+
+      <figure className="my-6 overflow-hidden rounded-xl border border-slate-200 bg-white p-3 sm:p-4 shadow-sm no-print">
+        <img
+          src="/images/charts/chart_hoafig_state_fine_caps.webp"
+          alt="State HOA Fine Caps and Statutory Hearing Notice Requirements Comparison"
+          width={1548}
+          height={792}
+          loading="lazy"
+          decoding="async"
+          className="h-auto w-full max-w-full rounded-lg"
+        />
+        <figcaption className="mt-2.5 text-center text-xs text-slate-600">
+          Statutory HOA fine caps and written-notice requirements across key U.S. states. Source: State civil and property codes.
+        </figcaption>
+      </figure>
     </div>
   );
 }
