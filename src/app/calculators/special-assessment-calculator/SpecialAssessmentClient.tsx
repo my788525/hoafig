@@ -66,6 +66,18 @@ const PRESETS = [
     currentMonthlyDues: 350,
     boardApprovedOnly: true,
   },
+  {
+    label: "Double-Billing Audit (Assessment in Dues)",
+    stateAbbr: "WA",
+    projectName: "Special Assessment Bundled Into Monthly Dues (28-Unit Audit)",
+    totalProjectCost: 168000,
+    currentReserveBalance: 28000,
+    recommendedReserveTarget: 220000,
+    totalUnits: 28,
+    annualOperatingBudget: 201600,
+    currentMonthlyDues: 600,
+    boardApprovedOnly: true,
+  },
 ];
 
 export default function SpecialAssessmentClient() {

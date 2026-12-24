@@ -39,6 +39,17 @@ const PRESETS = [
     ownerPaymentMade: 280,
     hoaAppliedToFinesFirst: true,
   },
+  {
+    label: "Dues Spike & Double Auto-Debit (TX)",
+    stateAbbr: "TX",
+    regularDuesOwed: 485,
+    disputedFineAmount: 0,
+    lateFeeCharged: 485,
+    interestCharged: 0,
+    collectionAdminFee: 35,
+    ownerPaymentMade: 485,
+    hoaAppliedToFinesFirst: true,
+  },
 ];
 
 export default function LateFeeAuditorClient() {
