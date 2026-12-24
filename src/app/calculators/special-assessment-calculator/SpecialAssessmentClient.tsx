@@ -42,6 +42,30 @@ const PRESETS = [
     currentMonthlyDues: 380,
     boardApprovedOnly: false,
   },
+  {
+    label: "CA High-Cap Assessment ($143K/Unit)",
+    stateAbbr: "CA",
+    projectName: "Seismic Balcony & Structural Envelope Overhaul (5% Cap Audit)",
+    totalProjectCost: 5920000,
+    currentReserveBalance: 200000,
+    recommendedReserveTarget: 6200000,
+    totalUnits: 40,
+    annualOperatingBudget: 1200000,
+    currentMonthlyDues: 850,
+    boardApprovedOnly: true,
+  },
+  {
+    label: "FL Unapproved $120K Legal Fee Audit",
+    stateAbbr: "FL",
+    projectName: "Unnoticed Outside Counsel Legal Fee Special Assessment",
+    totalProjectCost: 120000,
+    currentReserveBalance: 15000,
+    recommendedReserveTarget: 250000,
+    totalUnits: 80,
+    annualOperatingBudget: 480000,
+    currentMonthlyDues: 350,
+    boardApprovedOnly: true,
+  },
 ];
 
 export default function SpecialAssessmentClient() {

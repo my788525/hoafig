@@ -114,6 +114,12 @@ export default function HoaIgnoredObjectionClient() {
   const [fixedStatutoryPenalty, setFixedStatutoryPenalty] = useState<number>(0);
   const [courtFilingFee, setCourtFilingFee] = useState<number>(85);
 
+  // Limited Common Element (Window / Exterior) Repair & Lawsuit ROI State (e.g., WA RCW 64.90)
+  const [lceRepairQuote, setLceRepairQuote] = useState<number>(30000);
+  const [lceSmallClaimsCap, setLceSmallClaimsCap] = useState<number>(10000);
+  const [lceEstLegalFee, setLceEstLegalFee] = useState<number>(18000);
+  const [lceClauseType, setLceClauseType] = useState<'hoa_maintains' | 'ambiguous' | 'owner_maintains'>('ambiguous');
+
   const applyPreset = (p: StatePreset) => {
     setPresetId(p.id);
     setDailyPenaltyRate(p.dailyPenalty);
@@ -456,6 +462,91 @@ export default function HoaIgnoredObjectionClient() {
               </label>
             );
           })}
+        </div>
+      </section>
+
+      {/* Limited Common Element (Window / Exterior) Responsibility & Lawsuit ROI Calculator */}
+      <section className="mt-8 rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm space-y-5">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-emerald-800 border border-emerald-200">
+            Limited Common Element · Lawsuit ROI Audit
+          </div>
+          <h2 className="text-xl font-bold text-[#0c2921]">
+            Window / Exterior Repair Responsibility &amp; Litigation ROI Estimator
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600">
+            Compare repair cost against estimated attorney fees and state small-claims caps before suing your HOA (includes the Washington State RCW 64.90 $30,000 window replacement scenario).
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <label className="space-y-1">
+            <span className="text-xs font-semibold text-slate-700">Repair / Window Quote ($)</span>
+            <input
+              type="number"
+              min={0}
+              value={lceRepairQuote}
+              onChange={(e) => setLceRepairQuote(Math.max(0, Number(e.target.value) || 0))}
+              className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+            />
+          </label>
+          <label className="space-y-1">
+            <span className="text-xs font-semibold text-slate-700">State Small Claims Cap ($)</span>
+            <input
+              type="number"
+              min={0}
+              value={lceSmallClaimsCap}
+              onChange={(e) => setLceSmallClaimsCap(Math.max(0, Number(e.target.value) || 0))}
+              className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+            />
+          </label>
+          <label className="space-y-1">
+            <span className="text-xs font-semibold text-slate-700">Est. Litigation Legal Fee ($)</span>
+            <input
+              type="number"
+              min={0}
+              value={lceEstLegalFee}
+              onChange={(e) => setLceEstLegalFee(Math.max(0, Number(e.target.value) || 0))}
+              className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"
+            />
+          </label>
+          <label className="space-y-1">
+            <span className="text-xs font-semibold text-slate-700">CC&amp;R Maintenance Clause</span>
+            <select
+              value={lceClauseType}
+              onChange={(e) => setLceClauseType(e.target.value as 'hoa_maintains' | 'ambiguous' | 'owner_maintains')}
+              className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm bg-white"
+            >
+              <option value="hoa_maintains">HOA Maintains Exterior/Windows</option>
+              <option value="ambiguous">Ambiguous / Silent (RCW 64.90 Default)</option>
+              <option value="owner_maintains">Unit Owner Maintains</option>
+            </select>
+          </label>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 rounded-xl bg-slate-50 border border-slate-200 p-4 text-sm">
+          <div>
+            <div className="text-xs text-slate-500">Exceeds Small Claims?</div>
+            <div className="font-bold text-[#0c2921] mt-0.5">
+              {lceRepairQuote > lceSmallClaimsCap ? `Yes (+$${(lceRepairQuote - lceSmallClaimsCap).toLocaleString()} over cap)` : 'No (Small Claims Eligible)'}
+            </div>
+          </div>
+          <div>
+            <div className="text-xs text-slate-500">Net Litigation Recovery (If Won, No Fee-Shift)</div>
+            <div className={`font-bold mt-0.5 ${lceRepairQuote - lceEstLegalFee > 0 ? 'text-emerald-700' : 'text-rose-700'}`}>
+              ${(lceRepairQuote - lceEstLegalFee).toLocaleString()}
+            </div>
+          </div>
+          <div>
+            <div className="text-xs text-slate-500">Recommended Dispute Path</div>
+            <div className="font-bold text-[#0c2921] mt-0.5">
+              {lceClauseType === 'owner_maintains'
+                ? 'Audit Special Assessment / Negotiate Split'
+                : lceRepairQuote - lceEstLegalFee < 15000
+                ? 'Mediation / Arbitration First (Avoid High Fee Risk)'
+                : 'Formal Demand + Fee-Shifting Statute Review'}
+            </div>
+          </div>
         </div>
       </section>
     </div>
