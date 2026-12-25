@@ -4,6 +4,7 @@ import React, { useState, useMemo } from "react";
 import { HOA_STATUTES_2026, STATUTES_BY_ABBR } from "@/data/hoa_statutes_2026";
 import HearingBriefPanel from "@/components/HearingBriefPanel";
 import ToolPaywallDossier from "@/components/ToolPaywallDossier";
+import CopyTextButton from "@/components/CopyTextButton";
 
 const PRESETS = [
   {
@@ -315,8 +316,9 @@ Sincerely,
               </ul>
             )}
 
-            <div className="mt-4 pt-3 border-t border-slate-200 text-xs text-slate-600">
-              <strong>State Payment Priority Rule:</strong> {jurisdiction.paymentPriorityRule}
+            <div className="mt-4 pt-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600">
+              <span><strong>State Payment Priority Rule:</strong> {jurisdiction.paymentPriorityRule}</span>
+              <CopyTextButton text={letterText} label="Copy Letter / Summary" />
             </div>
           </div>
 
