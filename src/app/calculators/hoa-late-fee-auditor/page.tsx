@@ -220,10 +220,20 @@ export default function LateFeeAuditorPage() {
         <figcaption className="mt-2 text-center text-xs text-slate-500">Maximum statutory HOA fine caps and hearing notice requirements across states.</figcaption>
       </figure>
 
-      <section data-matrix-preview="1" className="my-8 rounded-xl border border-slate-200 bg-slate-50/80 p-5 sm:p-6">
-        <p className="text-xs font-semibold uppercase tracking-wider text-slate-600">Optional Editable Workbook · 2027 Preview</p>
-        <h2 className="mt-1 text-lg font-bold text-slate-900">HOA Fine & Late-Fee Dispute Compliance Tracker</h2>
-        <p className="mt-1.5 text-sm text-slate-700 leading-relaxed">Track CC&R notice dates, hearing requests, payment application order, and statutory late-fee caps in one clean dispute binder.</p>
+      <section data-matrix-offer="1" data-offer-slot="inline" data-offer-id="prod_76cs15Pf8zdFgwZ1CpZYrw" className="my-8 rounded-xl border border-slate-200 bg-slate-50/80 p-5 sm:p-6">
+        <p className="text-xs font-semibold uppercase tracking-wider text-slate-600">Optional Editable Workbook · $14.00 One-Time</p>
+        <h2 className="mt-1 text-lg font-bold text-slate-900">HOA Fine Notice Compliance &amp; Hearing Checklist Workbook (2027)</h2>
+        <p className="mt-1.5 text-sm text-slate-700 leading-relaxed">Track CC&amp;R notice dates, hearing requests, payment application order, and statutory late-fee caps in one clean dispute binder. No Macros · Excel &amp; Google Sheets · Edit Blue Cells Only · One-Time Purchase · 14-day full refund.</p>
+        <div className="mt-4">
+          <a
+            href="https://www.creem.io/product/prod_76cs15Pf8zdFgwZ1CpZYrw?src=hoafig_late_fee"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 transition"
+          >
+            Get 2027 Workbook ($14.00) &rarr;
+          </a>
+        </div>
         <figure className="mt-4">
           <img
             src="/previews/hoafig_HOA_Fine_Dispute_Compliance_2027_preview_1200.webp"
