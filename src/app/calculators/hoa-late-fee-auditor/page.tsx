@@ -207,6 +207,18 @@ export default function LateFeeAuditorPage() {
           ))}
         </div>
       </section>
-    </div>
+    
+      <figure className="my-8 mx-auto w-full max-w-4xl">
+        <img
+          src="/charts/hoafig_state_fine_caps.webp"
+          alt="State HOA statutory fine cap comparison chart"
+          width={1200}
+          height={675}
+          loading="lazy"
+          className="w-full h-auto rounded-xl border border-slate-200 bg-white"
+        />
+        <figcaption className="mt-2 text-center text-xs text-slate-500">Maximum statutory HOA fine caps and hearing notice requirements across states.</figcaption>
+      </figure>
+</div>
   );
 }
