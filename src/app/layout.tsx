@@ -24,11 +24,11 @@ const siteUrl = 'https://hoafig.com';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'HOAFig — 2026 US HOA Fine & Hearing Defense',
+    default: 'HOAFig — 2026–2027 US HOA Fine & Hearing Defense',
     template: '%s | HOAFig'
   },
   description:
-    'Audit HOA fines, daily penalties, late-fee stacking, special assessments, and solar/EV ARC denials against 2026 state statutory caps across all 50 U.S. states and D.C. Generate printable board hearing briefs and certified-mail records demands.',
+    'Audit HOA fines, daily penalties, late-fee stacking, special assessments, and solar/EV ARC denials against 2026–2027 state statutory caps across all 50 U.S. states and D.C. Generate printable board hearing briefs and certified-mail records demands.',
   keywords: [
     'HOA fine calculator',
     'fight HOA fine',

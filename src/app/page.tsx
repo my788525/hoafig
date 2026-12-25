@@ -11,9 +11,9 @@ import { HoaDecisionTreeVisual } from '@/components/EmbeddableHoaVisuals';
 import { JsonLd, datasetJsonLd, faqJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: { absolute: '2026 HOA Fine Limits & Hearing Rules by State | Free Tool' },
+  title: { absolute: '2026–2027 HOA Fine Limits & Hearing Rules by State | Free Tool' },
   description:
-    'Check 2026 HOA fine caps, hearing notice periods, cure windows, late-fee limits, and special assessments across 50 states and D.C. Free client-side tool.',
+    'Check 2026–2027 HOA fine caps, hearing notice periods, cure windows, late-fee limits, and special assessments across 50 states and D.C. Free client-side tool.',
   alternates: { canonical: '/' }
 };
 
