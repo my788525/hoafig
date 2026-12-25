@@ -70,7 +70,7 @@ export function VisualEmbedCard({
   );
 }
 
-const DECISION_TREE_SVG = `<svg viewBox="0 0 720 310" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HOA Fine Validity and Procedural Defect Decision Tree">
+const DECISION_TREE_SVG = `<svg viewBox="0 0 720 310" width="720" height="310" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HOA Fine Validity and Procedural Defect Decision Tree">
   <title>HOA Fine Validity &amp; Procedural Defect Decision Tree (2026–2027 Statutory Standard)</title>
   <rect width="720" height="310" rx="10" fill="#f8fafc"/>
   <text x="20" y="28" font-size="14" font-weight="700" fill="#0c2921">HOA Fine Validity &amp; Procedural Defect Decision Tree (2026–2027)</text>
@@ -101,7 +101,7 @@ const DECISION_TREE_SVG = `<svg viewBox="0 0 720 310" width="100%" height="auto"
   <text x="592" y="275" text-anchor="middle" font-size="10" fill="#14532d">Verify board vote in minutes</text>
 </svg>`;
 
-const TIMELINE_SVG = `<svg viewBox="0 0 720 225" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Statutory Hearing Notice Window 10d and 14d Timeline">
+const TIMELINE_SVG = `<svg viewBox="0 0 720 225" width="720" height="225" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Statutory Hearing Notice Window 10d and 14d Timeline">
   <title>Statutory Hearing Notice Window (10d / 14d) Timeline</title>
   <rect width="720" height="225" rx="10" fill="#f8fafc"/>
   <text x="20" y="28" font-size="14" font-weight="700" fill="#0c2921">Statutory Hearing Notice Window (10d / 14d) Timeline</text>
@@ -126,7 +126,7 @@ const TIMELINE_SVG = `<svg viewBox="0 0 720 225" width="100%" height="auto" xmln
   <text x="360" y="193" text-anchor="middle" font-size="10.5" font-weight="600" fill="#713f12">Note: Texas (Tex. Prop. Code § 209.006) requires 30 days to request a hearing; Arizona (A.R.S. § 33-1803) provides 21 days.</text>
 </svg>`;
 
-const TOP15_CAP_BAR_SVG = `<svg viewBox="0 0 720 460" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top-15 State Statutory Fine Cap Comparison Bar Chart">
+const TOP15_CAP_BAR_SVG = `<svg viewBox="0 0 720 460" width="720" height="460" style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top-15 State Statutory Fine Cap Comparison Bar Chart">
   <title>Top-15 State Statutory HOA Fine Cap Comparison Bar Chart</title>
   <rect width="720" height="460" rx="10" fill="#f8fafc"/>
   <text x="20" y="28" font-size="14" font-weight="700" fill="#0c2921">Top-15 State Statutory HOA Fine Cap Comparison (2026–2027)</text>

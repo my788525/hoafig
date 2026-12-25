@@ -60,11 +60,16 @@ export default function VipConversionModule({
       maximumFractionDigits: 0,
     }).format(n);
 
-  const todayStr = new Date().toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric',
-  });
+  const [todayStr, setTodayStr] = useState('');
+  useEffect(() => {
+    setTodayStr(
+      new Date().toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+      })
+    );
+  }, []);
 
   useEffect(() => {
     const el = previewRef.current;
