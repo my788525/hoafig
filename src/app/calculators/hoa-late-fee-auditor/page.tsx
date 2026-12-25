@@ -219,6 +219,26 @@ export default function LateFeeAuditorPage() {
         />
         <figcaption className="mt-2 text-center text-xs text-slate-500">Maximum statutory HOA fine caps and hearing notice requirements across states.</figcaption>
       </figure>
+
+      <section data-matrix-preview="1" className="my-8 rounded-xl border border-slate-200 bg-slate-50/80 p-5 sm:p-6">
+        <p className="text-xs font-semibold uppercase tracking-wider text-slate-600">Optional Editable Workbook · 2027 Preview</p>
+        <h2 className="mt-1 text-lg font-bold text-slate-900">HOA Fine & Late-Fee Dispute Compliance Tracker</h2>
+        <p className="mt-1.5 text-sm text-slate-700 leading-relaxed">Track CC&R notice dates, hearing requests, payment application order, and statutory late-fee caps in one clean dispute binder.</p>
+        <figure className="mt-4">
+          <img
+            src="/previews/hoafig_HOA_Fine_Dispute_Compliance_2027_preview_1200.webp"
+            alt="Preview of the 2027 HOA Fine Dispute Compliance tracker and ledger"
+            width={1200}
+            height={675}
+            loading="lazy"
+            className="w-full max-w-2xl h-auto rounded-lg border border-slate-200 bg-white shadow-sm"
+          />
+          <figcaption className="mt-2 text-xs text-slate-500">
+            Preview of the optional editable 2027 workbook. Free .gov forms stay free; optional toolkit includes a 14-day full refund guarantee.
+          </figcaption>
+        </figure>
+      </section>
+
 </div>
   );
 }
