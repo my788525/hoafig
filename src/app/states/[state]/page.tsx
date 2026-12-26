@@ -127,6 +127,31 @@ export default async function StateStatutePage({
         <p className="text-sm sm:text-base font-medium leading-relaxed">{s.keyDefenseTakeaway}</p>
       </div>
 
+      {s.slug === 'new-jersey' && (
+        <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-slate-800 space-y-1">
+          <p className="font-bold text-[#0f2747]">New Jersey Reserve Study Funding Check</p>
+          <p className="leading-relaxed">
+            Industry reserve funding benchmarks typically treat <strong>70%+</strong> as relatively well funded, <strong>30%–70%</strong> as fair, and <strong>under 30%</strong> as high risk for special assessments. Review your association&rsquo;s latest reserve study before buying or budgeting for dues.
+          </p>
+        </div>
+      )}
+      {s.slug === 'texas' && (
+        <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-slate-800 space-y-1">
+          <p className="font-bold text-[#0f2747]">Texas Lien &amp; Foreclosure Risk Warning</p>
+          <p className="leading-relaxed">
+            Do not withhold undisputed regular HOA assessments during a dispute. Stopping base dues can trigger late fees, attorney&rsquo;s fees, assessment liens, and even foreclosure proceedings under Texas property law.
+          </p>
+        </div>
+      )}
+      {s.slug === 'north-carolina' && (
+        <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 text-sm text-slate-800 space-y-1">
+          <p className="font-bold text-[#0f2747]">North Carolina Dues &amp; Special Assessment Spike Warning</p>
+          <p className="leading-relaxed">
+            When facing a steep monthly fee hike or special assessment, verify board authority under your governing documents, check notice and hearing procedures, and keep written records of your objections. Avoid refusing payment outright, which can expose your property to lien and foreclosure risk.
+          </p>
+        </div>
+      )}
+
       {/* HTML Benchmark Table */}
       <div id="benchmark-table" className="brief-card overflow-hidden scroll-mt-20">
         <div className="px-6 py-3.5 bg-slate-50 border-b border-slate-200 font-extrabold text-[#0f2747] text-sm">
