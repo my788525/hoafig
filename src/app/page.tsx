@@ -88,7 +88,7 @@ export default function HomePage() {
         data={[
           datasetJsonLd({
             name: '2026 U.S. 51-Jurisdiction HOA Statutory Fine Cap & Compliance Dataset',
-            description: 'Verified statutory fine caps, cure/hearing periods, independent committee mandates, and solar/EV overrides across all 50 states and D.C.',
+            description: 'Statutory fine caps, cure/hearing periods, independent committee mandates, and solar/EV overrides across 50 states and D.C. — verify local CC&Rs.',
             url: '/statutes/'
           }),
           faqJsonLd(HOME_FAQS)
@@ -106,7 +106,7 @@ export default function HomePage() {
               Audit Any HOA Fine, Special Assessment, or ARC Denial Against State Law.
             </h1>
             <p className="mt-5 text-emerald-50/85 text-base sm:text-lg leading-relaxed max-w-xl">
-              An institutional-grade statutory compliance workbench for U.S. homeowners. Verify fine caps, mandatory cure windows, independent fining committees, and generate a printable{' '}
+              A statutory summary workbench for U.S. homeowners with direct .gov citations — verify local CC&amp;Rs. Check fine caps, cure windows, independent fining committees, and generate a printable{' '}
               <strong className="text-white">Board Hearing Brief &amp; Certified Mail Demand</strong> in 60 seconds.
             </p>
             <div className="mt-7 flex flex-col sm:flex-row sm:flex-nowrap items-stretch sm:items-center gap-3.5">
@@ -269,7 +269,9 @@ export default function HomePage() {
               </div>
               <div className="text-xs font-mono text-slate-600 truncate">{s.primaryStatute}</div>
               <div className="text-xs text-[#059669] font-bold tabular-nums">
-                {s.continuingFineCapUsd
+                {s.abbr === 'VA'
+                  ? '$50 single / $10/day (90d max = $900)'
+                  : s.continuingFineCapUsd
                   ? `$${s.continuingFineCapUsd.toLocaleString()} Cap`
                   : s.perViolationCapUsd
                   ? `$${s.perViolationCapUsd.toLocaleString()} / Violation`
@@ -371,21 +373,27 @@ export default function HomePage() {
               <tbody className="divide-y divide-slate-100 text-slate-700">
                 <tr>
                   <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Florida</td>
-                  <td className="py-2.5 pr-4">$100/day ($1,000 max aggregate)</td>
-                  <td className="py-2.5 pr-4">14 days written notice</td>
+                  <td className="py-2.5 pr-4">$100/day ($1,000 max aggregate); fines under $1,000 cannot become a property lien (§ 720.305(2))</td>
+                  <td className="py-2.5 pr-4">14 days written notice; committee written findings within 7 days + 30-day payment window before attorney fees</td>
                   <td className="py-2.5">Fla. Stat. § 720.305(2)</td>
                 </tr>
                 <tr>
                   <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">California</td>
                   <td className="py-2.5 pr-4">$100 / violation (AB 130 cap; published schedule &amp; health/safety exceptions)</td>
-                  <td className="py-2.5 pr-4">10 days written notice</td>
+                  <td className="py-2.5 pr-4">10 days&apos; advance hearing notice + cure prior to hearing (AB 130 written financial commitment blocks fine if repair &gt;10d); written result within 14 days (§ 5855(f))</td>
                   <td className="py-2.5">Cal. Civ. Code §§ 5850, 5855 (AB 130)</td>
                 </tr>
                 <tr>
                   <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Texas</td>
                   <td className="py-2.5 pr-4">Reasonable; cure-period required</td>
-                  <td className="py-2.5 pr-4">20–30 days cure/hearing notice</td>
-                  <td className="py-2.5">Tex. Prop. Code § 209.006</td>
+                  <td className="py-2.5 pr-4">30 days from mailing to request a hearing; ≥10 days&apos; advance written notice; evidence packet due 10 days prior or automatic 15-day postponement (§ 209.007)</td>
+                  <td className="py-2.5">Tex. Prop. Code Ch. 209</td>
+                </tr>
+                <tr>
+                  <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Virginia</td>
+                  <td className="py-2.5 pr-4">Single offense cap $50; continuing offense $10/day up to 90 days ($900 max only for full 90-day continuing offense)</td>
+                  <td className="py-2.5 pr-4">14 days&apos; advance notice of hearing by certified mail/hand delivery; written result within 7 days</td>
+                  <td className="py-2.5">Va. Code Ann. § 55.1-1819</td>
                 </tr>
                 <tr>
                   <td className="py-2.5 pr-4 font-semibold text-[#0c2921]">Arizona</td>
@@ -406,7 +414,12 @@ export default function HomePage() {
           <div className="pt-2 border-t border-slate-100 text-xs text-slate-600 space-y-1.5">
             <p>
               <strong>Enforceable Fine Formula:</strong>{' '}
-              <code>Enforceable Fine = min(Assessed Fine, Statutory Cap) × (Valid Hearing Notice ? 1 : 0)</code>
+              <code>Enforceable Fine = min(Assessed Fine, Statutory Cap) × (Valid Hearing Notice ? 1 : 0) × (Cure Opportunity &amp; Independent Committee Confirmation ? 1 : 0)</code>{' '}
+              <span className="text-slate-500">(where required, e.g., Fla. Stat. § 720.305, CA Civ. Code § 5855).</span>
+            </p>
+            <p>
+              <strong>Anti-Lien Threshold &amp; Post-Hearing Clocks:</strong>{' '}
+              Under <strong>Fla. Stat. § 720.305(2)</strong>, fines under <strong>$1,000</strong> cannot become a property lien. Post-hearing procedural triggers: <strong>CA (§ 5855(f))</strong> written result within <strong>14 days</strong> · <strong>FL (§ 720.305)</strong> committee written findings within <strong>7 days</strong> + <strong>30-day</strong> payment window before attorney fees · <strong>TX (§ 209.007)</strong> evidence packet due <strong>10 days</strong> prior or automatic <strong>15-day</strong> postponement.
             </p>
             <p>
               <strong>Primary Data Sources:</strong>{' '}

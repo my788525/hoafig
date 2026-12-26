@@ -53,7 +53,7 @@ export function organizationJsonLd() {
     url: BASE,
     logo: `${BASE}/favicon.svg`,
     description:
-      'Institutional-grade US HOA Fine Compliance, Special Assessment & Board Hearing Defense Platform covering all 50 states and D.C.',
+      'US HOA Fine Compliance, Special Assessment & Board Hearing Defense Platform covering 50 states and D.C. Statutory summary with direct .gov citations.',
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'Editorial & Statutory Corrections',

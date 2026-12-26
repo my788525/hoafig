@@ -262,7 +262,7 @@ export default function ToolPaywallDossier({
             Board Hearing Brief Readiness: <span className="text-slate-700">85% Complete</span>
           </span>
           <span className="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-slate-200/80 text-slate-800">
-            14–30 Day Cure / Hearing Clock · HOA Counsel: $350+/hr vs. {price}
+            14–30 Day Cure / Hearing Clock · One-Time Purchase: {price}
           </span>
         </div>
         <div className="w-full h-1.5 rounded-full bg-slate-200 overflow-hidden">
@@ -359,40 +359,24 @@ export default function ToolPaywallDossier({
                 previewTab === "docx" ? (
                   <div className="bg-slate-50 border border-slate-200 text-slate-900 rounded-lg p-2.5 text-[10px] leading-snug space-y-1.5 font-serif">
                     <div className="font-bold text-slate-900 uppercase tracking-wider text-[9px] font-mono">
-                      BOARD HEARING &amp; RECORDS DEMAND (40% CLEAR)
+                      UNREDACTED CERTIFIED MAIL EXCERPT (.DOCX)
                     </div>
-                    <div className="font-bold">Re: Statutory Cure &amp; Fine Cap Objection</div>
-                    <div className="text-[9px] text-slate-700">
-                      Notice of procedural defect: independent fining committee &amp; statutory cure period...
-                    </div>
-                    <div className="relative pt-1.5 border-t border-dashed border-slate-300">
-                      <div className="blur-[3.5px] select-none pointer-events-none text-[9px] text-slate-600 space-y-0.5">
-                        <div>Section III: Mandatory 14-Day Written Notice &amp; Records Inspection Demand</div>
-                        <div>Section IV: Selective Enforcement Exhibit Log &amp; Statutory Penalty Cap</div>
-                      </div>
-                      <div className="absolute inset-0 flex items-center justify-center bg-white/75">
-                        <span className="px-2 py-0.5 rounded-full bg-slate-900 text-white text-[9px] font-bold font-sans">
-                          🔒 60% Redacted — Email Free Sample
-                        </span>
-                      </div>
+                    <div className="font-bold">Re: Statutory Records Request, Hearing Notice &amp; Cure Demand</div>
+                    <div className="text-[9px] text-slate-700 leading-relaxed">
+                      Pursuant to applicable state HOA law, please provide within the statutory deadline: (1) the complete violation file, photographs, and inspection logs; (2) proof of timely written hearing notice; and (3) confirmation of any cure opportunity or independent committee review. If the evidence packet is not provided on time (e.g., 10 days pre-hearing under Tex. Prop. Code § 209.007), please postpone the hearing automatically as required by statute.
                     </div>
                   </div>
                 ) : (
                   <div className="bg-slate-50 border border-slate-200 rounded-lg p-2 text-[9px] font-mono text-slate-700 space-y-1">
-                    <div className="grid grid-cols-3 text-slate-900 font-bold border-b border-slate-200 pb-0.5">
-                      <span>Ledger</span><span>Assessed</span><span>Max Cap</span>
+                    <div className="text-slate-900 font-bold border-b border-slate-200 pb-0.5">
+                      HOA_Fine_Dispute_Compliance_2027.xlsx · 5 Tabs
                     </div>
-                    <div className="grid grid-cols-3"><span>Daily Fine</span><span className="text-rose-700 font-semibold">$1,200</span><span>$100</span></div>
-                    <div className="relative pt-1 border-t border-dashed border-slate-300">
-                      <div className="blur-[3.5px] select-none pointer-events-none space-y-1">
-                        <div className="grid grid-cols-3"><span>Late Fee</span><span className="text-rose-700">$250</span><span>$25</span></div>
-                        <div className="grid grid-cols-3"><span>Legal Fee</span><span className="text-rose-700">$650</span><span>$0</span></div>
-                      </div>
-                      <div className="absolute inset-0 flex items-center justify-center bg-white/75">
-                        <span className="px-2 py-0.5 rounded-full bg-slate-900 text-white text-[9px] font-bold">
-                          🔒 60% Redacted
-                        </span>
-                      </div>
+                    <div className="space-y-0.5 text-[9px]">
+                      <div>1. Fine Ledger vs. State Cap Audit</div>
+                      <div>2. Notice, Cure &amp; Post-Hearing Clock</div>
+                      <div>3. Payment Priority &amp; Late-Fee Waterfall</div>
+                      <div>4. Reserve Study &amp; Special Assessment Check</div>
+                      <div>5. Selective Enforcement Exhibit Log</div>
                     </div>
                   </div>
                 )
@@ -428,7 +412,7 @@ export default function ToolPaywallDossier({
               <span className="text-slate-400">·</span>
               <span>Zero Subscription Trap (vs. LawDepot/DoNotPay)</span>
               <span className="text-slate-400">·</span>
-              <span>One-Time Purchase vs. $350/hr Attorney</span>
+              <span>One-time payment · Instant download · 30-day money-back guarantee</span>
             </div>
           </div>
 
@@ -443,8 +427,8 @@ export default function ToolPaywallDossier({
 
           <div className="rounded-lg bg-white border border-slate-200 p-3.5 space-y-2 text-[11px] font-mono text-slate-700">
             <div className="flex flex-wrap items-center justify-between gap-2 text-slate-900 font-bold border-b border-slate-200 pb-1.5">
-              <span>FREE BRIEF ABOVE vs. TURNKEY VIP DEFENSE KIT</span>
-              <span className="text-slate-600">HOA Attorney: <span>$350+/hr</span></span>
+              <span>FREE BRIEF ABOVE vs. TURNKEY DEFENSE KIT</span>
+              <span className="text-slate-600">One-time · No subscription</span>
             </div>
             <div className="flex justify-between gap-2 items-baseline text-slate-600">
               <span className="min-w-0">✓ Free Tier: Printable Hearing Brief + Violation Summary</span>
@@ -533,7 +517,7 @@ export default function ToolPaywallDossier({
           )}
 
           <div className="pt-2 border-t border-slate-200 flex flex-wrap items-center justify-between text-[11px] text-slate-600 gap-2">
-            <span>30-Day Money-Back Guarantee · Instant Receipt · Pay / GPay / Cards</span>
+            <span>One-time payment · Instant download · 30-day money-back guarantee</span>
             <button
               type="button"
               onClick={() => setShowPassModal(true)}
@@ -551,7 +535,7 @@ export default function ToolPaywallDossier({
           Primary Statutory Scope &amp; When NOT to DIY (Limitations)
         </div>
         <p className="break-words">
-          <strong className="text-slate-900">Primary Citations:</strong> Cal. Civ. Code §§ 5200, 5850, 5900 · Fla. Stat. § 720.305 · Tex. Prop. Code § 209.006 · MN HF 1268
+          <strong className="text-slate-900">Primary Citations:</strong> Cal. Civ. Code §§ 5200, 5850, 5855, 5900 · Fla. Stat. § 720.305 · Tex. Prop. Code Ch. 209 · Minn. Stat. Ch. 515B
         </p>
         <p className="break-words text-slate-600">
           <strong className="text-slate-900">When NOT to DIY:</strong> Do not rely solely on a DIY objection or records demand if an HOA foreclosure notice, recorded assessment lien, or court lawsuit has already been served — engage a licensed HOA/real estate attorney.

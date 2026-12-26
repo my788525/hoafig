@@ -65,11 +65,19 @@ export default function HoaStatutoryMatrix() {
                   <td className="px-2.5 py-2.5 font-bold text-[#0c2921] whitespace-nowrap">
                     {s.name} ({s.abbr})
                   </td>
-                  <td className="px-2.5 py-2.5 text-slate-700 whitespace-nowrap font-medium">
-                    {s.mandatoryNoticeDays}d notice / {s.mandatoryCureDays}d cure
+                  <td className="px-2.5 py-2.5 text-slate-700 font-medium">
+                    {s.abbr === 'TX'
+                      ? '30d from mail to request hearing; ≥10d notice'
+                      : s.abbr === 'CA'
+                      ? '10d notice + cure prior to hearing (AB 130)'
+                      : `${s.mandatoryNoticeDays}d notice / ${s.mandatoryCureDays}d cure`}
                   </td>
                   <td className="px-2.5 py-2.5 font-mono font-bold text-[#059669] whitespace-nowrap">
-                    {s.continuingFineCapUsd
+                    {s.abbr === 'VA'
+                      ? '$50 single / $10/d (90d max)'
+                      : s.abbr === 'FL'
+                      ? '$1,000 cap (no lien <$1k)'
+                      : s.continuingFineCapUsd
                       ? `$${s.continuingFineCapUsd.toLocaleString()} cap`
                       : s.perViolationCapUsd
                       ? `$${s.perViolationCapUsd.toLocaleString()} / violation`

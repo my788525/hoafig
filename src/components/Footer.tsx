@@ -9,7 +9,7 @@ export default function Footer() {
             HOA<span className="text-[#c8a24a]">Fig</span>.com
           </div>
           <p className="text-xs text-slate-400 leading-relaxed">
-            Institutional-grade U.S. HOA fine compliance, special assessment reserve auditing, and board hearing defense platform. Verified against 2026 state statutory codes across all 51 jurisdictions.
+            U.S. HOA fine compliance, special assessment reserve auditing, and board hearing defense platform. Statutory summary with direct .gov citations — verify local CC&amp;Rs.
           </p>
           <p className="text-[11px] text-slate-300 leading-relaxed">
             <strong>Non-Attorney Educational Disclaimer:</strong> Educational &amp; statutory compliance reference only; HOAFig.com is not a law firm and is not a substitute for licensed legal counsel.
