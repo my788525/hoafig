@@ -6,7 +6,7 @@ import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
 import VipConversionModule from '@/components/VipConversionModule';
 
 const CREEM_PACKET_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_quick_audit&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_76cs15Pf8zdFgwZ1CpZYrw&src=hoafig_quick_audit&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 export default function HomeQuickAudit() {
   const [stateAbbr, setStateAbbr] = useState('FL');
@@ -250,14 +250,25 @@ export default function HomeQuickAudit() {
       </div>
 
       {/* Compliant CTA + Workbench Link */}
+      <figure className="overflow-hidden rounded-lg border border-white/15 bg-white">
+        <img
+          src="/previews/hoafig_HOA_Fine_Dispute_Compliance_2027_preview_1200.webp"
+          alt="Preview of the HOA Fine Dispute Compliance 2027 Excel workbook"
+          width={1200}
+          height={675}
+          loading="lazy"
+          className="w-full h-auto block"
+        />
+      </figure>
       <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
         <a
           href={CREEM_PACKET_URL}
+          data-offer-id="prod_76cs15Pf8zdFgwZ1CpZYrw"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center px-3.5 py-2 rounded-lg text-xs font-bold bg-amber-400 hover:bg-amber-300 text-slate-950 transition-colors"
         >
-          Get HOA Statutory Defense Reference Packet →
+          Get HOA Fine Dispute Compliance Excel ($14) →
         </a>
         <Link
           href={`/calculators/hoa-fine-compliance/?state=${stateAbbr}`}

@@ -2,14 +2,11 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-// Creem Checkout URLs
-// Tier 1 ($9): Written Fine Dispute Letter
-// Tier 1 ($19) / Tier 2 ($49)
+// Creem Checkout URLs — Unified 2027 Compliance Workbook ($14)
 export const CREEM_TIER1_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_tier1_letter&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
-// Tier 2 ($24.99): Complete HOA Hearing Defense Packet (MOST POPULAR)
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_76cs15Pf8zdFgwZ1CpZYrw&src=hoafig_tier1_letter&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 export const CREEM_TIER2_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_tier2_packet&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+  'https://mail.lianu.com/api/creem/checkout?pid=prod_76cs15Pf8zdFgwZ1CpZYrw&src=hoafig_tier2_packet&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
 
 interface VipConversionModuleProps {
   stateAbbr: string;
@@ -333,17 +330,20 @@ export default function VipConversionModule({
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
               <div className="text-xs font-extrabold uppercase tracking-wider text-slate-900">
-                Dual-Tier Statutory Defense Pack — $9.90 Starter · $24.99 Complete Hearing Defense Packet
+                HOA Fine Dispute &amp; Compliance Workbook (2027) — $14
               </div>
               <p className="text-xs text-slate-600 mt-1">
-                $9 Single-Notice Rebuttal &amp; Cure Demand · $19–$29 Full Board Hearing Brief, Certified-Mail Templates &amp; 51-State Statute Citations.
+                One-time download: HOA_Fine_Dispute_Compliance_2027.xlsx with notice-window checks, cap formulas &amp; certified-mail templates.
               </p>
             </div>
             <a
-              href="/toolkits"
+              href={CREEM_TIER2_URL}
+              data-offer-id="prod_76cs15Pf8zdFgwZ1CpZYrw"
+              target="_blank"
+              rel="noopener noreferrer"
               className="shrink-0 inline-flex items-center justify-center rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 transition"
             >
-              Preview Tiers ($9 / $19–$29) →
+              Get Excel Workbook ($14) →
             </a>
           </div>
           <div className="mt-3 pt-2.5 border-t border-slate-200/80 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] font-medium text-slate-500">
