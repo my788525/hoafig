@@ -78,8 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${inter.variable} ${sourceSerif.variable}`} suppressHydrationWarning>
       <head>
-        <meta httpEquiv="X-Frame-Options" content="SAMEORIGIN" />
-        <meta httpEquiv="X-Content-Type-Options" content="nosniff" />
+<meta httpEquiv="X-Content-Type-Options" content="nosniff" />
         <script
           dangerouslySetInnerHTML={{
             __html: `if (window.top !== window.self) { try { window.top.location = window.self.location; } catch (e) { window.location.href = "https://hoafig.com/"; } }`
