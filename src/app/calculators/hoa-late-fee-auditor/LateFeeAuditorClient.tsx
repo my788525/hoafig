@@ -51,6 +51,17 @@ const PRESETS = [
     ownerPaymentMade: 485,
     hoaAppliedToFinesFirst: true,
   },
+  {
+    label: "5-Yr Arrears & Lien Audit (TX 4-Yr SOL)",
+    stateAbbr: "TX",
+    regularDuesOwed: 6000,
+    disputedFineAmount: 1200,
+    lateFeeCharged: 900,
+    interestCharged: 1350,
+    collectionAdminFee: 1850,
+    ownerPaymentMade: 0,
+    hoaAppliedToFinesFirst: true,
+  },
 ];
 
 export default function LateFeeAuditorClient() {

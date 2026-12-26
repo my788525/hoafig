@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/calculators/',
     '/calculators/hoa-fine-compliance/',
     '/calculators/special-assessment-calculator/',
+    '/calculators/hoa-reserve-study-calculator/',
     '/calculators/non-warrantable-condo-calculator/',
     '/calculators/hoa-late-fee-auditor/',
     '/calculators/arc-override-checker/',

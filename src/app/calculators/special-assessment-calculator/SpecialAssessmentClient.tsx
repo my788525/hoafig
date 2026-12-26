@@ -43,6 +43,18 @@ const PRESETS = [
     boardApprovedOnly: false,
   },
   {
+    label: "NC Dues Surge & Foreclosure Risk ($2,500/mo)",
+    stateAbbr: "NC",
+    projectName: "Emergency Capital Dues Surge & Lien Risk Stress Test",
+    totalProjectCost: 1200000,
+    currentReserveBalance: 120000,
+    recommendedReserveTarget: 1400000,
+    totalUnits: 48,
+    annualOperatingBudget: 480000,
+    currentMonthlyDues: 2500,
+    boardApprovedOnly: true,
+  },
+  {
     label: "CA High-Cap Assessment ($143K/Unit)",
     stateAbbr: "CA",
     projectName: "Seismic Balcony & Structural Envelope Overhaul (5% Cap Audit)",
