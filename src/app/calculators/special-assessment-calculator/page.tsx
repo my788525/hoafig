@@ -13,7 +13,7 @@ import {
 } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'HOA Special Assessment & Reserve Shortfall Calculator (2026–2027)',
+  title: 'HOA Special Assessment Calculator (2026–2027)',
   description:
     'Calculate per-unit HOA special assessment exposure, reserve study percent-funded ratio against HUD/FHA 10% standards, monthly dues spike, and 2026–2027 state homeowner-vote thresholds.',
   alternates: { canonical: '/calculators/special-assessment-calculator/' }
