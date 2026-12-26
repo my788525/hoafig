@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { JsonLd, articleJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
+import { CiteThisPage } from '@/components/CiteThisPage';
 
 export const metadata: Metadata = {
   title: 'HOA Reserve Account Ownership & Property Manager Sub-Account Controls (2026) | HOAFig',
@@ -86,6 +87,19 @@ export default function HoaReserveAccountOwnershipPage() {
           ))}
         </div>
       </section>
+
+      <CiteThisPage
+        siteName="HOAFig"
+        pageTitle="HOA Reserve Account Ownership & Property Manager Sub-Account Controls"
+        canonicalUrl={url}
+        updatedDate="December 26, 2026"
+        yearLabel="2026–2027"
+        sources={[
+          { label: 'eCFR — 12 CFR § 330.14 (FDIC Pass-Through Deposit Insurance)', url: 'https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/section-330.14' },
+          { label: 'California Civil Code § 5380 — Managing Agent Trust Fund Handling', url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=5380' },
+          { label: 'Florida Statutes § 720.303 — Association Powers and Duties', url: 'https://www.leg.state.fl.us/statutes/' },
+        ]}
+      />
     </main>
   );
 }

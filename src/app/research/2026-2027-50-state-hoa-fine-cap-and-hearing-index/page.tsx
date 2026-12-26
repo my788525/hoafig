@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
 import HoaFineIndexClient from '@/components/reports/HoaFineIndexClient';
+import { CiteThisPage } from '@/components/CiteThisPage';
 
 const RESEARCH_URL = 'https://hoafig.com/research/2026-2027-50-state-hoa-fine-cap-and-hearing-index/';
 
@@ -136,6 +137,19 @@ export default function FiftyStateHoaResearchPage() {
           </Link>
         </div>
       </section>
+
+      <CiteThisPage
+        siteName="HOAFig"
+        pageTitle="2026–2027 50-State HOA Fine Cap & Hearing Index"
+        canonicalUrl={RESEARCH_URL}
+        updatedDate="December 26, 2026"
+        yearLabel="2026–2027"
+        sources={[
+          { label: 'Florida Statutes § 720.305 — HOA Fines & Suspension (leg.state.fl.us)', url: 'https://www.leg.state.fl.us/statutes/' },
+          { label: 'California Civil Code § 5855 — Davis-Stirling Hearing Notice (leginfo.legislature.ca.gov)', url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=5855' },
+          { label: 'Texas Property Code § 209.006 — Notice Before Enforcement (statutes.capitol.texas.gov)', url: 'https://statutes.capitol.texas.gov/Docs/PR/htm/PR.209.htm' },
+        ]}
+      />
     </div>
   );
 }
