@@ -189,6 +189,19 @@ export default function ReserveStudyCalculatorPage() {
       </section>
 
       <section className="brief-card p-6 sm:p-8 space-y-4">
+        <h2 className="text-xl font-extrabold text-[#0f2747]">How to Read Your Funded Ratio &amp; Buyer Escrow Checklist</h2>
+        <p className="text-sm text-slate-700 leading-relaxed">
+          Reserve specialists group percent-funded ratios into three practical bands. Below <strong>30%</strong> (weak), the association faces a high risk of special assessments or deferred structural repairs when roofs, elevators, or parking decks reach end of life. Between <strong>30% and 70%</strong> (fair), routine replacements are generally covered, but back-to-back emergencies can force a steep dues hike. Above <strong>70%</strong> (strong), cash reserves cushion inflation shocks and keep monthly assessments predictable.
+        </p>
+        <ul className="list-disc pl-5 text-sm text-slate-700 space-y-1.5">
+          <li><strong>Verify the study date:</strong> Ask escrow for the latest full reserve study and confirm the remaining useful life (RUL) table was updated within the past 3 years.</li>
+          <li><strong>Check bank balances vs. baseline:</strong> Compare the stated ending reserve balance against actual audited bank statements, not just budgeted transfers.</li>
+          <li><strong>Watch pending litigation &amp; insurance deductibles:</strong> A single high-deductible storm or structural claim can wipe out 10%–20% of reserves overnight.</li>
+          <li><strong>Confirm state funding rules:</strong> States like Florida and California impose stricter structural reserve (SIRS) and disclosure requirements for multi-story buildings.</li>
+        </ul>
+      </section>
+
+      <section className="brief-card p-6 sm:p-8 space-y-4">
         <h2 className="text-xl font-extrabold text-[#0f2747]">When to Consult a Licensed Professional</h2>
         <ul className="list-disc pl-5 text-sm text-slate-700 space-y-1.5">
           <li>Reserve funding drops below <strong>30%</strong> or major structural items are due within 3 years.</li>

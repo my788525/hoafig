@@ -5,7 +5,7 @@ import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
 import HoaIgnoredObjectionClient from './HoaIgnoredObjectionClient';
 
 export const metadata: Metadata = {
-  title: 'HOA Ignored Your Objection? 3-Step Roadmap (2026–2027)',
+  title: 'HOA Ignored Objection Guide (2026–2027)',
   description:
     'What to do when your HOA board ignores your hearing objection or statutory records request: file with the State Ombudsman/DBPR, calculate $50/day statutory penalties, and build your recall or Small Claims binder.',
   alternates: { canonical: '/guides/hoa-ignored-objection/' }
@@ -124,6 +124,11 @@ export default function HoaIgnoredObjectionPage() {
             <li>
               <a href="https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=CIV&division=4.&title=&part=5.&chapter=&article=" target="_blank" rel="noopener noreferrer" className="underline hover:text-slate-900">
                 California Legislative Information — Davis-Stirling Common Interest Development Act (Civ. Code § 4000 et seq.)
+              </a>
+            </li>
+            <li>
+              <a href="https://www.usa.gov/housing-complaints" target="_blank" rel="noopener noreferrer" className="underline hover:text-slate-900">
+                USA.gov — Housing Complaints and Consumer Protection Resources
               </a>
             </li>
           </ul>
