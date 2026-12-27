@@ -19,10 +19,17 @@ const DEFAULT_COMPONENTS: ComponentItem[] = [
 ];
 
 export default function ReserveStudyClient() {
+  const [activeTab, setActiveTab] = useState<'study' | 'escrow'>('study');
   const [balance, setBalance] = useState(145000);
   const [units, setUnits] = useState(40);
   const [annualContribution, setAnnualContribution] = useState(36000);
   const [items, setItems] = useState<ComponentItem[]>(DEFAULT_COMPONENTS);
+  // Escrow buyer reserve deficit check inputs
+  const [escrowFundedPct, setEscrowFundedPct] = useState(28);
+  const [escrowUnits, setEscrowUnits] = useState(48);
+  const [escrowRoofCost, setEscrowRoofCost] = useState(650000);
+  const [escrowYearsLeft, setEscrowYearsLeft] = useState(4);
+  const [escrowAnnualBudget, setEscrowAnnualBudget] = useState(360000);
 
   const updateItem = (id: string, field: keyof ComponentItem, value: number | string) => {
     setItems((prev) =>
@@ -91,10 +98,120 @@ export default function ReserveStudyClient() {
     return { rows, totalFFB, percentFunded, due3Yr, projectedBalance3Yr, shortfall3Yr, perUnitShortfall, riskLabel, riskBadge, riskNote };
   }, [balance, units, annualContribution, items]);
 
+  const escrowCalc = useMemo(() => {
+    const safeUnits = Math.max(1, escrowUnits);
+    const safeYears = Math.max(1, escrowYearsLeft);
+    const safePct = Math.min(100, Math.max(0, escrowFundedPct));
+    const unfundedRatio = (100 - safePct) / 100;
+    const totalDeficit = escrowRoofCost * unfundedRatio;
+    const perUnitCatchUp = totalDeficit / safeUnits;
+    const annualPerUnitSave = perUnitCatchUp / safeYears;
+    const fannieMinAnnualReserve = escrowAnnualBudget * 0.1;
+    const nonWarrantableRisk =
+      safePct < 30 && safeYears <= 5
+        ? 'High (Likely Non-Warrantable / Deferred Maintenance Review)'
+        : safePct < 50
+        ? 'Moderate (Lender Questionnaire Scrutiny)'
+        : 'Low (Meets Typical Reserve Benchmark)';
+    const riskColor =
+      safePct < 30 && safeYears <= 5
+        ? 'bg-red-100 text-red-800 border-red-200'
+        : safePct < 50
+        ? 'bg-amber-100 text-amber-800 border-amber-200'
+        : 'bg-emerald-100 text-emerald-800 border-emerald-200';
+    return { totalDeficit, perUnitCatchUp, annualPerUnitSave, fannieMinAnnualReserve, nonWarrantableRisk, riskColor };
+  }, [escrowFundedPct, escrowUnits, escrowRoofCost, escrowYearsLeft, escrowAnnualBudget]);
+
   const fmt = (n: number) => `$${Math.round(n).toLocaleString('en-US')}`;
 
   return (
     <section className="brief-card p-5 sm:p-8 space-y-6">
+      <div className="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
+        <button
+          type="button"
+          onClick={() => setActiveTab('study')}
+          className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition cursor-pointer ${
+            activeTab === 'study'
+              ? 'bg-[#0f2747] text-white'
+              : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+          }`}
+        >
+          Reserve Percent Funded
+        </button>
+        <button
+          type="button"
+          onClick={() => setActiveTab('escrow')}
+          className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition cursor-pointer ${
+            activeTab === 'escrow'
+              ? 'bg-[#0f2747] text-white'
+              : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+          }`}
+        >
+          Buyer Escrow Deficit Check
+        </button>
+      </div>
+
+      {activeTab === 'escrow' ? (
+        <div className="space-y-5">
+          <div>
+            <div className="text-[11px] font-bold uppercase tracking-wider text-[#9a7622]">
+              Under-Escrow Due Diligence · Fannie Mae Form 1076
+            </div>
+            <h2 className="text-lg sm:text-xl font-extrabold text-[#0f2747]">
+              Escrow Reserve Deficit &amp; Non-Warrantable Loan Risk Check
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1">
+              Estimate potential per-unit catch-up exposure and conventional loan warrantability risk before waiving HOA contingencies.
+              This tool models financial exposure only and is not investment or legal advice.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <label className="space-y-1">
+              <span className="text-xs font-bold text-slate-700">Reserve Funded Ratio (%)</span>
+              <input type="number" min={0} max={100} value={escrowFundedPct} onChange={(e) => setEscrowFundedPct(Math.min(100, Math.max(0, Number(e.target.value) || 0)))} className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-[#0f2747]" />
+            </label>
+            <label className="space-y-1">
+              <span className="text-xs font-bold text-slate-700">Total Units in Association</span>
+              <input type="number" min={1} value={escrowUnits} onChange={(e) => setEscrowUnits(Math.max(1, Number(e.target.value) || 1))} className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-[#0f2747]" />
+            </label>
+            <label className="space-y-1">
+              <span className="text-xs font-bold text-slate-700">Roof / Exterior Project Cost ($)</span>
+              <input type="number" min={0} value={escrowRoofCost} onChange={(e) => setEscrowRoofCost(Math.max(0, Number(e.target.value) || 0))} className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-[#0f2747]" />
+            </label>
+            <label className="space-y-1">
+              <span className="text-xs font-bold text-slate-700">Years Until Major Repair</span>
+              <input type="number" min={1} value={escrowYearsLeft} onChange={(e) => setEscrowYearsLeft(Math.max(1, Number(e.target.value) || 1))} className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-[#0f2747]" />
+            </label>
+            <label className="space-y-1">
+              <span className="text-xs font-bold text-slate-700">Annual Operating Budget ($)</span>
+              <input type="number" min={0} value={escrowAnnualBudget} onChange={(e) => setEscrowAnnualBudget(Math.max(0, Number(e.target.value) || 0))} className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-[#0f2747]" />
+            </label>
+          </div>
+          <div className="grid sm:grid-cols-3 gap-4 pt-2">
+            <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
+              <div className="text-xs font-bold text-slate-500">Est. Buyer Catch-Up Share</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#0f2747]">{fmt(escrowCalc.perUnitCatchUp)}</div>
+              <div className="text-xs text-slate-600">Total deficit: {fmt(escrowCalc.totalDeficit)}</div>
+            </div>
+            <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
+              <div className="text-xs font-bold text-slate-500">Required Reserve Catch-Up / Yr</div>
+              <div className="text-2xl font-extrabold text-[#0f2747]">{fmt(escrowCalc.annualPerUnitSave)}/unit</div>
+              <div className="text-xs text-slate-600">10% Fannie Mae benchmark: {fmt(escrowCalc.fannieMinAnnualReserve)}/yr HOA-wide</div>
+            </div>
+            <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
+              <div className="text-xs font-bold text-slate-500">Conventional Loan Risk</div>
+              <span className={`inline-block px-2 py-1 rounded text-[11px] font-bold border ${escrowCalc.riskColor}`}>
+                {escrowCalc.nonWarrantableRisk}
+              </span>
+              <div className="text-xs text-slate-600">Verify Fannie Mae Selling Guide B4-2.1-03</div>
+            </div>
+          </div>
+          <p className="text-xs text-slate-600 bg-slate-50 border-l-4 border-[#0f2747] px-4 py-2.5 rounded-r">
+            <strong>Escrow Checklist:</strong> Request the latest reserve study, 24 months of board minutes, and the completed condo questionnaire (Form 1076) before removing contingencies. Under Fannie Mae rules, associations must budget at least 10% of annual income to replacement reserves unless a current reserve study supports a lower figure.
+          </p>
+        </div>
+      ) : (
+        <>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <div className="text-[11px] font-bold uppercase tracking-wider text-[#9a7622]">
@@ -197,6 +314,8 @@ export default function ReserveStudyClient() {
           Non-Warrantable Condo Checker
         </Link>.
       </p>
+        </>
+      )}
     </section>
   );
 }
