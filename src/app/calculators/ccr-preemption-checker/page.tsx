@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import CcrPreemptionChecker from '@/components/calculators/CcrPreemptionChecker';
+import RepairVsLitigationPreset from '@/components/calculators/RepairVsLitigationPreset';
 import StatutoryAuditStamp from '@/components/StatutoryAuditStamp';
 import { JsonLd, webApplicationJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
 
@@ -65,6 +66,8 @@ export default function CcrPreemptionPage() {
       <StatutoryAuditStamp />
 
       <CcrPreemptionChecker />
+
+      <RepairVsLitigationPreset />
 
       <section className="brief-card p-6 sm:p-8 space-y-4">
         <h2 className="text-xl font-extrabold text-[#0f2747]">

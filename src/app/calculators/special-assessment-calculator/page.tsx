@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import SpecialAssessmentClient from './SpecialAssessmentClient';
+import CapitalContributionAuditPreset from '@/components/calculators/CapitalContributionAuditPreset';
 import StatutoryAuditStamp from '@/components/StatutoryAuditStamp';
 import {
   JsonLd,
@@ -163,6 +164,8 @@ export default function SpecialAssessmentPage() {
       <StatutoryAuditStamp />
 
       <SpecialAssessmentClient />
+
+      <CapitalContributionAuditPreset />
 
       {/* 2026-2027 Statutory Formula & Audit Table */}
       <section className="brief-card p-6 sm:p-8 space-y-5 no-print">
