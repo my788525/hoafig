@@ -79,6 +79,18 @@ const PRESETS = [
     boardApprovedOnly: true,
   },
   {
+    label: "Sudden $12K/Unit Assessment (CO CCIOA)",
+    stateAbbr: "CO",
+    projectName: "Sudden $10K+ Exterior & Capital Reserve Special Assessment",
+    totalProjectCost: 1440000,
+    currentReserveBalance: 240000,
+    recommendedReserveTarget: 1600000,
+    totalUnits: 100,
+    annualOperatingBudget: 720000,
+    currentMonthlyDues: 450,
+    boardApprovedOnly: true,
+  },
+  {
     label: "Double-Billing Audit (Assessment in Dues)",
     stateAbbr: "WA",
     projectName: "Special Assessment Bundled Into Monthly Dues (28-Unit Audit)",
