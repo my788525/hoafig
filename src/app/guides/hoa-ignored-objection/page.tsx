@@ -5,7 +5,7 @@ import TableExitCaptureStrip from '@/components/TableExitCaptureStrip';
 import HoaIgnoredObjectionClient from './HoaIgnoredObjectionClient';
 
 export const metadata: Metadata = {
-  title: 'HOA Board Ignored Your Objection or Records Request? 3-Step Roadmap (2026)',
+  title: 'HOA Ignored Your Objection? 3-Step Roadmap (2026–2027)',
   description:
     'What to do when your HOA board ignores your hearing objection or statutory records request: file with the State Ombudsman/DBPR, calculate $50/day statutory penalties, and build your recall or Small Claims binder.',
   alternates: { canonical: '/guides/hoa-ignored-objection/' }
@@ -112,6 +112,21 @@ export default function HoaIgnoredObjectionPage() {
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{f.a}</p>
             </div>
           ))}
+        </div>
+        <div className="pt-4 border-t border-slate-100 space-y-2 text-xs text-slate-600">
+          <div className="font-bold text-slate-800">Official State Statutory Sources</div>
+          <ul className="list-disc pl-5 space-y-1">
+            <li>
+              <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0720/0720.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-slate-900">
+                Florida Legislature — Chapter 720 (Homeowners&apos; Associations)
+              </a>
+            </li>
+            <li>
+              <a href="https://leginfo.legislature.ca.gov/faces/codes_displayexpandedbranch.xhtml?tocCode=CIV&division=4.&title=&part=5.&chapter=&article=" target="_blank" rel="noopener noreferrer" className="underline hover:text-slate-900">
+                California Legislative Information — Davis-Stirling Common Interest Development Act (Civ. Code § 4000 et seq.)
+              </a>
+            </li>
+          </ul>
         </div>
         <div className="pt-4 border-t border-slate-100 flex flex-wrap gap-3 text-xs font-bold">
           <Link href="/calculators/hoa-fine-compliance/" className="text-[#059669] hover:underline">

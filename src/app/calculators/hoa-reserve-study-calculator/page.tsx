@@ -13,7 +13,7 @@ import {
 } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
-  title: 'HOA Reserve Study Percent Funded Calculator (2026–2027)',
+  title: 'HOA Reserve Study Calculator (2026–2027) | HOAFig',
   description:
     'Calculate HOA Reserve Study Percent Funded using the CAI formula. Compare your balance against 70%/30% risk tiers, 2026–2027 NJ & FL reserve mandates, and 3-year special assessment gaps.',
   alternates: { canonical: '/calculators/hoa-reserve-study-calculator/' },
@@ -149,6 +149,42 @@ export default function ReserveStudyCalculatorPage() {
             <div className="font-bold text-emerald-900 mb-1">Official Standard</div>
             <p className="text-emerald-800">Deferred funding pushes capital costs onto future owners via lump-sum special assessments and reduces property resale eligibility.</p>
           </div>
+        </div>
+      </section>
+
+      <section className="brief-card p-6 sm:p-8 space-y-4">
+        <h2 className="text-xl font-extrabold text-[#0f2747]">Reserve Funded Ratio Tiers (&lt;30% / 30–70% / &gt;70%)</h2>
+        <p className="text-sm text-slate-700 leading-relaxed">
+          Community Associations Institute (CAI) standards group reserve health into three practical tiers so owners can quickly judge special assessment risk before buying or voting on an annual budget.
+        </p>
+        <div className="grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div className="rounded-lg border border-red-200 bg-red-50/70 p-4 space-y-1">
+            <div className="font-bold text-red-900">0% – 29% · Weak / Critical</div>
+            <p className="text-red-800">High likelihood of lump-sum special assessments, deferred structural repairs, and stricter Fannie Mae/Freddie Mac condo lending reviews.</p>
+          </div>
+          <div className="rounded-lg border border-amber-200 bg-amber-50/70 p-4 space-y-1">
+            <div className="font-bold text-amber-900">30% – 69% · Fair</div>
+            <p className="text-amber-800">Moderate risk. Routine roof or elevator projects may fit if monthly contributions rise steadily, though unexpected failures can still trigger an assessment.</p>
+          </div>
+          <div className="rounded-lg border border-emerald-200 bg-emerald-50/70 p-4 space-y-1">
+            <div className="font-bold text-emerald-900">70% – 100%+ · Strong</div>
+            <p className="text-emerald-800">Healthy liquidity matching accrued depreciation. Associations typically fund scheduled replacements without emergency borrowing or special assessments.</p>
+          </div>
+        </div>
+        <div className="rounded-xl border border-emerald-200 bg-emerald-50/60 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-4">
+          <div className="space-y-1">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">HOAFig Statutory Defense Toolkit (.XLSX + .DOCX)</p>
+            <h3 className="text-base font-bold text-[#0f2747]">Audit Reserves, Fines &amp; Special Assessments</h3>
+            <p className="text-xs text-slate-600">Download editable statutory dispute letters and the reserve audit workbook. Backed by a <strong>30-day money-back guarantee</strong>.</p>
+          </div>
+          <a
+            href="https://www.creem.io/product/prod_76cs15Pf8zdFgwZ1CpZYrw?src=hoafig_reserve_study"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 rounded-xl bg-[#059669] hover:bg-[#047857] px-5 py-2.5 text-xs font-bold text-white no-underline whitespace-nowrap"
+          >
+            Download Toolkit →
+          </a>
         </div>
       </section>
 
