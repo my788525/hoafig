@@ -21,3 +21,4 @@ HOAFig provides interactive statutory calculators and 50-state legal benchmarks 
 - [About HOAFig](https://hoafig.com/about/)
 - [Calculation Methodology](https://hoafig.com/methodology/)
 - [Sitemap](https://hoafig.com/sitemap.xml)
+- [2026 Annual Condo Reserve & Special Assessment Stress Index: Florida SIRS, California Balcony Mandates, and Statutory Cap Mechanics](https://hoafig.com/research/2026-annual-condo-reserve-assessment-stress-index/)
