@@ -156,7 +156,7 @@ export default function Hoa2027RuleAuditCalc() {
             FORMAL OBJECTION TO HOA FINE (${result.fineExcess.toLocaleString()} UNLAWFUL EXCESS) &amp; HEARING DEMAND
           </h4>
           <p className="text-sm leading-relaxed text-slate-800">
-            <strong>TO: HOA Board &amp; Management Company.</strong> Pursuant to <strong>{result.statute}</strong>, statutory law supersedes HOA CC&amp;Rs. Only <strong>{noticeDays} days</strong> notice was provided versus the mandatory <strong>{result.minNotice} days</strong>, rendering the fine procedurally defective.
+            <strong>TO: HOA Board &amp; Management Company.</strong> Pursuant to <strong>{result.statute}</strong>, statutory law supersedes HOA CC&amp;Rs. {noticeDays < result.minNotice ? <>Only <strong>{noticeDays} days</strong> notice was provided versus the mandatory <strong>{result.minNotice} days</strong>, rendering the fine procedurally defective.</> : <>The <strong>{noticeDays} days</strong> of notice provided meets the statutory minimum of <strong>{result.minNotice} days</strong>; review the fine cap and hearing procedures below.</>}
           </p>
           <div className="relative pt-2">
             <div className="select-none pointer-events-none blur-[3.5px] opacity-65 space-y-2 text-sm text-slate-700">
