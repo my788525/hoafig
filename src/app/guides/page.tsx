@@ -38,6 +38,26 @@ export default function GuidesIndexPage() {
         <Top15FineCapBarVisual />
       </div>
 
+      <div className="brief-card p-6 bg-amber-50/70 border-amber-300 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div className="space-y-1">
+          <div className="text-[11px] font-mono uppercase tracking-widest text-amber-800 font-bold">
+            PROPOSED RULE / PENDING FINAL RULEMAKING · JAN 2027
+          </div>
+          <h2 className="text-lg font-extrabold text-[#0c2921]">
+            ROAD to Housing Act Section 1001 &amp; HOA Rental Caps
+          </h2>
+          <p className="text-xs sm:text-sm text-slate-600 max-w-2xl">
+            Objective review of the U.S. Treasury framework on large institutional single-family home purchases, with a 3-question HOA governance self-check.
+          </p>
+        </div>
+        <Link
+          href="/guides/road-to-housing-act-1001-hoa-rental-caps/"
+          className="px-5 py-3 rounded-xl bg-[#0f2747] hover:bg-[#173966] text-white text-xs font-bold whitespace-nowrap transition self-start md:self-center"
+        >
+          Read Brief →
+        </Link>
+      </div>
+
       <div className="brief-card p-6 bg-emerald-50/70 border-[#059669]/40 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div className="space-y-1">
           <div className="text-[11px] font-mono uppercase tracking-widest text-[#059669] font-bold">

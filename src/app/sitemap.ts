@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/guides/',
     '/guides/2027-hoa-fine-caps-special-assessments-audit/',
     '/guides/hoa-ignored-objection/',
+    '/guides/road-to-housing-act-1001-hoa-rental-caps/',
     '/pitfalls/',
     '/toolkits/',
     '/statutes/',
@@ -51,7 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const routes: MetadataRoute.Sitemap = staticRoutes.map((r) => ({
     url: BASE + (r || '/'),
-    lastModified: r === '/calculators/non-warrantable-condo-calculator/' ? '2026-12-23' : updatedRoutes20261217.has(r) ? '2026-12-17' : '2026-11-01',
+    lastModified: r === '/guides/road-to-housing-act-1001-hoa-rental-caps/' ? '2027-01-01' : r === '/calculators/non-warrantable-condo-calculator/' ? '2026-12-23' : updatedRoutes20261217.has(r) ? '2026-12-17' : '2026-11-01',
     changeFrequency: r === '' ? 'daily' : r === '/wizard/' || r.startsWith('/calculators/') || r === '/pitfalls/' || r === '/toolkits/' ? 'weekly' : 'monthly',
     priority: r === '' ? 1.0 : r === '/wizard/' ? 0.95 : r.startsWith('/calculators/') || r === '/pitfalls/' || r === '/toolkits/' ? 0.9 : 0.8
   }));
