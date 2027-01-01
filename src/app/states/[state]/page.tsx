@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { HOA_STATUTES_2026, STATUTES_BY_SLUG } from '@/data/hoa_statutes_2026';
+import { HOA_STATUTES_2027, STATUTES_2027_BY_SLUG } from '@/data/hoa_statutes_2027';
 import { JsonLd, datasetJsonLd, breadcrumbJsonLd, faqJsonLd } from '@/components/JsonLd';
 import ToolPaywallDossier from '@/components/ToolPaywallDossier';
 
 export function generateStaticParams() {
-  return HOA_STATUTES_2026.map((s) => ({ state: s.slug }));
+  return HOA_STATUTES_2027.map((s) => ({ state: s.slug }));
 }
 
 export async function generateMetadata({
@@ -15,7 +15,7 @@ export async function generateMetadata({
   params: Promise<{ state: string }>;
 }): Promise<Metadata> {
   const { state } = await params;
-  const s = STATUTES_BY_SLUG[state];
+  const s = STATUTES_2027_BY_SLUG[state];
   if (!s) return {};
   return {
     title: `${s.name} HOA Fine Caps & Law (2026)`,
@@ -30,7 +30,7 @@ export default async function StateStatutePage({
   params: Promise<{ state: string }>;
 }) {
   const { state } = await params;
-  const s = STATUTES_BY_SLUG[state];
+  const s = STATUTES_2027_BY_SLUG[state];
   if (!s) notFound();
 
   const faqs = [

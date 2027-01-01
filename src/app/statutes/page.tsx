@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
+import { HOA_STATUTES_2027, HOA_STATUTES_2027_VERIFIED_DATE } from '@/data/hoa_statutes_2027';
 import { JsonLd, datasetJsonLd, breadcrumbJsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
@@ -32,7 +32,7 @@ export default function MasterStatutesPage() {
           2026 Master 51-State HOA Statute Matrix
         </h1>
         <p className="text-slate-600 max-w-3xl text-sm sm:text-base">
-          Complete statutory comparison table covering fine caps, independent committee requirements, notice/cure minimums, and solar/EV overrides.
+          Complete statutory comparison table covering fine caps, independent committee requirements, notice/cure minimums, and solar/EV overrides. Unified 2027 baseline verified: <strong className="text-slate-900">{HOA_STATUTES_2027_VERIFIED_DATE}</strong> (FL SB 4-D / HB 1021 SIRS, CA Davis-Stirling § 5605, NJ S2760 calibrated; always verify against latest state statute text).
         </p>
       </div>
 
@@ -50,7 +50,7 @@ export default function MasterStatutesPage() {
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-200">
-              {HOA_STATUTES_2026.map((s) => (
+              {HOA_STATUTES_2027.map((s) => (
                 <tr key={s.abbr} className="hover:bg-slate-50">
                   <td className="p-3.5 font-bold text-[#0f2747]">
                     <Link href={`/states/${s.slug}/`} className="underline">
