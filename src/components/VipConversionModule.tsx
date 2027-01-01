@@ -59,6 +59,20 @@ export default function VipConversionModule({
 
   const [todayStr, setTodayStr] = useState('');
   useEffect(() => {
+    try {
+      sessionStorage.setItem(
+        'matrix_pro_prefill',
+        JSON.stringify({
+          state: stateAbbr,
+          stateName,
+          amount: String(billedFine || 0),
+          calc: `${stateName} HOA Fine & Hearing Defense`,
+          ts: Date.now(),
+        })
+      );
+    } catch {}
+  }, [stateAbbr, stateName, billedFine]);
+  useEffect(() => {
     setTodayStr(
       new Date().toLocaleDateString('en-US', {
         year: 'numeric',

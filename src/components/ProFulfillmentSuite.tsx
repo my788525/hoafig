@@ -81,7 +81,9 @@ export default function ProFulfillmentSuite() {
         setPassKey(urlPass.toUpperCase());
       }
 
-      const rawPrefill = localStorage.getItem('matrix_pro_prefill');
+      const rawPrefill =
+        sessionStorage.getItem('matrix_pro_prefill') ||
+        localStorage.getItem('matrix_pro_prefill');
       let prefill: Record<string, string> = {};
       if (rawPrefill) {
         try {
