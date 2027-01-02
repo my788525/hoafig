@@ -224,7 +224,7 @@ export default function ToolkitsPage() {
               {/* File 1: Certified Mail Hearing & Fine-Cap Demand .DOCX */}
               <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 space-y-1.5">
                 <div className="flex items-start justify-between gap-2">
-                  <div className="font-mono text-xs font-bold text-[#e2c275] break-all">
+                  <div className="font-mono text-xs font-bold text-[#e2c275] break-words">
                     Certified Mail Hearing &amp; Fine-Cap Demand
                   </div>
                   <span className="shrink-0 text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-[#c8a24a]/20 text-[#e2c275] border border-[#c8a24a]/40">
@@ -239,7 +239,7 @@ export default function ToolkitsPage() {
               {/* File 2: Selective Enforcement & Reserve Records Request .DOCX */}
               <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 space-y-1.5">
                 <div className="flex items-start justify-between gap-2">
-                  <div className="font-mono text-xs font-bold text-[#e2c275] break-all">
+                  <div className="font-mono text-xs font-bold text-[#e2c275] break-words">
                     Selective Enforcement &amp; Reserve Records Request
                   </div>
                   <span className="shrink-0 text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-[#c8a24a]/20 text-[#e2c275] border border-[#c8a24a]/40">
@@ -269,7 +269,7 @@ export default function ToolkitsPage() {
               {/* File 4: 50-State DB + Playbook .PDF */}
               <div className="rounded-xl bg-slate-900/90 border border-slate-700/80 p-3.5 space-y-1.5">
                 <div className="flex items-start justify-between gap-2">
-                  <div className="font-mono text-xs font-bold text-emerald-300 break-all">
+                  <div className="font-mono text-xs font-bold text-emerald-300 break-words">
                     50-State Statutory DB + Hearing Defense Playbook
                   </div>
                   <span className="shrink-0 text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
@@ -336,7 +336,7 @@ export default function ToolkitsPage() {
                 <span className="text-[#059669] font-black mt-0.5">✓</span>
                 <span>
                   <strong className="text-[#0f2747]">100% business-expense deductible invoice receipt</strong> · One-time{' '}
-                  <strong className="text-[#0f2747]">$99</strong> (no subscription)
+                  <strong className="text-[#0f2747]">$19.00</strong> (no subscription)
                 </span>
               </li>
             </ul>
@@ -349,7 +349,7 @@ export default function ToolkitsPage() {
               </div>
               <div className="flex items-baseline justify-center lg:justify-start gap-2.5 mt-1">
                 <span className="text-sm font-bold text-slate-400 line-through">$350+/hr</span>
-                <span className="text-3xl font-black text-[#0f2747] tabular-nums">$99</span>
+                <span className="text-3xl font-black text-[#0f2747] tabular-nums">$19.00</span>
                 <span className="text-[11px] font-bold text-[#059669] bg-emerald-500/10 border border-emerald-500/30 px-2 py-0.5 rounded-full">
                   One-Time · No Subscription
                 </span>
@@ -362,7 +362,7 @@ export default function ToolkitsPage() {
               rel="noopener noreferrer"
               className="w-full inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#0f2747] hover:bg-[#193a66] text-[#e2c275] text-sm font-extrabold transition shadow-md"
             >
-              Get Commercial License ($99) →
+              Get Commercial License ($19.00) →
             </a>
 
             <div className="text-[11px] text-slate-500 font-mono space-y-0.5">
