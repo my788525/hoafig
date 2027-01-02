@@ -181,9 +181,29 @@ export default function ToolPaywallDossier({
     <div
       className="my-8 bg-slate-50 border border-slate-200 border-l-4 border-l-slate-800 rounded-xl p-5 sm:p-7 relative overflow-hidden no-print"
       data-matrix-offer="1"
+      data-offer-card="1"
       data-offer-slot="inline"
       data-offer-id={pid}
     >
+      <div className="mb-4 flex flex-col sm:flex-row sm:items-center gap-4 rounded-lg border border-slate-200 bg-white p-3">
+        <div className="w-full sm:w-44 shrink-0 aspect-[16/10] rounded border border-slate-200 bg-slate-50 p-2 relative overflow-hidden flex flex-col justify-between" aria-hidden="true">
+          <div className="pointer-events-none absolute inset-0 flex items-center justify-center -rotate-12 opacity-[0.12]">
+            <span className="border border-dashed border-slate-900 px-1.5 py-0.5 text-[9px] font-black tracking-widest text-slate-900 uppercase">SAMPLE PREVIEW</span>
+          </div>
+          <div className="flex justify-between text-[9px] font-bold text-slate-600 border-b border-slate-200 pb-1">
+            <span>STATUTE NOTICE</span><span>.DOCX</span>
+          </div>
+          <div className="space-y-1">
+            <div className="h-1.5 w-4/5 bg-slate-300 rounded" />
+            <div className="h-1.5 w-3/5 bg-slate-200 rounded" />
+            <div className="h-1.5 w-full bg-slate-200 rounded" />
+          </div>
+        </div>
+        <div className="text-xs sm:text-sm text-slate-700 leading-snug">
+          <span className="inline-block rounded bg-slate-900 text-white text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 mb-1">State Statute Cited</span>
+          <p className="m-0 font-medium text-slate-800">A 1-hour attorney review averages $300–$450. Start with the editable statute-cited template ({price}).</p>
+        </div>
+      </div>
       {restoredNotice && (
         <div className="mb-6 bg-white border border-slate-200 text-slate-700 text-xs px-4 py-2.5 rounded-lg flex items-center justify-between">
           <span>Your previous HOA audit session has been restored from browser storage.</span>
