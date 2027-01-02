@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/guides/',
     '/guides/2027-hoa-fine-caps-special-assessments-audit/',
     '/guides/hoa-ignored-objection/',
+    '/guides/hoa-special-assessment-reserve-audit-checklist/',
     '/guides/road-to-housing-act-1001-hoa-rental-caps/',
     '/pitfalls/',
     '/toolkits/',
