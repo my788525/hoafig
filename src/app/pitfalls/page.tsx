@@ -134,7 +134,7 @@ export default function PitfallsPage() {
           badge="2026 Homeowner Defense Kit"
           title="Stop Stepping Into HOA Traps: Download Certified Mail & Audit Templates"
           desc="Get editable Word (.DOCX) Certified Mail Hearing & Records Demands, Selective Enforcement Exhibit Logs, and the 51-State Statute Matrix so your response is legally bulletproof."
-          price="$24.99"
+          price="$19.00"
           pid="prod_8ZNFikYaIvMxS0yKe7lBO"
           docType="Certified Mail & Defense Packet"
           features={[

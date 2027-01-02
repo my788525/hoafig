@@ -134,7 +134,7 @@ export default function Hoa2027RuleAuditCalc() {
             data-offer-id="pdt_0NszjQXB10fekXGN7jziK"
             className="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-[#09221c] font-extrabold text-xs transition shadow-md"
           >
-            Download 7-File Defense Kit ($9.90) →
+            Download 7-File Defense Kit ($19.00) →
           </a>
         </div>
       </div>
@@ -169,7 +169,7 @@ export default function Hoa2027RuleAuditCalc() {
                 data-offer-id="pdt_0NszjQXB10fekXGN7jziK"
                 className="inline-flex items-center justify-center rounded-xl bg-emerald-600 hover:bg-emerald-500 px-6 py-3 text-sm font-black text-white shadow-lg transition no-underline font-sans"
               >
-                Unlock Custom HOA Objection + 7-File Kit ($9.90) →
+                Unlock Custom HOA Objection + 7-File Kit ($19.00) →
               </a>
             </div>
           </div>

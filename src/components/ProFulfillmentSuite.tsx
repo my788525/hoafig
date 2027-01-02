@@ -247,7 +247,7 @@ export default function ProFulfillmentSuite() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#c8a24a] hover:bg-[#e2c275] text-[#091a32] font-extrabold text-sm transition shadow-lg"
             >
-              ⚡ Unlock Pro AI Suite ($9.90) →
+              ⚡ Unlock Pro AI Suite ($19.00) →
             </a>
           ) : (
             <button
@@ -453,7 +453,7 @@ export default function ProFulfillmentSuite() {
             disabled={generating || !unlocked}
             className="px-6 py-3 rounded-xl bg-[#c8a24a] hover:bg-[#e2c275] disabled:opacity-50 text-[#091a32] font-extrabold text-xs sm:text-sm transition cursor-pointer"
           >
-            {generating ? 'Drafting Statutory Letter...' : unlocked ? 'Generate Certified-Mail AI Letter →' : 'Unlock Pro Suite ($9.90) to Generate Full Letter'}
+            {generating ? 'Drafting Statutory Letter...' : unlocked ? 'Generate Certified-Mail AI Letter →' : 'Unlock Pro Suite ($19.00) to Generate Full Letter'}
           </button>
           {!unlocked && (
             <a
@@ -462,7 +462,7 @@ export default function ProFulfillmentSuite() {
               rel="noopener noreferrer"
               className="text-xs font-bold text-[#e2c275] hover:underline"
             >
-              Get Instant Access for $9.90 (30-Day Money-Back Guarantee) →
+              Get Instant Access for $19.00 (30-Day Money-Back Guarantee) →
             </a>
           )}
         </div>

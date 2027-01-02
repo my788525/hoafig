@@ -8,13 +8,12 @@ import { HOA_STATUTES_2026 } from '@/data/hoa_statutes_2026';
 export const metadata: Metadata = {
   title: 'VIP HOA Defense Toolkits & Templates (2027)',
   description:
-    'Download the HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027) for $9.90. 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle vs. $350/hr HOA counsel.',
+    'Download the HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027) for $19.00. 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle vs. $350/hr HOA counsel.',
   alternates: { canonical: '/toolkits/' }
 };
 
 const CHECKOUT_URL = 'https://mail.lianu.com/api/creem/checkout?pid=prod_8ZNFikYaIvMxS0yKe7lBO&src=hoafig_toolkits&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
-const B2B_CHECKOUT_URL =
-  'https://mail.lianu.com/api/creem/checkout?pid=prod_2c4hh7ur6FcpEoG6qHpjuN&src=toolkits_hub&b2b_site=hoafig.com&redirect_url=https%3A%2F%2Fhoafig.com%2Ftoolkits%2F%3Fstatus%3Dsuccess';
+const B2B_CHECKOUT_URL = CHECKOUT_URL;
 
 const FAQS = [
   {
@@ -22,8 +21,8 @@ const FAQS = [
     a: 'You receive a complete 7-file .DOCX + .XLSX + 50-State DB + .PDF bundle: Certified Mail Hearing & Fine-Cap Demand (.DOCX), Selective Enforcement & Reserve Records Request (.DOCX), Fine / Assessment Auditor (.XLSX), 50-State Statutory Fine-Cap & Cure DB, and the 2027 HOA Hearing Defense Playbook (.PDF).'
   },
   {
-    q: 'Why pay $9.90 instead of hiring an HOA attorney at $350/hr?',
-    a: 'Most HOA violation fines, late-fee stacking disputes, and procedural notice defects range from $100 to $2,500—less than a single 1-hour $350/hr attorney consultation. Our $9.90 Defense Kit gives you the exact statutory citations and Certified Mail templates to force board compliance before legal fees escalate.'
+    q: 'Why pay $19.00 instead of hiring an HOA attorney at $350/hr?',
+    a: 'Most HOA violation fines, late-fee stacking disputes, and procedural notice defects range from $100 to $2,500—less than a single 1-hour $350/hr attorney consultation. Our $19.00 Defense Kit gives you the exact statutory citations and Certified Mail templates to force board compliance before legal fees escalate.'
   },
   {
     q: 'Does the VIP Suite cover all 50 U.S. states and D.C.?',
@@ -80,25 +79,12 @@ const productJsonLd = {
   offers: [
     {
       '@type': 'Offer',
-      name: 'HOA Violation Hearing Defense & Statutory Fine-Cap Demand Kit (2027) — Homeowner License',
+      name: '50-State HOA Fine Compliance & Board Hearing Defense VIP Suite',
+      sku: 'prod_8ZNFikYaIvMxS0yKe7lBO',
       url: CHECKOUT_URL,
       priceCurrency: 'USD',
-      price: '9.90',
+      price: '19.00',
       priceValidUntil: '2027-12-31',
-      availability: 'https://schema.org/InStock',
-      seller: {
-        '@type': 'Organization',
-        name: 'HOAFig'
-      }
-    },
-    {
-      '@type': 'Offer',
-      name: 'Property Manager, CAM & HOA Board Multi-Community Commercial License',
-      sku: 'prod_2c4hh7ur6FcpEoG6qHpjuN',
-      url: B2B_CHECKOUT_URL,
-      priceCurrency: 'USD',
-      price: '99.00',
-      priceValidUntil: '2026-12-31',
       availability: 'https://schema.org/InStock',
       seller: {
         '@type': 'Organization',
@@ -199,7 +185,7 @@ export default function ToolkitsPage() {
                 </div>
                 <div className="flex items-baseline gap-3 mt-1">
                   <span className="text-lg font-bold text-slate-400 line-through">$350/hr</span>
-                  <span className="text-3xl sm:text-4xl font-black text-[#e2c275] tabular-nums">$9.90</span>
+                  <span className="text-3xl sm:text-4xl font-black text-[#e2c275] tabular-nums">$19.00</span>
                   <span className="text-xs font-semibold text-emerald-400 bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 rounded-full">
                     One-Time · 7-File Bundle
                   </span>
@@ -216,7 +202,7 @@ export default function ToolkitsPage() {
               checkoutUrl={CHECKOUT_URL}
               states={stateOptions}
               offerId="pdt_0NszjQXB10fekXGN7jziK"
-              priceLabel="$9.90"
+              priceLabel="$19.00"
             />
           </div>
 
@@ -298,7 +284,7 @@ export default function ToolkitsPage() {
 
             <div className="pt-2 border-t border-slate-800 text-[11px] text-slate-400 flex items-center justify-between">
               <span>Compatible with Word, Excel, Google Docs &amp; Sheets</span>
-              <span className="text-emerald-400 font-semibold">2027 Edition · $9.90</span>
+              <span className="text-emerald-400 font-semibold">2027 Edition · $19.00</span>
             </div>
           </div>
         </div>
@@ -310,7 +296,7 @@ export default function ToolkitsPage() {
         className="bg-white border-2 border-[#0f2747] rounded-2xl p-6 sm:p-8 shadow-lg relative overflow-hidden"
         data-matrix-offer="1"
         data-offer-slot="store_b2b_tier"
-        data-offer-id="prod_2c4hh7ur6FcpEoG6qHpjuN"
+        data-offer-id="prod_8ZNFikYaIvMxS0yKe7lBO"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-4">
@@ -322,7 +308,7 @@ export default function ToolkitsPage() {
                 Property Managers · CAMs · HOA Boards
               </span>
               <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-600 border border-slate-200">
-                SKU: prod_2c4hh7ur6FcpEoG6qHpjuN
+                SKU: prod_8ZNFikYaIvMxS0yKe7lBO
               </span>
             </div>
 
@@ -485,7 +471,7 @@ export default function ToolkitsPage() {
               </Link>
               , then execute your defense with the{' '}
               <strong className="text-[#0f2747]">
-                HOA Violation Hearing Defense &amp; Statutory Fine-Cap Demand Kit (2027) ($9.90)
+                HOA Violation Hearing Defense &amp; Statutory Fine-Cap Demand Kit (2027) ($19.00)
               </strong>
               .
             </p>

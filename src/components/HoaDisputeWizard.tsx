@@ -107,7 +107,7 @@ const KIT_TIERS: KitTier[] = [
   {
     id: 'fine',
     pid: 'prod_8ZNFikYaIvMxS0yKe7lBO',
-    price: '$24.99',
+    price: '$19.00',
     badge: 'Fine & Hearing Defense Suite',
     title: '50-State HOA Fine Compliance & Board Hearing Defense VIP Suite',
     desc: 'Complete editable Word (.DOCX) Certified Mail demand letters, 51-state fine cap citations, and board hearing scripts.',

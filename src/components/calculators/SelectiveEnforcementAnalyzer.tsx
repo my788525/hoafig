@@ -532,7 +532,7 @@ Sincerely,
         badge="Selective Enforcement Defense Kit"
         title="Download Editable Selective Enforcement Exhibit Log & Certified Mail Demand"
         desc="Get the Word (.DOCX) Certified Mail Selective Enforcement Objection, Neighbor Affidavit Template, and 51-State Fining Committee Citation Matrix."
-        price="$24.99"
+        price="$19.00"
         pid="prod_8ZNFikYaIvMxS0yKe7lBO"
         docType="Selective Enforcement Hearing Packet"
         dynamicAmount={`${audit.voidabilityScore}/100 Voidability`}

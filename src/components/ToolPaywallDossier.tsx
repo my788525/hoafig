@@ -21,7 +21,7 @@ export default function ToolPaywallDossier({
   badge,
   title,
   desc,
-  price = "$24.99",
+  price = "$19.00",
   pid = "prod_8ZNFikYaIvMxS0yKe7lBO",
   site = "hoafig.com",
   features,
